@@ -199,7 +199,7 @@ class Pager(GUIAddon):
 	def getListCount(self):
 		if hasattr(self.source, 'listCount'):
 			return self.source.listCount
-		elif hasattr(self.source, 'list'):
+		elif hasattr(self.source, 'list') and len(self.source.list) != 0:
 			return len(self.source.list)
 		elif hasattr(self.source, 'l') and hasattr(self.source.l, 'getListSize'):
 			return self.source.l.getListSize()
