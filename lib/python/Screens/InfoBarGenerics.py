@@ -777,6 +777,8 @@ class InfoBarNumberZap:
 		self.toggleSeekStatus = False
 
 	def toggleSeek(self):
+		if config.usage.ok_is_channelselection.value and config.usage.long_ok_to_toggle_alternative_screens.value != "no":
+			return 0  # let InfobarShowHideActions handle long EXIT
 		self.seekable = self.getSeek()
 		if self.seekable:
 			self.toggleSeekStatus = not self.toggleSeekStatus
