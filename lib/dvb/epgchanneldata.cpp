@@ -1263,6 +1263,8 @@ void eEPGChannelData::readMHWData2(const uint8_t *data)
 		while( pos < dataLen && !valid)
 		{
 			pos += 18;
+			if (pos >= dataLen)
+				break;
 			pos += (data[pos] & 0x3F) + 4;
 			if( pos == dataLen )
 				valid = true;
@@ -1302,8 +1304,9 @@ void eEPGChannelData::readMHWData2(const uint8_t *data)
 
 			uint8_t slen = data[pos+18] & 0x3f;
 			uint8_t *dest = ((uint8_t*)title.title)-4;
-			memcpy(dest, &data[pos+19], slen>35 ? 35 : slen);
-			memset(dest+slen, 0, 35-slen);
+			const int copyLen = slen > 35 ? 35 : slen;
+			memcpy(dest, &data[pos+19], copyLen);
+			memset(dest + copyLen, 0, 35 - copyLen);
 			pos += 19 + slen;
 //			eDebugNoNewLine("%02x [%02x %02x]: %s\n", data[pos], data[pos+1], data[pos+2], dest);
 
