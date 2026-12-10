@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: enigma2\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-21 09:49+0100\n"
-"PO-Revision-Date: 2024-12-06 17:39+0100\n"
+"PO-Revision-Date: 2026-12-10 14:28+0100\n"
 "Last-Translator: kueken\n"
 "Language-Team: OpenPLi\n"
 "Language: de\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n!=1);\n"
-"X-Generator: Poedit 3.0.1\n"
+"X-Generator: Poedit 3.10\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 
 msgid ""
@@ -76,9 +76,8 @@ msgstr " (TV)"
 msgid " (auto detection)"
 msgstr " (automatische Auswahl)"
 
-#, fuzzy
 msgid " (circular LNB)"
-msgstr "Benutze zirkuläres LNB"
+msgstr " (Zirkular LNB)"
 
 msgid " (disabled)"
 msgstr " (deaktiviert)"
@@ -260,11 +259,11 @@ msgid_plural "%d subdirectories"
 msgstr[0] "%d Unterverzeichnis"
 msgstr[1] "%d Unterverzeichnisse"
 
-#, fuzzy, python-format
+#, python-format
 msgid "%d week"
 msgid_plural "%d weeks"
-msgstr[0] "Woche"
-msgstr[1] "Wochen"
+msgstr[0] "%d Woche"
+msgstr[1] "%d Wochen"
 
 #, python-format
 msgid "%d wireless network found!"
@@ -322,9 +321,9 @@ msgstr ""
 msgid "%s %d.%d"
 msgstr "%s %d.%d"
 
-#, fuzzy, python-format
+#, python-format
 msgid "%s (%s)"
-msgstr "%s (Dateien)"
+msgstr "%s (%s)"
 
 #, python-format
 msgid "%s (files)"
@@ -344,7 +343,7 @@ msgstr "%s erfolgreich verbunden."
 
 #, python-format
 msgid "%s imported from fallback tuner"
-msgstr "%s importiert vom Reserve-Tuner"
+msgstr "%s importiert vom Fallback-Receive"
 
 #. TRANSLATORS: The satellite with name '%s' is no longer used after a configuration change. The user is asked whether or not the satellite should be deleted.
 #, python-format
@@ -362,10 +361,10 @@ msgid "%s%s(Default: %s)"
 msgstr "%s%s(Voreinstellung: %s)"
 
 msgid "'Minimum send interval' needs to be enabled to use this option."
-msgstr "\"kleinstes Sendeintervall\" kann hier aktiviert werden."
+msgstr "'Minimaler Sendeintervall\" muss aktiviert sein."
 
 msgid "'Ping' is used for detection device on this address."
-msgstr "Gerät mit dieser Adresse wird mit Ping-Befehl detektiert."
+msgstr "Das Gerät mit dieser IP-Adresse mit einem Netzwerk-Ping ermitteln."
 
 msgid "(VU+ type)"
 msgstr "(VU + Typ)"
@@ -380,9 +379,8 @@ msgstr "(ZAP)"
 msgid "(activated +%d min)"
 msgstr "(Aktiviert +%d min)"
 
-#, fuzzy
 msgid "(current image)"
-msgstr "(Aktuell)"
+msgstr "(aktuelles Image)"
 
 msgid "(empty)"
 msgstr "(leer)"
@@ -390,9 +388,8 @@ msgstr "(leer)"
 msgid "(not activated)"
 msgstr "(nicht aktiviert)"
 
-#, fuzzy
 msgid "(old model)"
-msgstr "3D-Modus"
+msgstr "(altes Modell)"
 
 msgid "(show optional DVD audio menu)"
 msgstr "(DVD-Tonmenü anzeigen, falls vorh.)"
@@ -423,9 +420,8 @@ msgstr "/s"
 msgid "0"
 msgstr "0"
 
-#, fuzzy
 msgid "0 minutes"
-msgstr "%d Minuten"
+msgstr "0 Minuten"
 
 msgid "1"
 msgstr "1"
@@ -618,7 +614,7 @@ msgstr ""
 "Wollen Sie diese zweite Netzwerkverbindung deaktivieren?"
 
 msgid "A sleep timer is about to put your receiver in standby mode. Would you like to proceed?"
-msgstr "Ein Sleeptimer will Ihren Receiver in den Standby-Modus schalten. Dies jetzt tun?"
+msgstr "Ein Sleeptimer will Ihren Receiver in den Standby schalten. Dies jetzt tun?"
 
 msgid "A sleep timer is about to shut down your receiver. Would you like to proceed?"
 msgstr "Ein Sleeptimer will Ihren Receiver ausschalten. Jetzt herunterfahren?"
@@ -697,14 +693,13 @@ msgid "Access point:"
 msgstr "Zugangspunkt:"
 
 msgid "Activate HbbTV (Redbutton)"
-msgstr "HbbTV aktivieren (rote Taste)"
+msgstr "HbbTV aktivieren (Rote Taste)"
 
 msgid "Activate Picture in Picture"
 msgstr "Bild-in-Bild aktivieren"
 
-#, fuzzy
 msgid "Activate iCAM descrambling"
-msgstr "Einstellungen"
+msgstr "iCAM aktivieren"
 
 msgid "Activate network settings"
 msgstr "Aktiviere Netzwerkeinstellungen"
@@ -802,9 +797,8 @@ msgstr "Timer für diese Sendung setzen/entfernen"
 msgid "Additional cable of motorized LNB"
 msgstr "Zweites Kabel für motorisiertes LNB"
 
-#, fuzzy
 msgid "Additional information on infobar"
-msgstr "Verschlüsselung in Infoleiste anzeigen"
+msgstr "Zusätzliche Infos in der Infoleiste"
 
 msgid "Additional motor options allow you to enter details from your motor's spec sheet so enigma can work out how long it will take to move the dish from one satellite to another satellite."
 msgstr "Mit zusätzlichen Motoroptionen können Sie Details aus dem Datenblatt Ihres Motors eingeben, sodass Sie herausfinden können, wie lange es dauert, die Antenne von einem Satelliten auf einen anderen zu bringen."
@@ -863,9 +857,8 @@ msgstr "Ausrichtung der Sendernamen"
 msgid "All"
 msgstr "Alle"
 
-#, fuzzy
 msgid "All active receivers in standby"
-msgstr "A/V-Receiver in den Standby versetzen"
+msgstr "Alle aktiven Receiver in Standby schicken"
 
 msgid "All ages"
 msgstr "Jedes Alter"
@@ -907,7 +900,7 @@ msgid "Allow 12bit"
 msgstr "12bit erlauben"
 
 msgid "Allow instantly toggle alternative infobars"
-msgstr ""
+msgstr "Erlaube Sofortumstellung der alternativen Infoleiste"
 
 msgid "Allow quitting movie player with exit"
 msgstr "Movieplayer mit Exit beenden"
@@ -931,13 +924,13 @@ msgid "Alphabetical under headings"
 msgstr "Alphabetisch nach Funktion"
 
 msgid "Also import at reboot/restart enigma2"
-msgstr "Auch bei (Enigma2-)Neustart importieren"
+msgstr "Auch beim (Enigma2-)Neustart importieren"
 
 msgid "Also import from the extension menu"
-msgstr "Auch aus dem Erweiterungsmenü importieren"
+msgstr "Importieren über das Erweiterungsmenü"
 
 msgid "Also import when box is leaving standby"
-msgstr "Auch importieren wenn die Box aus dem Standby geht"
+msgstr "Auch beim Einschalten aus Standby importieren"
 
 msgid "Also on standby"
 msgstr "Auch in Standby"
@@ -949,7 +942,7 @@ msgid "Alternative URL for images listed on FlashImage"
 msgstr "Alternative URL für Images gelistet in \"Flashe Image\""
 
 msgid "Alternative URLs for DVB-T/C or ATSC"
-msgstr "Alternative URLs für DVB-T/C oder ATSC"
+msgstr "Alternative Fallback-Receiver für DVB-T/C oder ATSC"
 
 msgid "Alternative numbering mode"
 msgstr "Alternativer Nummerierungs-Modus"
@@ -958,7 +951,7 @@ msgid "Alternative services tuner priority"
 msgstr "Tuner-Priorität bei alternativen Kanälen"
 
 msgid "Always hide infobar"
-msgstr "Infobar immer ausblenden"
+msgstr "Infoleiste immer ausblenden"
 
 msgid "Always include ECM in recordings"
 msgstr "ECM immer mitaufnehmen"
@@ -982,7 +975,7 @@ msgid "An unknown error occurred!"
 msgstr "Es ist ein unbekannter Fehler aufgetreten!"
 
 msgid "And will put your receiver in standby over "
-msgstr "Receiver in den Standby versetzen nach "
+msgstr "Standby in "
 
 msgid "Andorra"
 msgstr "Andorra"
@@ -1005,18 +998,17 @@ msgstr "Irgendeine Aktivität"
 msgid "Arabic"
 msgstr "Arabisch"
 
-#, fuzzy
 msgid "Are you sure to delete all cuts and marks?"
-msgstr "Sind Sie sicher alle gelöschten Images wiederherzustellen"
+msgstr "Alle Schnitte und Markierungen löschen?"
 
 msgid "Are you sure to delete image:"
-msgstr "Sind Sie sicher das Image zu löschen:"
+msgstr "Sind Sie sicher? Dieses Image wird gelöscht"
 
 msgid "Are you sure to purge all deleted user bouquets?"
 msgstr "Sind Sie sicher, alle gelöschten Userbouquets zu entfernen?"
 
 msgid "Are you sure to reboot to"
-msgstr "Sind Sie sicher neuzustarten zu"
+msgstr "Mit diesem Image starten: "
 
 #. TRANSLATORS: The user is asked to delete all satellite services from a specific orbital position after a configuration change
 #, python-format
@@ -1115,9 +1107,8 @@ msgstr "Audio PID"
 msgid "Audio PID%s, codec & lang"
 msgstr "Audio PID%s, Codec & Sprache"
 
-#, fuzzy
 msgid "Audio Selection Actions"
-msgstr "Skin Auswahl Aktionen"
+msgstr "Audio Auswahl Aktionen"
 
 msgid "Audio auto volume level"
 msgstr "Audio-Auto-Lautstärkepegel"
@@ -1210,13 +1201,11 @@ msgstr "Automatische Installation abgeschlossen"
 msgid "Autoinstalling please wait for packages being updated"
 msgstr "Automatische Installation, bitte warten bis alle Pakete geupdated sind"
 
-#, fuzzy
 msgid "Automatic"
 msgstr "Automatisch"
 
-#, fuzzy
 msgid "Automatic Language"
-msgstr "Automatische Sprachauswahl"
+msgstr "Auto-Sprachauswahl"
 
 msgid "Automatic Scan"
 msgstr "Automatische Suche"
@@ -1234,7 +1223,7 @@ msgid "Automatically put the TV in standby whenever the receiver goes into stand
 msgstr "Fernseher wird automatisch mit dem Receiver ausgeschaltet (Standby / Deep Standby)"
 
 msgid "Automatically run FastScan 90 seconds after each entry into standby and every 24 hours while remaining in standby. If a recording is in progress, retry after one hour. Select 'multi' to scan multiple providers."
-msgstr ""
+msgstr "Damit wird FastScan automatisch nach 90 Sekunden im Standby ausgeführt, danach alle 24 Stunden wenn der Reciever im Standby bleibt. Falls gerade eine Aufnahme läuft, erfolgt nach einer Stunde ein neuer Versuch. Wähle 'multi' um mehrere Anbieter zu scannen."
 
 msgid "Automatically start timeshift after"
 msgstr "Automatischer Timeshift-Start nach"
@@ -1268,7 +1257,7 @@ msgid "BER:"
 msgstr "BER:"
 
 msgid "BLUE"
-msgstr ""
+msgstr "BLAU"
 
 msgid "BOUQUET+"
 msgstr ""
@@ -1328,12 +1317,11 @@ msgstr "Einfache Info"
 msgid "Basque"
 msgstr "Baskisch"
 
-#, fuzzy
 msgid "Before sending the command to switch the TV to standby, the receiver can test if a device connected to the TV responds to a network 'ping'. If it does, instead of the 'standby' command the 'sourceinactive' command will be sent to the TV."
-msgstr "Receiver testet vor dem Umschalten des Fernsehers in den Standby-Modus, ob ein an den Fernseher angeschlossenes Gerät auf einen Netzwerk-Ping reagiert. Ist dies der Fall, wird anstelle des Befehls „Standby“ der Befehl „sourceinactive“ an den Fernseher gesendet."
+msgstr "Wenn 'Ja' wird der Fernseher nur dann in den Standby versetzt, wenn keines der am TV angeschlossenen Geräte auf einen Netzwerk-Ping antwortet."
 
 msgid "Before sending the command to switch the TV to standby, the receiver tests if all the other devices plugged to TV are in standby. If they are not, the 'sourceinactive' command will be sent to the TV instead of the 'standby' command."
-msgstr "Receiver sucht aktive HDMI-Geräte am TV und schaltet den TV nur dann in den Standby-Modus, wenn alles inaktiv ist."
+msgstr "Wenn Ja wird der Fernseher nur dann in den Standby versetzt, wenn alle anderen am TV angeschlossenenen Geräte im Standby sind."
 
 msgid "Begin time"
 msgstr "Startzeit"
@@ -1433,18 +1421,15 @@ msgstr "Bootdauer"
 msgid "Bosnia and Herzegovina"
 msgstr "Bosnien und Herzegowina"
 
-#, fuzzy
 msgid "Both panels"
-msgstr "Kanäle"
+msgstr "Beide "
 
 msgid "Botswana"
 msgstr "Botswana"
 
-#, fuzzy
 msgid "Bottom"
-msgstr "Unten"
+msgstr "Am Ende"
 
-#, fuzzy
 msgid "Bouquet down"
 msgstr "Bouquet -"
 
@@ -1458,7 +1443,7 @@ msgid "Brazil"
 msgstr "Brasilien"
 
 msgid "Brief help information for buttons in your current context."
-msgstr "Kurze Hilfe zu den Tasten in Ihrem aktuellen Kontext."
+msgstr "Kurze Hilfe zu den Tasten in Ihrem aktuellen Kontext"
 
 msgid "Brightness"
 msgstr "Helligkeit"
@@ -1627,13 +1612,11 @@ msgstr "Kanada"
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#, fuzzy
 msgid "Cancel any changed settings and exit"
-msgstr "Brechen Sie alle Textänderungen ab und beenden Sie sie"
+msgstr "Änderungen verwerfen und abbrechen"
 
-#, fuzzy
 msgid "Cancel any changed settings and exit all menus"
-msgstr "Änderungen am aktiven Skin zurücknehmen und alle Menüs schliessen"
+msgstr "Änderungen verwerfen und beenden"
 
 msgid "Cancel any changes to the currently active skin"
 msgstr "Änderungen am aktiven Skin zurücknehmen"
@@ -1701,12 +1684,11 @@ msgstr "Sprache ändern"
 msgid "Change PIN"
 msgstr "PIN ändern"
 
-#, fuzzy
 msgid "Change Password"
-msgstr "Passwort"
+msgstr "Passwort ändern"
 
 msgid "Change Root Password"
-msgstr ""
+msgstr "Root Passwort ändern"
 
 msgid "Change bouquets in quickzap"
 msgstr "Bouquet wechseln beim Quickzap"
@@ -1729,9 +1711,8 @@ msgstr "Schrittweite ändern"
 msgid "Change timer"
 msgstr "Timer ändern"
 
-#, fuzzy
 msgid "Change view mode"
-msgstr "Timer ändern"
+msgstr "Ansicht ändern"
 
 msgid "Channel"
 msgstr "Kanal"
@@ -1826,9 +1807,8 @@ msgstr ""
 "Prüfe Tuner %s\n"
 "DiSEqC Port %s für %s"
 
-#, fuzzy
 msgid "Children"
-msgstr "Chile"
+msgstr ""
 
 msgid "Children/Youth/Education/Science"
 msgstr "Kinder/Jugend/Bildung/Wissenschaft"
@@ -1852,7 +1832,7 @@ msgid "Choose bouquet"
 msgstr "Favoritenliste auswählen"
 
 msgid "Choose the option to correct invalid EPG data."
-msgstr "Wählen Sie die Option ungültige EPG-Daten zu korrigieren."
+msgstr "Mit dieser Option können fehlerhafte EPG-Daten korrigiert werden."
 
 msgid "Choose the order in which items are displayed in Help windows"
 msgstr "Wählen Sie die Reihenfolge, in der Elemente in Hilfefenstern angezeigt werden."
@@ -1879,17 +1859,16 @@ msgid "Choose whether to scan for free services only or whether to include paid/
 msgstr "Sendersuche nur nur nach frei empfangbaren Sendern oder auch nach verschlüsselten Sendern."
 
 msgid "Choose whether to use the streamrelay_whitelist file. The whitelist file should be disabled if you are using softcsa."
-msgstr ""
+msgstr "Einstellen, ob die streamrelay_whitelist Datei genutzt werden soll. Nicht aktivieren wenn iCAM (softcsa) genutzt wird!"
 
 msgid "Choose which tuner to configure."
-msgstr "Wählen Sie den Tuner aus."
+msgstr "Wählen Sie den Tuner."
 
 msgid "Christmas Island"
 msgstr "Weihnachtsinsel"
 
-#, fuzzy
 msgid "Ci Selection Actions"
-msgstr "Skin Auswahl Aktionen"
+msgstr ""
 
 msgid "Circular LNB"
 msgstr "Zirkuläres LNB"
@@ -1953,7 +1932,7 @@ msgid "Codec & lang%s"
 msgstr "Codec und Sprache%s"
 
 msgid "Collapse"
-msgstr ""
+msgstr "Reduzieren"
 
 msgid "Collection name"
 msgstr "Zusammenstellungsname"
@@ -1967,9 +1946,8 @@ msgstr "Kolumbien"
 msgid "Color"
 msgstr "Farbe"
 
-#, fuzzy
 msgid "Color Actions"
-msgstr "Skin Auswahl Aktionen"
+msgstr ""
 
 msgid "Color format"
 msgstr "Farbformat"
@@ -1987,7 +1965,7 @@ msgid "Command order"
 msgstr "Befehlsfolge"
 
 msgid "Command the TV to switch to the correct HDMI input when zap timers activate."
-msgstr "Sende Kommando zur Aktivierung des richtigen HDMI-Eingangs am TV, wenn Aufnahmetimer startet."
+msgstr "Sende ein 'Active Source' Kommando zur Aktivierung des richtigen HDMI-Eingangs am TV, wenn ein Umschalt-Timer startet."
 
 msgid "Commit info"
 msgstr "Änderungsinfos"
@@ -2013,9 +1991,8 @@ msgstr "Komplex (erlaubt Mischen versch. Ton-u. Bildformate)"
 msgid "Composition of the recording filenames"
 msgstr "Zusammensetzung des Aufnahme-Dateinamens"
 
-#, fuzzy
 msgid "Config List Actions"
-msgstr "Skin Auswahl Aktionen"
+msgstr ""
 
 msgid "Config Scan Details"
 msgstr "Konfiguriere Suchdetails"
@@ -2052,17 +2029,16 @@ msgid "Configure an additional delay to improve subtitle synchronisation."
 msgstr "Zusätzliche Verzögerung zur besseren Untertitel-Synchronisation."
 
 msgid "Configure default type for new timers."
-msgstr "Konfiguriere Standardtyp von neuen Timern."
+msgstr "Voreinstellung des Typs für neu erstellte Timer"
 
 msgid "Configure for how long the infobar will remain visible after activation."
-msgstr "Konfigurieren Sie wie lange die Infoleiste nach Einblendung sichtbar bleibt."
+msgstr "Konfiguriere, wie lange die Infoleiste nach Einblendung sichtbar bleibt."
 
-#, fuzzy
 msgid "Configure how long finished events should remain visible in the EPG. Useful when you need information about an event which has just finished, or has been delayed (or for plugins that support catchup)."
-msgstr "Konfigurieren Sie wie lange abgeschlossene Sendungen im EPG sichtbar bleiben. Nützlich, wenn Sie Informationen zu einer Sendung benötigen, die vor Kurzem endete bzw. etwas länger als geplant andauert."
+msgstr "Konfiguriere, wie lange frühere Sendungen im EPG erhalten bleiben. Nützlich, wenn Sie Informationen zu einer Sendung benötigen, die vor Kurzem endete bzw. etwas länger als geplant andauert."
 
 msgid "Configure how many channels are shown in the selection list."
-msgstr "Konfiguriere wie viele Sender in der Kanalauswahlliste angezeigt werden sollen."
+msgstr "Konfiguriere, wie viele Sender in der Kanalauswahlliste angezeigt werden sollen."
 
 msgid "Configure how recording filenames are constructed."
 msgstr "Zusammensetzung des Dateinamens einer Aufnahme festlegen."
@@ -2070,18 +2046,15 @@ msgstr "Zusammensetzung des Dateinamens einer Aufnahme festlegen."
 msgid "Configure how the fan should operate"
 msgstr "Lüfterverhalten konfigurieren"
 
-#, fuzzy
 msgid "Configure if and how crypto icons will be shown in the channel selection list (left alignment only available in single line mode)."
-msgstr "Konfigurieren Sie ob und wie Verschlüsselungssymbole in der Kanalauswahlliste angezeigt werden sollen."
+msgstr "Konfiguriere, ob und wie Verschlüsselungssymbole in der Kanalauswahl angezeigt werden. (bei zweizeiliger Kanalliste links nicht anwendbar)"
 
 msgid "Configure if and how long the latest service in Picture in Picture mode will be remembered."
 msgstr "Konfiguriere, ob und wie lange der letzte PiP-Kanal gespeichert wird."
 
-#, fuzzy
 msgid "Configure if and how service type icons will be shown in the channel selection list (left alignment only available in single line mode)."
 msgstr "Konfiguriere, ob Servicetyp-Symbole in der Kanalauswahlliste angezeigt werden sollen."
 
-#, fuzzy
 msgid "Configure if and how the record indicator will be shown in the channel selection list (left alignment only available in single line mode)."
 msgstr "Konfiguriere, ob Aufnahmesymbole in der Kanalauswahlliste angezeigt werden sollen."
 
@@ -2089,10 +2062,10 @@ msgid "Configure if and how wide columns will be shown in the channel selection 
 msgstr "Konfiguriere, ob und wie große Spalten in der Kanalauswahlliste angezeigt werden sollen."
 
 msgid "Configure if behind the subtitles a background is shown."
-msgstr "Konfiguration, ob bei Untertitel ein Hintergrund angezeigt werden soll."
+msgstr "Konfiguriere, ob bei Untertitel ein Hintergrund angezeigt werden soll."
 
 msgid "Configure if service picons will be shown in display (when supported by the skin)."
-msgstr "Konfigurieren Sie, ob Service-Pikons im Display angezeigt werden (wenn dies vom Skin unterstützt wird)."
+msgstr "Konfiguriere, ob Service-Pikons im Display angezeigt werden (wenn dies vom Skin unterstützt wird)."
 
 msgid "Configure if service picons will be shown in the channel selection list."
 msgstr "Falls aktiviert, werden Picons in der Kanalauswahlliste angezeigt."
@@ -2101,7 +2074,7 @@ msgid "Configure if the HDMI EDID checking should be bypassed as this might solv
 msgstr "Konfiguriere, ob die HDMI-EDID Überprüfung übersprungen werden soll, da dies womöglich Probleme mit einigen TVs löst."
 
 msgid "Configure if the subtitle should switch between normal, italic, bold and bolditalic"
-msgstr "Konfiguration ob Untertitel zwischen normal, kursiv, fett, und fettkursiv wechseln sollen."
+msgstr "Konfiguriere, ob die Schriftart zwischen normal, kursiv, fett, und fettkursiv wechseln soll."
 
 msgid "Configure interface"
 msgstr "Netzwerkkarte konfigurieren"
@@ -2113,7 +2086,7 @@ msgid "Configure remote control type"
 msgstr "Fernbedienungstyp einstellen"
 
 msgid "Configure separator type used in full description for separate short and extended descriptions."
-msgstr "Konfigurieren Sie den Trennzeichentyp, der in der vollständigen Beschreibung verwendet wird, für separate kurze und erweiterte Beschreibungen."
+msgstr "Wähle das Trennzeichen zwischen der kurzen und der erweiterten Sendungsbeschreibung wenn beide zusammengefügt sind."
 
 msgid "Configure the DiSEqC mode for this LNB."
 msgstr "Einstellen des DiSEqC-Modus für diesen LNB."
@@ -2137,7 +2110,7 @@ msgid "Configure the behavior when reaching the end of a movie, during movie pla
 msgstr "Verhalten beim Erreichen des Filmendes während der Film-Wiedergabe."
 
 msgid "Configure the border width of the subtitles. The dark border makes the subtitles easier to read on a light background."
-msgstr "Anpassung der Dicke des Untertitel-Rahmens. Mit dunklem Rahmen sind die Untertitel auf hellen Hintergrund leichter zu lesen."
+msgstr "Hier kann die Breite der Schriftumrandung festgelegt werden. Mit dunkler Umrandung sind die Untertitel auf hellem Hintergrund leichter zu lesen."
 
 msgid "Configure the brightness level of the front panel display during standby."
 msgstr "Anpassung der Helligkeit des Frontdisplays im Standby-Modus."
@@ -2146,7 +2119,7 @@ msgid "Configure the brightness level of the front panel display."
 msgstr "Anpassung der Helligkeit des Frontdisplays."
 
 msgid "Configure the color of the external subtitles, alternative (normal in white, italic in yellow, bold in cyan, underscore in green), white or yellow."
-msgstr "Farbe der externen Teletext-Untertitel bestimmen: Weiß, Gelb oder Alternativ (normal in Weiß, kursiv in Gelb, fett in Cyan, Unterstriche in Grün)."
+msgstr "Farbe der externen Teletext-Untertitel bestimmen: Weiß, Gelb oder Alternativ (normal in weiß, kursiv in gelb, fett in cyan, unterstrichen in grün)."
 
 msgid "Configure the color of the teletext subtitles."
 msgstr "Farbe der Teletext-Untertitel bestimmen."
@@ -2158,21 +2131,18 @@ msgid "Configure the cursor behaviour in the channel selection list. When openin
 msgstr "Bestimmt das Verhalten des Cursors in den Kanalauswahllisten. Beim Öffnen von Kanalauswahllisten kann der Cursor auf dem aktuellen Sender bleiben, oder bereits den darüber/darunter liegenden Kanal markieren, und man kann die B+ / B- Tasten umstellen."
 
 msgid "Configure the duration in hours the receiver should go to standby when the receiver is not controlled."
-msgstr "Konfiguriere den Zeitraum in Stunden, nach dem der Receiver in den Standby-Modus wechseln soll, wenn dieser nicht mehr gesteuert wird."
+msgstr "Konfiguriere ob und wann der Receiver in den Standby gehen soll, nachdem dieser nicht mehr bedient wurde."
 
 msgid "Configure the duration in minutes for the screensaver."
-msgstr "Konfiguriert die Dauer in Minuten bis zum Start des Bildschirmschoners."
+msgstr "Konfiguriere die Dauer in Minuten bis zum Start des Bildschirmschoners."
 
-#, fuzzy
 msgid "Configure the duration in minutes for the sleeptimer. Select this entry and press blue to start/restart the sleeptimer or use yellow for stop active sleeptimer."
-msgstr ""
-"Konfiguriere den Zeitraum in Minuten für den Ausschalt-Timer. Mit den\n"
-"Steuerkreuz-Tasten links / rechts wählen, und danach mit Taste OK oder grün bestätigen um den Ausschalt-Timer zu starten / stoppen"
+msgstr "Konfiguriere die Zeit für den Sleeptimer. Drücke danach die Taste BLAU bzw. GELB um den Sleeptimer zu aktivieren / deaktivieren."
 
 msgid "Configure the duration when the receiver should go to shut down in case the receiver is in standby mode."
 msgstr ""
-"Konfiguriert die Dauer wann der Receiver ausgeschaltet werden soll, falls er sich im\n"
-"Standby-Modus befindet."
+"Konfiguriere, ob und nach wievielen Minuten der Receiver ausgeschaltet werden soll,\n"
+"wenn er sich im Standby-Modus befindet."
 
 msgid "Configure the first audio language (highest priority)."
 msgstr "Wahl der ersten Audiospur-Sprache (höchste Priorität)."
@@ -2322,13 +2292,13 @@ msgid "Configure this tuner using simple or advanced options, or loop it through
 msgstr "Konfigurieren Sie diesen Tuner mit einfachen oder erweiterten Optionen oder als Loop-Through, kopieren Sie die Konfiguration von einem anderen Tuner oder deaktivieren Sie ihn."
 
 msgid "Configure when the set-top box should enter standby after startup or restart."
-msgstr ""
+msgstr "Konfigurieren ob der Receiver nach Neustart in den Standby gehen soll."
 
 msgid "Configure where completed timers show up in the timer list."
 msgstr "Position beendeter Timer in der Timerliste."
 
 msgid "Configure whether (and for how long) a second infobar will be shown when OK is pressed twice. The second infobar contains additional information about the current channel."
-msgstr "Anpassung ob (und wie lange) eine zweite Infoleiste bei erneuter Betätigung der OK-Taste angezeigt werden soll. Diese zeigt zusätzliche Informationen über den Kanal an."
+msgstr "Anpassung ob (und wie lange) die zweite Infoleiste bei erneuter Betätigung der OK-Taste angezeigt werden soll. Damit können weitere Kanal- und Sendungsinformationen angezeigt werden."
 
 msgid "Configure whether multi channel PCM sound should be enabled."
 msgstr "Konfigurieren Sie, ob Mehrkanal-PCM-Sound aktiviert werden soll."
@@ -2337,7 +2307,7 @@ msgid "Configure whether multi channel sound tracks should be downmixed to stere
 msgstr "Heruntermischen von Multi-Kanal-Sound zu Stereo."
 
 msgid "Configure whether or not a rotor position will be displayed on the infobar"
-msgstr "Konfigurieren Sie ob die Rotorposition in der Infobar angezeigt werden soll oder nicht"
+msgstr "Konfigurieren Sie ob die Rotorposition in der Infoleiste angezeigt werden soll oder nicht"
 
 msgid "Configure whether or not an icon should be shown when your motorized dish is moving."
 msgstr "Anzeige eines Hinweissymbols bei Bewegung der motorisierten Antenne."
@@ -2417,9 +2387,8 @@ msgstr "Konsultieren Sie das Datenblatt Ihres Motors für diese Information oder
 msgid "Content does not fit on DVD!"
 msgstr "Inhalt passt nicht auf die DVD!"
 
-#, fuzzy
 msgid "Context Menu"
-msgstr "Kanal-Kontextmenü"
+msgstr "Kontextmenü"
 
 msgid "Continue playback"
 msgstr "Abspielen fortsetzen"
@@ -2443,7 +2412,7 @@ msgid "Copy to bouquets"
 msgstr "In Bouquets kopieren"
 
 msgid "Correct invalid EPG data"
-msgstr "Ungültige EPG-Daten korrigieren"
+msgstr "Fehlerhafte EPG-Daten korrigieren"
 
 msgid "Costa Rica"
 msgstr "Costa Rica"
@@ -2487,7 +2456,7 @@ msgid "Create DVD-ISO"
 msgstr "DVD-ISO erstellen"
 
 msgid "Create a separate bouquet for radio services. When disabled, radio services are included in the TV bouquet."
-msgstr ""
+msgstr "Diese Einstellung legt fest, ob für Radiosender ein separates Bouquet angelegt werden soll. Falls nicht, werden die Radiosender ins TV Bouquet eingefügt."
 
 msgid "Create directory"
 msgstr "Verzeichnis erstellen"
@@ -2544,7 +2513,7 @@ msgid "Current mode: %s \n"
 msgstr "Aktueller Modus: %s \n"
 
 msgid "Current password incorrect"
-msgstr ""
+msgstr "Inkorrektes Passwort"
 
 msgid "Current rotor position: "
 msgstr "Aktuelle Rotor-Position: "
@@ -2573,9 +2542,8 @@ msgstr "Gewünschte Sprungzeit für '7'/'9'-Tasten"
 msgid "Customize"
 msgstr "Receiver-Einstellungen"
 
-#, fuzzy
 msgid "Customize OpenWebIF settings for fallback receiver"
-msgstr "Reserve-Tuner in den OpenWebIF Einstellungen anpassen"
+msgstr "Anpassung für das OpenWebIF des Fallback-Receivers"
 
 msgid "Customize channel list cursor behavior"
 msgstr "Cursor-Verhalten in Kanalauswahlliste einstellen"
@@ -2651,9 +2619,8 @@ msgstr "DVB-Treiberversion: "
 msgid "DVB subtitle black transparency"
 msgstr "Schwarztransparenz DVB-Untertitel"
 
-#, fuzzy
 msgid "DVB subtitles color filter"
-msgstr "DVB-Untertitel-Farbfilter"
+msgstr "DVB-Untertitel Farbfilter"
 
 msgid "DVB type"
 msgstr "DVB-Typ"
@@ -2712,9 +2679,8 @@ msgstr "Datum"
 msgid "Date/time input"
 msgstr "Zeit/Datum-Eingabe"
 
-#, fuzzy
 msgid "Deactivate iCAM descrambling"
-msgstr "Einstellungen"
+msgstr "iCAM deaktivieren"
 
 msgid "Debug"
 msgstr "Debug"
@@ -2723,17 +2689,16 @@ msgid "Debug to file"
 msgstr "Debuggen in Datei"
 
 msgid "Decoder release strategy"
-msgstr ""
+msgstr "Decoder Freigabe"
 
 msgid "Decoder start delay"
 msgstr ""
 
-#, fuzzy
 msgid "Decoder start timeout"
-msgstr "Runde Startzeit auf"
+msgstr ""
 
 msgid "Deep Standby LED"
-msgstr "Tiefschlaf / Ausschalten"
+msgstr "Tiefschlaf LED"
 
 msgid "Deep standby"
 msgstr "Tiefschlaf / Ausschalten"
@@ -2757,7 +2722,7 @@ msgstr "Standard Timertyp"
 msgid "Default+Picon"
 msgstr "Voreinstellung+Picon"
 
-#, fuzzy, python-format
+#, python-format
 msgid "Default: '%s'."
 msgstr "Voreinstellung: '%s'."
 
@@ -2765,7 +2730,7 @@ msgid "Define additional delay in milliseconds before start of http(s) streams, 
 msgstr "Zusätzliche Verzögerung in Millisekunden vor dem Start von http(s)-Streams, z.B. um Verbindung zu Remote-Tuner aufzubauen oder bei einem komplexen DiSEqC-Setup."
 
 msgid "Define the location of the EPG Cache file."
-msgstr "Legen Sie den Speicherort der EPG-Cache-Datei fest."
+msgstr "Legt den Speicherort der EPG-Cache-Datei fest."
 
 msgid "Delay after change voltage before switch command"
 msgstr "Verzögerung nach Spannungsänderung vor Switch-Kommando"
@@ -2807,7 +2772,7 @@ msgid "Delay after voltage change before motor command"
 msgstr "Verzögerung nach Spannungsänderung vor Motor-Kommandos"
 
 msgid "Delay before key repeat starts:"
-msgstr "Eingabewiederholung starten:"
+msgstr "Verzögerung bevor Tastenwiederholung startet"
 
 msgid "Delay before sequence repeat"
 msgstr "Verzögerung bevor Sequenz wiederholt wird"
@@ -2845,11 +2810,9 @@ msgstr "Image löschen"
 msgid "Delete all the text"
 msgstr "Kompletten Text löschen"
 
-#, fuzzy
 msgid "Delete character to left of cursor or select AM times"
 msgstr "Löschen Sie das Zeichen links vom Cursor"
 
-#, fuzzy
 msgid "Delete character under cursor or select PM times"
 msgstr "Löschen Sie das Zeichen unterm Cursor"
 
@@ -2901,36 +2864,33 @@ msgstr "Empfangene HTTP-Streams entschlüsseln"
 msgid "Descramble sending http streams"
 msgstr "Gesendete HTTP-Streams entschlüsseln"
 
-#, fuzzy
 msgid "Descramble service via streamrelay port"
-msgstr "Port zum Entschlüsseln von empfangenen Streamrelay-Streams"
+msgstr "Streamrelay Port"
 
-#, fuzzy
 msgid "Descramble service via streamrelay url"
-msgstr "URL zum Entschlüsseln von empfangenen Streamrelay-Streams"
+msgstr "Streamrelay URL"
 
 msgid "Description"
 msgstr "Beschreibung"
 
 msgid "Destination of fallback remote receiver"
-msgstr "Reserve-Tuner auswählen"
+msgstr "Hier wird der Fallback-Receiver ausgewählt bzw. eingetragen. Die URL muss vollständig, inklusive 'http://' und Port-Nummer (standard: 8001), eingegeben werden, z.B. http://zweite_box:8001."
 
 msgid "Destination of fallback remote receiver for ATSC"
-msgstr "Hostname oder URL vom Reserve-Tuner für ATSC"
+msgstr "URL oder IP-Adresse des Fallback-Receivers für ATSC"
 
 msgid "Destination of fallback remote receiver for DVB-C"
-msgstr "Hostname oder URL vom Reserve-Tuner für DVB-C"
+msgstr "URL oder IP-Adresse des Fallback-Receivers für DVB-C"
 
 msgid "Destination of fallback remote receiver for DVB-T"
-msgstr "Hostname oder URL vom Reserve-Tuner für DVB-T"
+msgstr "URL oder IP-Adresse des Fallback-Receivers für DVB-T"
 
-#, fuzzy, python-format
+#, python-format
 msgid "Detect box%s via network"
-msgstr "WLAN-Netzwerk auswählen"
+msgstr "Receiver %s über Netzwerk finden"
 
-#, fuzzy
 msgid "Detect other boxes before standby"
-msgstr "Andere Geräte vor dem Standby erkennen"
+msgstr "Andere Receiver vor dem Standby abfragen"
 
 msgid "Detected NIMs:"
 msgstr "Erkannte Tuner:"
@@ -2981,9 +2941,8 @@ msgstr "Entfernen digitaler Konturen"
 msgid "Direct playback of linked titles without menu"
 msgstr "Direkte Wiedergabe verknüpfter Titel ohne Menü"
 
-#, fuzzy
 msgid "Direction Actions"
-msgstr "Skin Auswahl Aktionen"
+msgstr "Richtung Aktionen"
 
 msgid "Directory"
 msgstr "Verzeichnis"
@@ -3015,14 +2974,13 @@ msgid "Disable current event but not coming events"
 msgstr "Aktuelles Ereignis abbrechen, aber kommende ausführen"
 
 msgid "Disable iCAM descrambling(Off), enable iCAM decryption by whitelist(Whitelist) or use automatic detection of iCAM descrambling(Auto)."
-msgstr ""
+msgstr "Konfiguration, wie iCAM genutzt wird: Aus, über eine Whitelist oder mit automatischer Erkennung der iCAM Kanäle."
 
 msgid "Disable move mode"
 msgstr "Verschiebemodus ausschalten"
 
-#, fuzzy
 msgid "Disable operator profiles"
-msgstr "Verfügbare Formatierungsvariablen"
+msgstr ""
 
 msgid "Disable timer"
 msgstr "Timer deaktivieren"
@@ -3061,13 +3019,13 @@ msgid "Display message before playing next movie"
 msgstr "Eine Meldung anzeigen, bevor der nächste Film gestartet wird"
 
 msgid "Display movie length in movielist (except single line style)."
-msgstr "Anzeige Filmlänge in Movielist (außer Single-Line-Stil)."
+msgstr "Damit kann die Aufnahmelänge in der Filmliste angezeigt werden (nicht bei einzeiliger Listenansicht)."
 
 msgid "Display setup"
 msgstr "Display-Einstellungen"
 
 msgid "Display the virtual keyboard for data entry"
-msgstr ""
+msgstr "Virtuelle Tastatur für die Dateneingabe anzeigen"
 
 msgid "Djibouti"
 msgstr "Dschibuti"
@@ -3109,9 +3067,8 @@ msgstr ""
 "Wollen Sie das Dateisystem wirklich überprüfen?\n"
 "Die Überprüfung kann einige Zeit in Anspruch nehmen!"
 
-#, fuzzy
 msgid "Do you really want to clear this playlist?"
-msgstr "%s wirklich löschen?"
+msgstr "Die Playlist wirklich löschen?"
 
 #, python-format
 msgid "Do you really want to delete %s?"
@@ -3152,7 +3109,7 @@ msgid "Do you really want to stop current event and delete timer %s?"
 msgstr "Soll die aktuelle Aufnahme gestoppt und der Timer gelöscht werden %s?"
 
 msgid "Do you want this?"
-msgstr "Wollen Sie das wirklich?"
+msgstr "Einverstanden?"
 
 msgid "Do you want to autorestore settings?"
 msgstr "Wollen Sie Settings automatisch wiederherstellen?"
@@ -3204,9 +3161,8 @@ msgstr "Wollen Sie die Wiedergabe an der letzten Stelle fortsetzen?"
 msgid "Do you want to select a different skin?"
 msgstr "Wollen Sie einen anderen Skin auswählen?"
 
-#, fuzzy
 msgid "Do you want to update the package:\n"
-msgstr "Wollen Sie das Paket entfernen:\n"
+msgstr "Wollen Sie das Paket aktualisieren?\n"
 
 #, python-format
 msgid "Do you want to update your receiver to %s?"
@@ -3224,9 +3180,8 @@ msgstr "Dominikanische Republik"
 msgid "Don't save and stop timeshift"
 msgstr "Nicht speichern und Timeshift beenden"
 
-#, fuzzy
 msgid "Don't show default"
-msgstr "Voreinstellung nicht anzeigen"
+msgstr "Nein"
 
 msgid "Don't stop current event but disable coming events"
 msgstr "Aktuelles Ereignis nicht beenden, aber alle zukünftige Ereignisse deaktivieren"
@@ -3275,9 +3230,8 @@ msgstr "Herunterladen"
 msgid "Downloading Image"
 msgstr "Image wird herunterladen"
 
-#, fuzzy
 msgid "Downloading a new packet list. Please wait..."
-msgstr "Lade Plugin-Informationen. Bitte warten…"
+msgstr "Lade Plugin-Liste. Bitte warten…"
 
 msgid "Downloading plugin information. Please wait..."
 msgstr "Lade Plugin-Informationen. Bitte warten…"
@@ -3289,7 +3243,7 @@ msgid "Drama and Films"
 msgstr "Film/Drama"
 
 msgid "Drop unconfigured satellites"
-msgstr "Unkonfigurierte Satelliten löschen"
+msgstr "Unkonfigurierte Satelliten ignorieren"
 
 msgid "Dutch"
 msgstr "Niederländisch"
@@ -3321,7 +3275,7 @@ msgstr "Wähle Vorgang"
 
 #, fuzzy
 msgid "EPG filter switching"
-msgstr "PID Filterung"
+msgstr "EPG-Filter umschalten"
 
 msgid "EPG language selection 1"
 msgstr "EPG Sprachwahl 1"
@@ -3463,7 +3417,7 @@ msgstr "Aktiviere automatischen Fastscan"
 
 #, python-format
 msgid "Enable auto fastscan for %s"
-msgstr "Aktiviere automatischen schnellen Kanalscan für %s"
+msgstr "Aktiviere automatischen FastScan für %s"
 
 msgid "Enable bluetooth audio"
 msgstr "Bluetooth-Audio aktivieren"
@@ -3475,21 +3429,19 @@ msgid "Enable bouquet selection in multi-EPG"
 msgstr "Aktiviere die Bouquet-Auswahl im Multi-EPG"
 
 msgid "Enable fallback remote receiver"
-msgstr "Aktiviere Reserve-Tuner"
+msgstr "Aktiviere Fallback-Receiver"
 
 msgid "Enable favourites edit"
 msgstr "Favoriteneditor anschalten"
 
-#, fuzzy
 msgid "Enable filtering in SingleEPG"
-msgstr "Filtern in Single EPG"
+msgstr "Einzel-EPG Zeitfilter"
 
 msgid "Enable freesat EPG"
 msgstr "Aktiviere Freesat EPG"
 
-#, fuzzy
 msgid "Enable import timer from fallback receiver"
-msgstr "Timer vom Reserve-Tuner importieren"
+msgstr "Timer vom Fallback-Receiver importieren"
 
 msgid "Enable move mode"
 msgstr "Verschiebemodus aktivieren"
@@ -3507,13 +3459,13 @@ msgid "Enable power off timer"
 msgstr "Aktiviere Ausschalt-Timer"
 
 msgid "Enable remote enigma2 receiver to be tried to tune into services that cannot be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner. Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_box:8001."
-msgstr "Aktiviert einen Reserve-Tuner, der versucht wird wenn ein Sender lokal nicht empfangen werden kann. (z.B. wenn Tuner belegt oder Sender lokal nicht verfügbar ist). Angabe der kompletten URL inklusive http:// und Port-Nummer (normal ...:8001), z.B. http://zweite_box:8001 notwendig."
+msgstr "Aktiviert einen Fallback-Receiver (Reserve-Tuner), der benutzt wird wenn ein Sender lokal nicht empfangen werden kann, z.B. weil alle Tuner belegt sind oder der Sender lokal nicht verfügbar ist."
 
 msgid "Enable setting a time interval for filtering events in SingleEPG using the 'Stop' button."
-msgstr "Aktiviere einen Zeitintervall um Ereignisse im Single EPG zu filtern. Einstellung mit 'Stop'-Taster."
+msgstr "Zeigt im Einzel-EPG nur Sendungen eines bestimmten Zeitintervalls an. Benutze die STOP-Taste im Einzel-EPG um den Zeitfilter anzuwenden."
 
 msgid "Enable sorting by rating under the yellow button in SingleEPG."
-msgstr ""
+msgstr "Aktiviert 'Sortierung nach Bewertung' mit der Taste GELB im Einzel-EPG."
 
 msgid "Enable teletext caching"
 msgstr "Aktiviere Teletext-Cache"
@@ -3525,16 +3477,13 @@ msgid "Enable timer conflict detection"
 msgstr "Aktiviere Timer-Konflikt-Erkennung"
 
 msgid "Enable to display all true/false, yes/no, on/off and enable/disable set up options as a graphical switch."
-msgstr ""
-"Wenn aktiviert, werden alle Einstell-Optionen für\n"
-"“Ja / Nein”, “Wahr / Falsch”,  “Ein / Aus” und\n"
-"“Ein- / Ausschalten” als grafischer Schalter angezeigt."
+msgstr "Zeige Ja/Nein (An/Aus) Optionen als grafischen Schalter."
 
 msgid "Enable volume control with arrow buttons"
 msgstr "Aktiviere Lautstärkeregelung mit Pfeiltasten"
 
 msgid "Enable wakeup timer"
-msgstr "Aktiviere Aufwach-Timer"
+msgstr "Aktiviere Weck-Timer"
 
 msgid "Enable zapping with CH+/-, B+/-, P+/-"
 msgstr "Aktiviere Kanalumschalten mit CH+/-, B+/-, P+/-"
@@ -3567,16 +3516,16 @@ msgid "End favourites edit"
 msgstr "Favoriteneditor beenden"
 
 msgid "End of the time interval during which events must begin to be displayed. If the filter is active, use keys 3 and 6 to adjust the end time, and key 0 to save."
-msgstr "Ende des Zeitintervalls, in dem Ereignisse angezeigt werden. Wenn der Filter aktiv ist, verwenden Sie die Tasten 3 und 6, um die Endzeit anzupassen, und die Taste 0, um zu speichern."
+msgstr "Ende des Zeitintervalls, für das Ereignisse angezeigt werden. Wenn der Filter aktiv ist, verwenden Sie die Tasten 3 und 6, um die Endzeit anzupassen, und die Taste 0, um zu speichern."
 
 msgid "End time"
 msgstr "Endzeit"
 
 msgid "End time to ignore inactivity sleeptimer"
-msgstr "Endzeit zum Ignorieren des Inaktivitäts-Ausschalt-Timers"
+msgstr "Endzeit zum Ignorieren des Inaktivitäts-Sleeptimers"
 
 msgid "End time to ignore shutdown in standby"
-msgstr "Endzeit kein Wechsel vom Standby in den Deep-Standby"
+msgstr "Kein Wechsel vom Standby in den Deep-Standby bis"
 
 msgid "English"
 msgstr "Englisch"
@@ -3596,7 +3545,7 @@ msgid "Enter"
 msgstr "Enter"
 
 msgid "Enter IP address"
-msgstr "Geben Sie die IP-Adresse ein"
+msgstr "IP-Adresse eingeben"
 
 msgid "Enter PIN"
 msgstr "PIN eingeben"
@@ -3607,12 +3556,11 @@ msgstr "PIN-Code eingeben"
 msgid "Enter URL"
 msgstr "URL eingeben"
 
-#, fuzzy
 msgid "Enter an URL where alternative images could be listed for FlashImage."
-msgstr "Wähle eine URL wo alternative Images im Menü \"Flashe Image\" gelistet werden können. Wechsel zu \"All\" für automatischen Zugriff auf viele gelistete Images."
+msgstr "Hier kann eine alternative Quelle für Images eingetragen werden."
 
 msgid "Enter current password"
-msgstr ""
+msgstr "Aktuelles Passwort eingeben"
 
 msgid "Enter if you are in the east or west hemisphere."
 msgstr "Geben Sie ein, wenn Sie sich in der östlichen oder westlichen Hemisphäre befinden."
@@ -3624,7 +3572,7 @@ msgid "Enter main menu..."
 msgstr "Öffne Hauptmenü…"
 
 msgid "Enter new password"
-msgstr ""
+msgstr "Neues Passwort eingeben"
 
 msgid "Enter persistent PIN code"
 msgstr "Dauerhaften PIN-Code eingeben"
@@ -3752,7 +3700,7 @@ msgid "Event View EPG Actions"
 msgstr "Sendungsübersicht Menü"
 
 msgid "Event font size (relative to skin size)"
-msgstr "Sendung Schriftgröße (relativ zur Skingröße)"
+msgstr "Schriftgröße Sendungsname (relativ zur Skingröße)"
 
 msgid "Event name first"
 msgstr "Ereignisname zuerst"
@@ -3879,13 +3827,13 @@ msgid "Externally powered"
 msgstr "Extern mit Strom versorgt"
 
 msgid "Extra end time to ignore inactivity sleeptimer"
-msgstr "Zusätzliche Endzeit, um den Inaktivitäts-Ausschalt-Timer zu ignorieren"
+msgstr "Zusätzliche Endzeit, um den Inaktivitäts-Sleeptimer zu ignorieren"
 
 msgid "Extra motor options"
 msgstr "Zusätzliche Motor-Optionen"
 
 msgid "Extra start time to ignore inactivity sleeptimer"
-msgstr "Zusätzliche Startzeit, um den Inaktivitäts-Ausschalt-Timer zu ignorieren"
+msgstr "Zusätzliche Startzeit, um den Inaktivitäts-Sleeptimer zu ignorieren"
 
 msgid "F"
 msgstr "F"
@@ -3896,9 +3844,8 @@ msgstr "FEHLGESCHLAGEN"
 msgid "FASTFORWARD"
 msgstr ""
 
-#, fuzzy
 msgid "FAV"
-msgstr "FTA"
+msgstr ""
 
 msgid "FAVORITES"
 msgstr ""
@@ -3980,34 +3927,34 @@ msgid "Fallback API did not return a valid result."
 msgstr "Fallback API führt zu fehlerhaften Ergebnissen."
 
 msgid "Fallback Timer"
-msgstr "Reserve-Timer"
+msgstr "Fallback-Timer"
 
 msgid "Fallback remote receiver"
-msgstr "Reserve-Tuner"
+msgstr "Fallback-Receiver"
 
 msgid "Fallback remote receiver IP"
-msgstr "Reserve-Tuner IP"
+msgstr "IP-Adresse des Fallback-Receivers"
 
 msgid "Fallback remote receiver Port"
-msgstr "Reserve-Tuner Port"
+msgstr "Port des Fallback-Receivers"
 
 msgid "Fallback remote receiver URL"
-msgstr "Reserve-Tuner URL"
+msgstr "URL des Fallback-Receivers"
 
 msgid "Fallback remote receiver for ATSC"
-msgstr "Reserve-Tuner für ATSC"
+msgstr "Fallback-Receiver für ATSC"
 
 msgid "Fallback remote receiver for DVB-C"
-msgstr "Reserve-Tuner für DVB-C"
+msgstr "Fallback-Receiver für DVB-C"
 
 msgid "Fallback remote receiver for DVB-T"
-msgstr "Reserve-Tuner für DVB-T"
+msgstr "Fallback-Receiver für DVB-T"
 
 msgid "Fallback remote receiver setup"
-msgstr "Reserve-Tuner Einstellungen"
+msgstr "Fallback-Receiver"
 
 msgid "Fallback tuner setup"
-msgstr "Reserve-Tuner-Einstellung"
+msgstr "Fallback-Receiver Einstellung"
 
 msgid "False"
 msgstr "Falsch"
@@ -4049,19 +3996,19 @@ msgid "Fast DiSEqC"
 msgstr "Schnelles DiSEqC"
 
 msgid "Fast epoch"
-msgstr "Schnell Zeitraum"
+msgstr ""
 
 msgid "Fast forward speeds"
 msgstr "Vorspulgeschwindigkeiten"
 
 msgid "FastScan"
-msgstr "Fast-Scan"
+msgstr "FastScan"
 
 msgid "FastScan may rename existing services and prevent them from being updated by a regular scan. FastScan updates still work. Disabling this option will not restore the original names or regular scan updates. To restore them, scan the services again with 'Clear before scan' set to 'Yes'."
-msgstr ""
+msgstr "Falls aktiviert, könnte FastScan bestehende Kanäle umbenennen und damit verhindern, dass sie bei einem regulären Scan aktualisiert werden. Das nachträgliche Deaktivieren dieser Option wird die ursprünglichen Kanalnamen nicht wiederherstellen. Dafür müsste ein regulärer Scan erfolgen, mit der Einstellung 'Sender vor der Suche löschen'."
 
 msgid "Fastscan"
-msgstr "Fast-Scan"
+msgstr "FastScan"
 
 msgid "Favourites"
 msgstr "Favoriten"
@@ -4097,7 +4044,7 @@ msgid "Finetune"
 msgstr "Feineinstellung"
 
 msgid "Finetune the auto DiSEqC order to in your situation the satellites could be found faster."
-msgstr "Feineinstellung der automatischen DiSEqC-Reihenfolge auf die individuelle Situation damit Satelliten schneller gefunden werden können"
+msgstr "Feineinstellung der automatischen DiSEqC-Reihenfolge auf die individuelle Situation, damit Satelliten schneller gefunden werden können"
 
 msgid "Finished"
 msgstr "Beendet"
@@ -4149,22 +4096,22 @@ msgid "Flat by position on remote"
 msgstr "Flach nach Position auf der Fernbedienung"
 
 msgid "For this box, the network connection can also be used for detection."
-msgstr ""
+msgstr "Diesen Receiver auch über das Netzwerk ermitteln."
 
 msgid "For universal LNBs, leave set to 'yes'. Select 'no' only for special setups requiring a fixed 14V supply without the 22kHz tone."
-msgstr ""
+msgstr "Für Universal-LNB's auf Ja lassen. Für Anlagen, die eine feste 14V Spannung ohne 22kHz Signal benötigen, auf Nein stellen."
 
 msgid "Force legacy signal stats"
 msgstr "Erzwinge Legacy-Signal-Statistiken"
 
 msgid "Force power off (even when not in standby)"
-msgstr "Schnelles herunterfahren (immer, wenn nicht standby)"
+msgstr "Herunterfahren auch wenn nicht im Standby"
 
 msgid "Force zap to recording service in standby"
 msgstr "Umschalten um Aufnahme in Standby zu erzwingen"
 
 msgid "Forces deep standby, even when not in standby mode. Scheduled recordings remain unaffected."
-msgstr "Erzwingt Deep-Standby, auch wenn es sich nicht im Standby-Modus befindet. Geplante Aufnahmen bleiben davon unberührt."
+msgstr "Erzwingt Deep-Standby, auch wenn der Receiver nicht im Standby-Modus ist. Geplante Aufnahmen sind davon nicht betroffen."
 
 msgid "Format"
 msgstr "Format"
@@ -4228,7 +4175,7 @@ msgid "Frontprocessor version: %s"
 msgstr "Frontprozessor-Version: %s"
 
 msgid "Full description separator"
-msgstr "Vollständige Beschreibung"
+msgstr "Trennzeichen für Sendungsbeschreibung"
 
 #. TRANSLATORS: (aspect ratio policy: display as fullscreen, even if the content aspect ratio does not match the screen ratio)
 msgid "Full screen"
@@ -4243,9 +4190,8 @@ msgstr "Auflösung Vollansicht"
 msgid "Fullbackup Images"
 msgstr "Fullbackup Images"
 
-#, fuzzy
 msgid "Function Key Actions"
-msgstr "Funktion der OK Taste"
+msgstr ""
 
 msgid "Function of OK button"
 msgstr "Funktion der OK-Taste"
@@ -4267,7 +4213,7 @@ msgid "GMEPG Select Actions"
 msgstr "Wähle Vorgang"
 
 msgid "GREEN"
-msgstr ""
+msgstr "GRÜN"
 
 msgid "GUI Settings"
 msgstr "GUI-Einstellungen"
@@ -4457,7 +4403,7 @@ msgid "HD"
 msgstr "HD"
 
 msgid "HD list"
-msgstr "HD-Liste"
+msgstr "Verwende die FastScan HD-Liste"
 
 msgid "HDMI"
 msgstr "HDMI"
@@ -4486,9 +4432,8 @@ msgstr "HDMI-CEC-Adresse"
 msgid "HDMI-CEC setup"
 msgstr "HDMI-CEC-Konfiguration"
 
-#, fuzzy
 msgid "HDMI-In"
-msgstr "HDMI"
+msgstr "HDMI-In"
 
 msgid "HDR10 support"
 msgstr "HDR10 Unterstützung"
@@ -4515,7 +4460,7 @@ msgid "Handle standby from TV"
 msgstr "Receiver mit Fernseher in den Standby versetzen"
 
 msgid "Handle wakeup from TV"
-msgstr "Receiver mit Fernseher aufwachen"
+msgstr "Receiver mit Fernseher aufwecken"
 
 msgid "Hard disk"
 msgstr "Festplatte"
@@ -4547,11 +4492,9 @@ msgstr "Hebräisch"
 msgid "Help"
 msgstr ""
 
-#, fuzzy
 msgid "Help Actions"
-msgstr "Wähle Vorgang"
+msgstr ""
 
-#, fuzzy
 msgid "Help Screen"
 msgstr "Hilfebildschirm"
 
@@ -4630,9 +4573,8 @@ msgstr "Tastenkombination Einstellungen"
 msgid "Hotkey"
 msgstr "Tastenbelegung"
 
-#, fuzzy
 msgid "Hotkey Actions"
-msgstr "Weiterbildung"
+msgstr ""
 
 msgid "Hotkey Panic"
 msgstr "Tastenkombination \"Panik-Taste\""
@@ -4682,15 +4624,14 @@ msgstr "INFO"
 msgid "INS"
 msgstr "Einfg"
 
-#, fuzzy
 msgid "IP"
-msgstr "I"
+msgstr "IP"
 
 msgid "IP address"
 msgstr "IP-Adresse"
 
 msgid "IP of fallback remote receiver"
-msgstr "IP des Reserve-Tuners"
+msgstr "IP-Adresse des Fallback-Receivers"
 
 msgid "ISO file is too large for this filesystem!"
 msgstr "Die ISO-Datei ist für dieses Dateisystem zu groß!"
@@ -4699,34 +4640,34 @@ msgid "ISO path"
 msgstr "ISO-Ausgabepfad"
 
 msgid "Iceland"
-msgstr "Iceland"
+msgstr "Island"
 
 msgid "Icons"
 msgstr "Symbole"
 
 msgid "If an action is user-configurable, its help entry will be flagged (C)"
-msgstr ""
+msgstr "Tastenaktionen, die vom Benutzer konfiguriert werden können, sind mit (C) gekennzeichnet."
 
 msgid "If disabled, underline characters in file and directory names are not shown and are replaced with spaces."
-msgstr "Wenn deaktiviert, werden Unterstriche in Dateien und Verzeichnissen durch Leerzeichen ersetzt angezeigt."
+msgstr "Wenn deaktiviert, werden Unterstriche in Dateien und Verzeichnisnamen als Leerzeichen angezeigt."
 
 msgid "If enabled, a log will be kept of CEC protocol traffic ('hdmicec.log')"
 msgstr "Wenn aktiviert, so wird ein \"hdmi.log\" erstellt."
 
 msgid "If enabled, bookmarks will be updated with the new location when you move or copy a recording."
-msgstr "Wenn aktiviert, dann wird das Lesezeichen mit Aufnahmeverzeichniss aktualisiert."
+msgstr "Wenn aktiviert, dann wird das Lesezeichen aktuell gehalten wenn eine Aufnahme verschoben wird."
 
 msgid "If enabled, display shows 12 chars instead 8, but in latin-1/translit only."
 msgstr "Wenn aktiviert, zeigt das Display 12 Zeichen statt 8, aber nur in Latein-1 / Translit."
 
 msgid "If enabled, then there will be displayed icons for new/unseen items too."
-msgstr "Wenn diese Option aktiviert ist, werden auch Symbole für neue / ungesehene Objekte angezeigt."
+msgstr "Wenn diese Option aktiviert ist, werden Symbole auch für neue / ungesehene Aufnahmen angezeigt."
 
 msgid "If is enabled and movie playback is finished, then after return to movielist will not be automaticaly start service playback."
-msgstr "Wenn aktiviert und die Filmwiedergabe fertig ist, wird der zuletzt geschaute Sender nach der Rückkehr in die Filmliste nicht automatisch gestartet."
+msgstr "Beim Stoppen eines Films und Rückkehr zur Filmliste wird bei aktivierter Option der zuletzt geschaute Live-Sender nicht automatisch gestartet."
 
 msgid "If set as 'Yes', then audiofiles are played in 'list mode' only, instead in full screen player."
-msgstr "Wenn \"Ja\" ausgewählt ist, werden Audiofiles im \"Listenmodus\" abgespielt und nicht im Vollbild Player."
+msgstr "Wenn \"Ja\" ausgewählt ist, werden Audiodateien im \"Listenmodus\" abgespielt und nicht im Vollbild Player."
 
 msgid "If set to 'yes' signal values (SNR, etc) will be calculated from API V3. This is an old API version that has now been superseded."
 msgstr "Bei “Ja” werden die Signalwerte (SNR usw.) aus API V3 berechnet. Dies ist eine alte API-Version, die jetzt ersetzt wurde."
@@ -4738,7 +4679,7 @@ msgid "If set to 'yes', allows you to use timeshift with alternative audio plugi
 msgstr "Wenn auf „Ja“ gesetzt, können Sie Timeshift mit alternativen Audio-Plugins verwenden."
 
 msgid "If the box is supposed to enter deep standby e.g. monday night at 1 AM, it actually is already tuesday. To enable this anyway, differing next day start time can be specified here."
-msgstr "Soll die Box in den Deep Standby gehen z.B. Nontagnacht um 1:00, ist es eigentlich schon Dienstag. Um dies trotzdem zu ermöglichen, kann hier eine abweichende Startzeit am nächsten Tag angegeben werden."
+msgstr "Soll die Box z. B. Montagnacht um 1:00 Uhr in den Deep Standby gehen, ist es eigentlich schon Dienstag. Um die Nacht noch dem Montag zuzuordnen, kann hier eine Zeit für den Beginn des nächsten Tages definiert werden."
 
 msgid "If using multiple uncommitted switches the DiSEqC commands must be sent multiple times. Set to the number of uncommitted switches in the chain minus one."
 msgstr "Wenn mehrere nicht festgeschriebene Switches verwendet werden, müssen die DiSEqC-Befehle mehrmals gesendet werden. Legen Sie die Anzahl der nicht festgeschriebenen Switches in der Kette minus eins fest."
@@ -4783,7 +4724,7 @@ msgid "Ignore conflict"
 msgstr "Konflikt ignorieren"
 
 msgid "Ignore services on satellites that are not configured in the tuner settings."
-msgstr ""
+msgstr "Kanäle von Satelliten, die auf dem Receiver nicht konfiguriert sind, werden ignoriert."
 
 msgid "Image View On"
 msgstr "Image View On"
@@ -4800,23 +4741,23 @@ msgid "Image: "
 msgstr "Image: "
 
 msgid "Import channels and/or EPG from remote receiver URL also when the receiver is getting out of standby"
-msgstr "Kanäle und/oder EPG vom Reserve-Tuner importieren, auch wenn der Receiver den Standby-Modus verlässt"
+msgstr "Kanäle und/oder EPG auch beim Einschalten aus dem Standby importieren."
 
 msgid "Import channels and/or EPG from remote receiver URL when receiver is booted"
-msgstr "Kanäle und/oder EPG vom Reserve-Tuner importieren, beim Booten des Receivers"
+msgstr "Hier kann definiert werden, ob die Kanalliste und/oder der EPG von einem anderen Receiver importiert werden soll. Der Import erfolgt wenn die Box gebootet wird."
 
 msgid "Import channels and/or EPG from remote receiver URL when receiver or enigma2 is restarted"
-msgstr "Kanäle und/oder EPG vom Reserve-Tuner importieren, wenn Receiver oder Enigma2 neu gestartet wird"
+msgstr "Kanäle und/oder EPG auch beim Enigma Neustart importieren."
 
 #, python-format
 msgid "Import from fallback tuner failed, %s"
-msgstr "Import vom Reserve-Tuner fehlgeschlagen, %s"
+msgstr "Import vom Fallback-Receiver fehlgeschlagen, %s"
 
 msgid "Import from remote receiver URL"
-msgstr "Vom Reserve-Tuner importieren"
+msgstr "Kanäle/EPG von einem Master-Receiver importieren"
 
 msgid "Import remote receiver URL"
-msgstr "URL vom Reserve-Tuner für den Datenimport"
+msgstr "Master-Receiver"
 
 msgid "In Setup screens choose whether to show the default value of the selected item in the description field."
 msgstr "Standardwert des ausgewählten Elements im Beschreibungsfeld angezeigen."
@@ -4828,7 +4769,7 @@ msgid "In progress"
 msgstr "In Bearbeitung"
 
 msgid "Inactivity Sleeptimer"
-msgstr "Inaktivitäts-Ausschalt-Timer"
+msgstr "Inaktivitäts-Sleeptimer"
 
 msgid "Include AIT in http streams"
 msgstr "Integriere AIT in HTTP-Streams"
@@ -4872,13 +4813,11 @@ msgstr "Infoleiste"
 msgid "Info bar timeout"
 msgstr "Infoleiste-Anzeigedauer"
 
-#, fuzzy
 msgid "Infobar Actions"
-msgstr "Infoleiste-Anzeigedauer"
+msgstr ""
 
-#, fuzzy
 msgid "Infobar Audio Selection Actions"
-msgstr "Skin Auswahl Aktionen"
+msgstr ""
 
 #, fuzzy
 msgid "Infobar Channel Selection"
@@ -5002,9 +4941,8 @@ msgstr "Eingabe"
 msgid "Input "
 msgstr "Input "
 
-#, fuzzy
 msgid "Input Actions"
-msgstr "Input "
+msgstr ""
 
 msgid "Input Ascii Actions"
 msgstr ""
@@ -5021,13 +4959,11 @@ msgstr "Eingabegeräte Setup"
 msgid "Input devices"
 msgstr "Eingabegeräte"
 
-#, fuzzy
 msgid "Insert Service"
-msgstr "Kanal"
+msgstr "Kanal einfügen"
 
-#, fuzzy
 msgid "Insert entry"
-msgstr "Timer-Eintrag"
+msgstr "Eintrag einfügen"
 
 msgid "Install"
 msgstr "Installiere"
@@ -5038,13 +4974,11 @@ msgstr "Kanalliste hinzufügen"
 msgid "Install extensions"
 msgstr "Installiere Plugins (Erweiterungen)"
 
-#, fuzzy
 msgid "Install picons on"
-msgstr "Installiere"
+msgstr "Installiere Picons auf"
 
-#, fuzzy
 msgid "Install plugin"
-msgstr "Installiere"
+msgstr "Installiere Plugin"
 
 msgid "Installing"
 msgstr "Installiere"
@@ -5073,15 +5007,14 @@ msgstr "Interner Flash"
 msgid "Internal hdd only"
 msgstr "Nur interne Festplatte"
 
-#, fuzzy
 msgid "Internet"
-msgstr "Intern"
+msgstr "Internet"
 
 msgid "Internet (ntp)"
 msgstr "NTP"
 
 msgid "Interval between keys when repeating:"
-msgstr "Intervall bei der Tastenwiederholung:"
+msgstr "Intervall der Tastenwiederholung"
 
 #, python-format
 msgid "Invalid directory selected: %s"
@@ -5146,9 +5079,8 @@ msgstr "Italienisch"
 msgid "Italy"
 msgstr "Italien"
 
-#, fuzzy
 msgid "Items per page"
-msgstr "Objekte pro Seite "
+msgstr "Objekte pro Seite"
 
 msgid "Items per page for list screen"
 msgstr "Objekte pro Seite für Listen Modus"
@@ -5186,14 +5118,12 @@ msgstr "Zum letzten Element in der Liste oder zum Ende des Textes springen"
 msgid "Jump to next marked position"
 msgstr "Springe zur nächsten Markerposition"
 
-#, fuzzy
 msgid "Jump to next marker"
 msgstr "Springe zur nächsten Markerposition"
 
 msgid "Jump to previous marked position"
 msgstr "Springe zur vorherigen Markerposition"
 
-#, fuzzy
 msgid "Jump to previous marker"
 msgstr "Springe zur vorherigen Markerposition"
 
@@ -5210,9 +5140,8 @@ msgstr "Kasachstan"
 msgid "Keep service"
 msgstr "Aktueller Sender"
 
-#, fuzzy
 msgid "Keep sorting"
-msgstr "Aktueller Sender"
+msgstr "Sortierung beibehalten"
 
 msgid "Kenya"
 msgstr "Kenia"
@@ -5271,9 +5200,8 @@ msgstr "Kuwait"
 msgid "Kyrgyzstan"
 msgstr "Kirgistan"
 
-#, fuzzy
 msgid "LAN"
-msgstr "LNB"
+msgstr ""
 
 msgid "LAN adapter"
 msgstr "Netzwerkadapter"
@@ -5293,9 +5221,8 @@ msgstr "LNB"
 msgid "LOSTLOCK"
 msgstr ""
 
-#, fuzzy
 msgid "Label not defined"
-msgstr "Nicht definiert"
+msgstr ""
 
 msgid "Language"
 msgstr "Sprache"
@@ -5441,7 +5368,7 @@ msgid "Load"
 msgstr "Laden"
 
 msgid "Load length of movies in movie list"
-msgstr "Laden der Spielzeit in der Filmliste"
+msgstr "Zeige Spielzeit in der Filmliste"
 
 msgid "Load playlist"
 msgstr "Wiedergabeliste laden"
@@ -5483,11 +5410,10 @@ msgid "Long key press"
 msgstr "Langer Tastendruck"
 
 msgid "Long press delay threshold"
-msgstr ""
+msgstr "Schwelle für langen Tastendruck"
 
-#, fuzzy
 msgid "Long press: "
-msgstr "Langer Tastendruck"
+msgstr "Langer Tastendruck: "
 
 msgid "Longitude"
 msgstr "Längengrad"
@@ -5537,7 +5463,6 @@ msgstr "Macao"
 msgid "Madagascar"
 msgstr "Madagascar"
 
-#, fuzzy
 msgid "Magenta"
 msgstr "Magenta"
 
@@ -5548,7 +5473,7 @@ msgid "Maintain old EPG data for"
 msgstr "Behalte abgelaufene EPG-Daten (in Minuten)"
 
 msgid "Make it possible to manually initiate the channels import and/or EPG via the extension menu"
-msgstr "Erlaubt es, den Kanal-Import und / oder EPG manuell über das Erweiterungsmenü zu initiieren"
+msgstr "Den Import der Kanäle und/oder EPG auch manuell aus dem Erweiterungsmenü ermöglichen."
 
 msgid "Make this mark an 'in' point"
 msgstr "Aus dieser Markierung einen \"innen\"-Punkt machen"
@@ -5575,7 +5500,7 @@ msgid "Malta"
 msgstr "Malta"
 
 msgid "Manage optional software packages"
-msgstr ""
+msgstr "Optionale Software Pakete verwalten"
 
 msgid "Manual"
 msgstr "Benutzerhandbuch"
@@ -5593,7 +5518,7 @@ msgid "Manual transponder"
 msgstr "Manueller Transponder"
 
 msgid "Manually import from fallback tuner"
-msgstr "Manueller Import vom Reserve-Tuner"
+msgstr "Manueller Import vom Fallback-Receiver"
 
 msgid "Manufacturer"
 msgstr "Hersteller"
@@ -5703,7 +5628,7 @@ msgid "Message..."
 msgstr "Nachricht…"
 
 msgid "Messages"
-msgstr "Mitteilungen"
+msgstr "Messages"
 
 msgid "Mexico"
 msgstr "Mexiko"
@@ -5716,7 +5641,7 @@ msgid "Minimum age %d years"
 msgstr "Mindestalter %d Jahre"
 
 msgid "Minimum send interval"
-msgstr "Untergrenze Sendeintervall"
+msgstr "Minimaler Sendeintervall"
 
 #, fuzzy
 msgid "Minute Input Actions"
@@ -5802,17 +5727,14 @@ msgstr "Bild im Bild tauschen und beenden"
 msgid "Move Picture in Picture"
 msgstr "Verschiebe Bild im Bild"
 
-#, fuzzy
 msgid "Move down a line"
-msgstr "Liste nach unten durchgehen"
+msgstr "Eine Zeile nach unten"
 
-#, fuzzy
 msgid "Move down a screen"
-msgstr "Zum letzten Eintrag gehen"
+msgstr "Eine Seite tiefer"
 
-#, fuzzy
 msgid "Move down in bouquet list"
-msgstr "Liste nach unten durchgehen"
+msgstr "Vorheriges Bouquet"
 
 msgid "Move east"
 msgstr "Drehen nach Osten"
@@ -5841,13 +5763,11 @@ msgstr "Verschieben Sie den Cursor auf das erste Zeichen"
 msgid "Move the text cursor to the last character"
 msgstr "Verschieben Sie den Cursor auf das letzte Zeichen"
 
-#, fuzzy
 msgid "Move to first line / screen"
-msgstr "Zur ersten Zeile/zum ersten Bildschirm wechseln"
+msgstr "Zur ersten Zeile/Seite wechseln"
 
-#, fuzzy
 msgid "Move to last line / screen"
-msgstr "Zur letzten Zeile/zum letzten Bildschirm wechseln"
+msgstr "Zur letzten Zeile/Seite wechseln"
 
 msgid "Move to position X"
 msgstr "Drehe zur Position X"
@@ -5864,16 +5784,14 @@ msgstr "Zur vorherigen Seite wechseln"
 msgid "Move to the previous skin"
 msgstr "Zum vorherigen Skin wechseln"
 
-#, fuzzy
 msgid "Move up a line"
 msgstr "Eine Zeile nach oben"
 
 msgid "Move up a screen"
 msgstr "Einen Bildschirm nach oben"
 
-#, fuzzy
 msgid "Move up in bouquet list"
-msgstr "Bouqueteditieren beenden"
+msgstr "Nächstes Bouquet"
 
 msgid "Move west"
 msgstr "Drehen nach Westen"
@@ -5970,9 +5888,8 @@ msgstr "N/V"
 msgid "NEXT"
 msgstr "Danach"
 
-#, fuzzy
 msgid "NEXTSONG"
-msgstr "Danach"
+msgstr ""
 
 msgid "NIM & Type"
 msgstr "NIM & Typ"
@@ -6002,7 +5919,7 @@ msgid "Nauru"
 msgstr "Nauru"
 
 msgid "Navigate up/down with UP/DOWN buttons and page up/down with LEFT/RIGHT. EXIT to return to the help screen. OK to perform the action described in the currently highlighted help."
-msgstr ""
+msgstr "Mit Auf/Ab und Links/Rechts navigieren Sie durch die Liste. Mit Exit kehren Sie zurück. Mit OK führen Sie das entsprechende Kommando aus."
 
 #, fuzzy
 msgid "Navigation Actions"
@@ -6079,7 +5996,7 @@ msgid "New Zealand"
 msgstr "Neuseeland"
 
 msgid "New password not the same as the repeat password"
-msgstr ""
+msgstr "Passwort nicht identisch!"
 
 msgid "News/Current Affairs/Social"
 msgstr "Nachrichten/Aktuelles Tagesgeschehen"
@@ -6092,9 +6009,8 @@ msgctxt "now/next: 'next' event label"
 msgid "Next"
 msgstr "Danach"
 
-#, fuzzy
 msgid "Next Wizard"
-msgstr "Netzwerkassistent"
+msgstr "Weiter"
 
 msgid "Next day starts at"
 msgstr "Der nächste Tag beginnt um"
@@ -6134,9 +6050,8 @@ msgstr "Keine aktiven Subservices verfügbar."
 msgid "No age block"
 msgstr "Keine Altersbeschränkung"
 
-#, fuzzy
 msgid "No config items available"
-msgstr "Keine Aktualisierungen verfügbar"
+msgstr "Keine Konfig-Einträge vorhanden"
 
 msgid ""
 "No data on transponder!\n"
@@ -6294,9 +6209,8 @@ msgstr "Norwegen"
 msgid "Norwegian"
 msgstr "Norwegisch"
 
-#, fuzzy
 msgid "Not Classified"
-msgstr "Nicht verbunden"
+msgstr ""
 
 msgid "Not Installed"
 msgstr "Nicht installiert"
@@ -6314,9 +6228,8 @@ msgstr "Nicht genügend freier Speicherplatz. Bitte löschen Sie nicht mehr ben�
 msgid "Not tested:"
 msgstr "Nicht getestet:"
 
-#, fuzzy
 msgid "Note: when enabled, and you do want standby mode after wake up, set option 'Startup to Standby' as 'Yes, only wake-up timers'."
-msgstr "Hinweis: Wenn diese Option aktiviert ist und Sie nach dem Aufwachen in den Standby-Modus wechseln wollen, setzen Sie die Option “Startup to Standby” auf “No, außer Wakeup Timer”."
+msgstr "Hinweis: Wenn diese Option aktiviert ist und Sie nach dem Wecken in den Standby-Modus wechseln wollen, setzen Sie die Option “Start im Standby-Modus” auf “Ja, nur Wakeup Timer”."
 
 msgid ""
 "Nothing to scan!\n"
@@ -6341,9 +6254,8 @@ msgstr "Wiedergabe läuft"
 msgid "Now, use the contrast setting to turn up the brightness of the background as much as possible, but make sure that you can still see the difference between the two brightest levels of shades.If you have done that, press OK."
 msgstr "Benutzen Sie jetzt die Kontrastregelung, um die Helligkeit des Hintergrunds so weit wie möglich zu erhöhen. Achten Sie darauf, dass der Unterschied zwischen den beiden hellsten Schattierungen erkennbar bleibt. Drücken Sie anschließend OK."
 
-#, fuzzy
 msgid "Number Actions"
-msgstr "Weiterbildung"
+msgstr ""
 
 msgid "Number of channels shown in channel selection list"
 msgstr "Anzahl der Kanäle in der Kanalauswahlliste"
@@ -6354,42 +6266,38 @@ msgstr "Anzahl der sich wiederholenden Texte auf dem Display."
 msgid "Number or SMS style data entry"
 msgstr "Zahlen- oder SMS-Dateneingabe"
 
-#, fuzzy
 msgid "Numberbuttons Seek"
-msgstr "Weiterbildung"
+msgstr "Sprung-Tasten bei Wiedergabe"
 
-#, fuzzy
 msgid "Numberbuttons Zap"
-msgstr "Weiterbildung"
+msgstr "Nummerneingabe"
 
 msgid "Numberzap"
-msgstr ""
+msgstr "Nummerneingabe"
 
 msgid "Numberzap or seek backward big step"
-msgstr ""
+msgstr "Nummerneingabe oder Sprung rückwärts"
 
 msgid "Numberzap or seek backward medium step"
-msgstr ""
+msgstr "Nummerneingabe oder Sprung rückwärts"
 
 msgid "Numberzap or seek backward small step"
-msgstr ""
+msgstr "Nummerneingabe oder Sprung rückwärts"
 
 msgid "Numberzap or seek forward big step"
-msgstr ""
+msgstr "Nummerneingabe oder Sprung vorwärts"
 
 msgid "Numberzap or seek forward medium step"
-msgstr ""
+msgstr "Nummerneingabe oder Sprung vorwärts"
 
 msgid "Numberzap or seek forward small step"
-msgstr ""
+msgstr "Nummerneingabe oder Sprung vorwärts"
 
-#, fuzzy
 msgid "Numberzap or zap to previous service"
-msgstr "Zurück zum letzten Sender"
+msgstr "Zurück zum vorherigen Sender"
 
-#, fuzzy
 msgid "OE Version: "
-msgstr "Enigma-Version: "
+msgstr "OE Version:"
 
 msgid "OK"
 msgstr "OK"
@@ -6421,9 +6329,8 @@ msgstr "Aus"
 msgid "Offline decode delay (ms)"
 msgstr "Verzögerung bei lokaler Entschlüsselung (ms)"
 
-#, fuzzy
 msgid "Ok Cancel Actions"
-msgstr "Ausführung abbrechen?"
+msgstr ""
 
 msgid "Oman"
 msgstr "Oman"
@@ -6458,6 +6365,7 @@ msgstr "Bewegen Sie die Satellitenschüssel erst kurz vor dieser Stunde."
 msgid "Only on startup"
 msgstr "Nur beim Start"
 
+#, fuzzy
 msgid "Only power off"
 msgstr "Nur Ausschalten"
 
@@ -6473,6 +6381,7 @@ msgstr "Öffnen Sie den Speicherort als Timernamen"
 msgid "Open service list"
 msgstr "Kanalliste öffnen"
 
+#, fuzzy
 msgid "Open setup tuner "
 msgstr "Öffnen Sie den Setup-Tuner"
 
@@ -6534,7 +6443,7 @@ msgid "Other Subtitles & lang"
 msgstr "Andere Untertitel & Sprachen"
 
 msgid "Other buttons will jump to the help for that button, if there is help."
-msgstr ""
+msgstr "Andere Tasten springen zur Hilfe für die Taste, falls vorhanden."
 
 msgid "Output"
 msgstr "Ausgabe"
@@ -6617,27 +6526,23 @@ msgstr ""
 msgid "PREVIOUSSONG"
 msgstr ""
 
-#, fuzzy
 msgid "PVR"
-msgstr "OVR"
+msgstr ""
 
 msgid "Package list update"
 msgstr "Paketlistenaktualisierung"
 
-#, fuzzy
 msgid "Package manager"
-msgstr "Zu aktualisierende Pakete"
+msgstr "Paket Manager"
 
 msgid "Packages to update"
 msgstr "Zu aktualisierende Pakete"
 
-#, fuzzy
 msgid "Page down"
-msgstr "Kanal +"
+msgstr "Eine Seite weiter"
 
-#, fuzzy
 msgid "Page up"
-msgstr "Benutzereinstellungen"
+msgstr "Eine Seite zurück"
 
 msgid "Pakistan"
 msgstr "Pakistan"
@@ -6665,7 +6570,7 @@ msgid "Paraguay"
 msgstr "Paraguay"
 
 msgid "Parent directory"
-msgstr "übergeordnetes Verzeichnis"
+msgstr "Übergeordnetes Verzeichnis"
 
 msgid "Parental Guidance Recommended"
 msgstr ""
@@ -6733,9 +6638,8 @@ msgstr "Philippinen"
 msgid "PiP setup"
 msgstr "Bild im Bild (PiP) - Einstellung"
 
-#, fuzzy
 msgid "PiPSetup Actions"
-msgstr "Skin Auswahl Aktionen"
+msgstr ""
 
 msgid "Picon"
 msgstr "Picon"
@@ -6753,13 +6657,11 @@ msgstr "Pillarbox"
 msgid "Pilot"
 msgstr "Pilot"
 
-#, fuzzy
 msgid "Pin Userbouquet"
-msgstr "Benutzer bouquets"
+msgstr "Benutzer Bouquet anpinnen"
 
-#, fuzzy
 msgid "Ping device before standby"
-msgstr "Ping-Kommando vor dem Standby"
+msgstr "Andere Receiver vor dem Standby pingen"
 
 msgid "Pitcairn"
 msgstr "Pitcairn"
@@ -6786,7 +6688,7 @@ msgid "Play audio-CD..."
 msgstr "Musik-CD abspielen…"
 
 msgid "Play audiofiles in list mode"
-msgstr "Spielen Sie Audiofiles im Listenmodus"
+msgstr "Audiodateien im Listenmodus abspielen"
 
 msgid "Play back media files"
 msgstr "Mediendateien wiedergeben"
@@ -6836,16 +6738,15 @@ msgstr "Bitte Aufnahmeendzeit ändern"
 msgid "Please choose an extension..."
 msgstr "Bitte eine Erweiterung auswählen…"
 
-#, fuzzy
 msgid "Please configure the fallback tuner setup"
-msgstr "Die Reserve-Tuner-Einstellung konfigurieren"
+msgstr "Bitte Fallback-Tuner konfigurieren."
 
 msgid ""
 "Please configure your internet connection by filling out the required values.\n"
 "When you are ready press OK to continue."
 msgstr ""
 "Konfigurieren Sie Ihr Netzwerk durch Ausfüllen der entsprechenden Werte.\n"
-"Drücken Sie OK zum Fortfahren"
+"Drücken Sie OK zum Fortfahren."
 
 msgid "Please connect your receiver to the internet"
 msgstr "Bitte verbinden Sie Ihren Receiver mit dem Internet"
@@ -6929,7 +6830,7 @@ msgid ""
 msgstr ""
 "Bitte wählen Sie die Netzwerkschnittstelle die Sie für Ihren Internetzugang nutzen wollen.\n"
 "\n"
-"Drücken Sie OK zum Fortfahren"
+"Drücken Sie OK zum Fortfahren."
 
 msgid ""
 "Please select the wireless network that you want to connect to.\n"
@@ -7074,7 +6975,7 @@ msgid "Port D"
 msgstr "Port D"
 
 msgid "Port of fallback remote receiver"
-msgstr "Port des Reserve-Tuners"
+msgstr "Port des Fallback-Receivers"
 
 msgid "Port used by OpenWebif on tested box."
 msgstr ""
@@ -7276,10 +7177,10 @@ msgid "Press or select button and then press 'OK' for attach next function or ed
 msgstr "Drücken oder wählen Sie die Taste, dann die 'OK' Taste drücken um die nächste Funktion aufzurufen, oder den Anschluss zu editieren."
 
 msgid "Press yellow button to set CEC address again"
-msgstr "Drücke Gelb für Festlegung der HDMI-CEC-Adresse"
+msgstr "Drücke die Taste GELB für Festlegung der HDMI-CEC-Adresse"
 
 msgid "Press yellow to set this interface as default interface."
-msgstr "Drücken Sie Gelb, um diese Schnittstelle als Standard zu setzen."
+msgstr "Drücken Sie die Taste GELB, um diese Schnittstelle als Standard zu setzen."
 
 msgctxt "button label, 'previous screen'"
 msgid "Prev"
@@ -7295,12 +7196,11 @@ msgid "Preview selected channel"
 msgstr "Vorschau des ausgewählten Kanals"
 
 msgid "Previous Wizard"
-msgstr ""
+msgstr "Zurück"
 
 msgid "Primary DNS"
 msgstr "Primärer DNS"
 
-#, fuzzy
 msgid "Prime Time"
 msgstr "Hauptsendezeit"
 
@@ -7311,7 +7211,7 @@ msgid "Priority"
 msgstr "Priorität"
 
 msgid "Progress"
-msgstr "Fortschritt"
+msgstr "Fortschrittsbalken"
 
 msgid "Progress bar left"
 msgstr "Fortschrittsbalken links"
@@ -7320,7 +7220,7 @@ msgid "Progress bar right"
 msgstr "Fortschrittsbalken rechts"
 
 msgid "Progress:"
-msgstr "Fortschritt:"
+msgstr "Balken"
 
 msgid "Properties of current title"
 msgstr "Details zum ausgewählten Titel"
@@ -7377,7 +7277,7 @@ msgid "Purge deleted user bouquets"
 msgstr "Gelöschte Userbouquets entfernen"
 
 msgid "Put A/V receiver to standby too."
-msgstr "A/V-Receiver in den Standby versetzen"
+msgstr "Auch A/V-Receiver in den Standby versetzen."
 
 msgid "Put TV in standby"
 msgstr "Fernseher in den Standby versetzen"
@@ -7391,9 +7291,8 @@ msgstr "Python frontend für /tmp/mmi.socket"
 msgid "Python version: "
 msgstr "Python-Version: "
 
-#, fuzzy
 msgid "Pythonscript"
-msgstr "Shell-Skript"
+msgstr "Python Skript"
 
 msgid "Qatar"
 msgstr "Qatar"
@@ -7419,9 +7318,8 @@ msgstr ""
 msgid "RECORD"
 msgstr ""
 
-#, fuzzy
 msgid "RED"
-msgstr "REC"
+msgstr "ROT"
 
 msgid "REWIND"
 msgstr ""
@@ -7435,9 +7333,8 @@ msgstr ""
 msgid "Radio"
 msgstr "Radio"
 
-#, fuzzy
 msgid "Radio mode"
-msgstr "3D-Modus"
+msgstr "Radio Modus"
 
 msgid "Ram disk"
 msgstr "Ramdisk"
@@ -7453,9 +7350,8 @@ msgstr "RaSS Interaktiv anzeigen…"
 msgid "Rating defined by broadcaster - %d"
 msgstr "Bewertung der Sendeanstalt - %d"
 
-#, fuzzy
 msgid "Rating sort in SingleEPG"
-msgstr "Filtern in Single EPG"
+msgstr "Nach Bewertung sortieren im Einzel-EPG"
 
 msgid "Rating undefined"
 msgstr "Bewertung nicht verfügbar"
@@ -7532,7 +7428,7 @@ msgid ""
 "Please recheck it!"
 msgstr ""
 "Wenn IPTV aufgenommen wird mittels aktivierter Serviceapp, dann endet der Timer\n"
-"Beachte dies bitte"
+"Beachte dies bitte."
 
 msgid "Recording Setup"
 msgstr "Aufnahme Einstellungen"
@@ -7544,7 +7440,7 @@ msgid "Recording paths"
 msgstr "Aufnahmepfade"
 
 msgid "Recording time has been set."
-msgstr "Der Aufnahme-Timer wurde aktiviert"
+msgstr "Der Aufnahme-Zeit wurde gesetzt."
 
 msgid "Recording type"
 msgstr "Aufnahmetyp"
@@ -7621,7 +7517,7 @@ msgstr "Art der Fernsteuerung"
 
 #, fuzzy
 msgid "Removal has completed."
-msgstr "Installation oder Deinstallation abgeschlossen."
+msgstr "Deinstallation abgeschlossen."
 
 msgid "Remove"
 msgstr "Entfernen"
@@ -7671,9 +7567,8 @@ msgstr "Entfernen aus Papierkorb nach (Tagen)"
 msgid "Remove new found flag"
 msgstr "Entfernen der 'neu gefunden'-Kennzeichnung"
 
-#, fuzzy
 msgid "Remove plugin"
-msgstr "Plugins entfernen"
+msgstr "Plugin entfernen"
 
 msgid "Remove plugins"
 msgstr "Plugins entfernen"
@@ -7716,10 +7611,10 @@ msgid "Repeat"
 msgstr "Wiederholen"
 
 msgid "Repeat leave standby messages"
-msgstr "Standby-Nachrichten wiederholen"
+msgstr "Einschalt-Kommando wiederholen"
 
 msgid "Repeat new password"
-msgstr ""
+msgstr "Passwort wiederholen"
 
 msgid "Repeat playlist"
 msgstr "Wiederholung der Wiedergabeliste"
@@ -7784,9 +7679,8 @@ msgstr "Neustart"
 msgid "Restart GUI now?"
 msgstr "Benutzeroberfläche jetzt neu starten?"
 
-#, fuzzy
 msgid "Restart Sleeptimer"
-msgstr "Ausschalt-Timer"
+msgstr ""
 
 msgid "Restart both"
 msgstr "Starten Sie beide neu"
@@ -7795,19 +7689,19 @@ msgid "Restart cardserver"
 msgstr "Starten Sie den Kartenserver neu"
 
 msgid "Restart enigma"
-msgstr "Benutzeroberfläche (Enigma) neu starten"
+msgstr "Enigma neu starten"
 
 msgid "Restart enigma in debug mode"
-msgstr "Benutzeroberfläche (Enigma) im Debugmodus starten"
+msgstr "Im Debug-Modus starten"
 
 msgid "Restart enigma in standard mode"
-msgstr "Enigma (Benutzeroberfläche) im Standard-Modus neu starten"
+msgstr "Debug-Modus beenden"
 
 msgid "Restart network"
 msgstr "Netzwerk neu starten"
 
 msgid "Restart softcam"
-msgstr "Softcam jetzt neustarten"
+msgstr "Softcam jetzt neu starten"
 
 msgid "Restart test"
 msgstr "Test wiederholen"
@@ -7910,9 +7804,8 @@ msgstr "Russische Föderation"
 msgid "Rwanda"
 msgstr "Rwanda"
 
-#, fuzzy
 msgid "SAT"
-msgstr "KA-SAT"
+msgstr ""
 
 msgid "SCPC optimized search range"
 msgstr "SCPC-optimierter Suchbereich"
@@ -7993,7 +7886,7 @@ msgid "Saint Vincent and the Grenadines"
 msgstr "St. Vincent und die Grenadinen"
 
 msgid "Same as stream"
-msgstr "Gleich wie Stream"
+msgstr "gleich wie Fallback-Receiver"
 
 msgid "Same resolution as skin"
 msgstr "Gleiche Auflösung wie der Skin"
@@ -8046,9 +7939,8 @@ msgstr "Speichern"
 msgid "Save / Enter text and exit"
 msgstr "Text eingeben und speichern, danach beenden."
 
-#, fuzzy
 msgid "Save all changed settings and exit"
-msgstr "Text eingeben und speichern, danach beenden."
+msgstr "Änderungen speichern und beenden."
 
 msgid "Save and activate the currently selected skin"
 msgstr "Speichern drücken, um den markierten Skin zu aktivieren."
@@ -8057,7 +7949,7 @@ msgid "Save and exit"
 msgstr "Speichern und beenden"
 
 msgid "Save and restart timeshift"
-msgstr "Speichern und Timeshift neustarten"
+msgstr "Speichern und Timeshift neu starten"
 
 msgid "Save and stop timeshift"
 msgstr "Speichern und Timeshift stoppen"
@@ -8211,7 +8103,7 @@ msgid "Seek backward"
 msgstr "Rückwärts spulen"
 
 msgid "Seek backward (enter time)"
-msgstr "Rückwärts springen (Zeit eingeben)"
+msgstr "Rückwärts spulen (Zeit eingeben)"
 
 msgid "Seek forward"
 msgstr "Vorwärts spulen"
@@ -8235,13 +8127,13 @@ msgid "Select 'Yes' when you want to configure this tuner for ATSC"
 msgstr "Wählen Sie 'Ja' wenn Sie diesen Tuner für ATSC konfigurieren möchten."
 
 msgid "Select 'Yes' when you want to configure this tuner for DVB-C"
-msgstr "Wollen Sie den Tuner DVB-C konfigurieren?"
+msgstr "Wollen Sie den Tuner für DVB-C konfigurieren?"
 
 msgid "Select 'Yes' when you want to configure this tuner for DVB-S"
-msgstr "Wollen Sie den Tuner DVB-S konfigurieren?"
+msgstr "Wollen Sie den Tuner für DVB-S konfigurieren?"
 
 msgid "Select 'Yes' when you want to configure this tuner for DVB-T"
-msgstr "Wollen Sie den Tuner DVB-T konfigurieren?"
+msgstr "Wollen Sie den Tuner für DVB-T konfigurieren?"
 
 msgid "Select 'band' if using a 'universal' LNB, otherwise consult your LNB spec sheet."
 msgstr "Wählen Sie “Band”, wenn Sie ein “universelles” LNB verwenden, andernfalls konsultieren Sie Ihr LNB-Datenblatt."
@@ -8276,9 +8168,8 @@ msgstr "Wählen Sie “Ja”, um das %s-Band in Ihre Suche einzubeziehen."
 msgid "Select 'yes' to only send the DiSEqC command when changing from one satellite to another, or select 'no' for the DiSEqC command to be resent on every zap."
 msgstr "Wählen Sie “Ja”, um nur den DiSEqC-Befehl zu senden, wenn Sie von einem Satelliten zu einem anderen wechseln, oder wählen Sie “Nein”, damit der DiSEqC-Befehl bei jedem Zappen erneut gesendet wird."
 
-#, fuzzy
 msgid "Select Audio"
-msgstr "CAID auswählen"
+msgstr "Audio Auswahl"
 
 msgid "Select CAId"
 msgstr "CAID auswählen"
@@ -8322,13 +8213,13 @@ msgstr "Wähle Vorgang"
 
 #, python-format
 msgid "Select action for timer '%s'."
-msgstr "Wähle Aktion für Timer %s:"
+msgstr "Wähle Aktion für Timer %s."
 
 msgid "Select all"
 msgstr "Alle auswählen"
 
 msgid "Select an image brand"
-msgstr "Wählen Sie ein Image-Hersteller aus"
+msgstr "Wählen Sie einen Hersteller"
 
 msgid "Select audio track"
 msgstr "Wählen Sie eine Tonspur"
@@ -8378,7 +8269,7 @@ msgid "Select image"
 msgstr "Wähle Image"
 
 msgid "Select in which resolution pictures are displayed with picture viewer or movie player."
-msgstr "Konfiguration in welcher Auflösung Bilder im Bildbetrachter (Picture Viewer) und Movie Player angezeigt werden sollen."
+msgstr "Konfiguration in welcher Auflösung Bilder im Bildbetrachter (Picture Viewer) und Movieplayer angezeigt werden sollen."
 
 msgid "Select input device"
 msgstr "Eingabegerät auswählen."
@@ -8407,9 +8298,8 @@ msgstr "Wählen Sie eine Bildwiederholfrequenz"
 msgid "Select satellites"
 msgstr "Wähle Satelliten"
 
-#, fuzzy
 msgid "Select service"
-msgstr "Filmauswahl"
+msgstr "Auswahl bestätigen"
 
 #, fuzzy
 msgid "Select service name"
@@ -8418,9 +8308,8 @@ msgstr "Kanalname"
 msgid "Select service to add..."
 msgstr "Wählen Sie einen Kanal zum Hinzufügen…"
 
-#, fuzzy
 msgid "Select service type"
-msgstr "Wählen Sie einen Kanal zum Hinzufügen…"
+msgstr "Service Typ wählen"
 
 msgid "Select slot"
 msgstr "Slot auswählen"
@@ -8430,18 +8319,17 @@ msgstr "Sortierungmodus festlegen:"
 
 #, fuzzy
 msgid "Select stream URL"
-msgstr "Wählen Sie Softcam"
+msgstr "Stream-URL wählen"
 
 #, fuzzy
 msgid "Select stream type"
-msgstr "Tuner auswählen"
+msgstr "Stream Typ wählen"
 
 msgid "Select target folder"
 msgstr "Wähle Zielverzeichnis"
 
-#, fuzzy
 msgid "Select the FastScan provider."
-msgstr "Wählen Sie Ihren ATSC-Anbieter aus."
+msgstr "Auswahl des FastScan Anbieters"
 
 msgid "Select the User Band channel to be assigned to this tuner. This is an index into the table of frequencies the SCR switch or SCR LNB uses to pass the requested transponder to the tuner."
 msgstr "Wählen Sie den User-Band-Kanal aus welcher diesem Tuner zugewiesen werden soll. Dies ist die Kennzahl in der Frequenz-Tabelle, die der SCR-Umschalter, oder der SCR-LNB benötigt um den angeforderten Transponder an den Tuner zu übergeben."
@@ -8470,12 +8358,11 @@ msgstr "Wählen Sie die Modellnummer Ihres Unicable/SCR-Geräts. Wenn die Modell
 msgid "Select the movie path"
 msgstr "Den Filmpfad auswählen"
 
-#, fuzzy
 msgid "Select the next item in list or move cursor right"
-msgstr "Wählen Sie die aktuelle Zeitzone"
+msgstr "Nächste Option oder Cursor nach rechts"
 
 msgid "Select the previous item in list or move cursor left"
-msgstr ""
+msgstr "Vorherige Option oder Cursor nach links"
 
 msgid "Select the protocol used by your SCR device. Choices are 'SCR Unicable' (Unicable), or 'SCR JESS' (JESS, also known as Unicable II)."
 msgstr "Wählen Sie das Format Ihres Unicable/SCR-Geräts. Zur Auswahl stehen “SCR Unicable” (Unicable I-Format) oder “SCR JESS” (Unicable II-Format)."
@@ -8505,11 +8392,10 @@ msgid "Select the shifted character set for the next character only"
 msgstr "Shift nur für das nächste Zeichen benutzen"
 
 msgid "Select the time zone within the area or region."
-msgstr "Wählen Sie die aktuelle Zeitzone"
+msgstr "Wählen Sie die aktuelle Zeitzone."
 
-#, fuzzy
 msgid "Select the timer from the fallback receiver by default"
-msgstr "Wenn aktiviert, wird der Timer vom Reserve-Tuner importiert."
+msgstr "Neue Timer dem Fallback-Receiver zuweisen"
 
 msgid "Select the tuner that controls the motorised dish."
 msgstr "Wählen Sie den Tuner, der die motorisierte Schüssel steuert."
@@ -8517,9 +8403,8 @@ msgstr "Wählen Sie den Tuner, der die motorisierte Schüssel steuert."
 msgid "Select the tuner that this loopthrough depends on."
 msgstr "Wählen Sie den Tuner, von dem diese Durchschleifung abhängt."
 
-#, fuzzy
 msgid "Select the tuner to use for FastScan."
-msgstr "Wählen Sie den Tuner zum scannen."
+msgstr "Auswahl des Tuners für FastScan"
 
 msgid "Select the tuner to which the signal cable of the SCR device is connected."
 msgstr "Wählen Sie den Tuner, an den das Signalkabel des Unicable/SCR-Geräts angeschlossen ist."
@@ -8564,7 +8449,7 @@ msgid "Select your region. If not available change 'Country' to 'all' and select
 msgstr "Wählen Sie Ihre Region. Wenn nicht verfügbar, ändern Sie “Land” in “alle” und wählen Sie eine der Standardalternativen."
 
 msgid "Select your time zone area or region."
-msgstr "Wählen Sie die aktuelle Zeitzone"
+msgstr "Wählen Sie die aktuelle Zeitzone."
 
 msgid "Select, toggle, process or edit the current entry"
 msgstr ""
@@ -8585,7 +8470,7 @@ msgid "Selects video source displayed on the LCD."
 msgstr "Wählt die auf dem LCD angezeigte Videoquelle aus."
 
 msgid "Send 'sourceactive' before zap timers"
-msgstr "Senden Sie ‘sourceactive’ vor den Zap-Timern"
+msgstr "Sende 'Active Source' bei Umschalt-Timer"
 
 msgid "Send DiSEqC"
 msgstr "DiSEqC-Befehl senden"
@@ -8621,9 +8506,8 @@ msgstr "Dienst-ID"
 msgid "Service Name"
 msgstr "Kanalname"
 
-#, fuzzy
 msgid "Service Type"
-msgstr "Kanalname"
+msgstr "Kanal-Typ"
 
 msgid "Service belongs to a parental protected bouquet"
 msgstr "Kanal ist in Jugendschutz-Bouquet"
@@ -8655,9 +8539,8 @@ msgstr "Kanal-Info - Live-Werte des Tuners"
 msgid "Service info - tuner setting values"
 msgstr "Kanal-Info - Tuner-Einstellwerte"
 
-#, fuzzy
 msgid "Service info font size"
-msgstr "Kanal-Info Schriftgröße"
+msgstr "Schriftgröße Sendungsname"
 
 msgid ""
 "Service invalid!\n"
@@ -8669,9 +8552,8 @@ msgstr ""
 msgid "Service name"
 msgstr "Kanalname"
 
-#, fuzzy
 msgid "Service name font size"
-msgstr "Kanalname"
+msgstr "Schriftgröße Sendername"
 
 msgid ""
 "Service not found!\n"
@@ -8680,9 +8562,8 @@ msgstr ""
 "Kanal nicht gefunden!\n"
 "(SID nicht in PAT gefunden)"
 
-#, fuzzy
 msgid "Service number font size"
-msgstr "Untertitel-Schriftgröße"
+msgstr "Schriftgröße Programmnummer"
 
 msgid "Service reference"
 msgstr "Kanal-Referenz"
@@ -8706,9 +8587,9 @@ msgstr "Sendername"
 msgid "Services"
 msgstr "Kanäle"
 
-#, fuzzy, python-format
+#, python-format
 msgid "Set %s as default?"
-msgstr "Als Standard setzen"
+msgstr "%s als Standard setzen?"
 
 msgid "Set CI assignment for detection of available services."
 msgstr "Stellen Sie die CI-Zuweisung für die Erkennung verfügbarer Dienste ein."
@@ -8717,7 +8598,7 @@ msgid "Set PIN"
 msgstr "PIN speichern"
 
 msgid "Set action when movie playback is finished."
-msgstr "Aktion einstellen, wenn die Filmwiedergabe beendet ist."
+msgstr "Aktion einstellen, wenn die Filmwiedergabe endet."
 
 msgid "Set all hotkey to default?"
 msgstr "Alle Hotkeys auf Standard-Einstellung zurücksetzen?"
@@ -8726,7 +8607,7 @@ msgid "Set all the settings back as they were"
 msgstr "Alle Einstellungen zurücksetzen"
 
 msgid "Set alternative fallback tuners for DVB-T/C or ATSC"
-msgstr "Bestimme alternativen Reserve-Tuner für DVB-T/C oder ATSC"
+msgstr "Es können weitere, alternative Fallback-Receiver für DVB-T/C oder ATSC konfiguriert werden."
 
 msgid "Set as startup service"
 msgstr "Als Anschalt-Kanal setzen"
@@ -8753,7 +8634,7 @@ msgid "Set fps for external subtitles"
 msgstr "Einstellung fps für externe Untertitel"
 
 msgid "Set if You want see status icons, progress bars or nothing."
-msgstr "Stellen Sie ein, ob Sie Statussymbole, Fortschrittsbalken oder nichts sehen wollen."
+msgstr "Stellen Sie ein, ob und wie Fortschritt-Symbole angezeigt werden."
 
 msgid "Set interface as default Interface"
 msgstr "Netzwerkadapter als Standard festlegen"
@@ -8762,7 +8643,7 @@ msgid "Set limits"
 msgstr "Limits setzen"
 
 msgid "Set movielist type."
-msgstr "Setze Movielist-Typ."
+msgstr "Hier kann der Listen-Typ gewählt werden."
 
 msgid "Set persistent PIN code"
 msgstr "PIN-Code dauerhaft speichern"
@@ -8773,21 +8654,17 @@ msgstr "Die Sequenzeinstellung wird wiederholt, wenn Ihr Antennensystem dies erf
 msgid "Set startup service"
 msgstr "Als Startsender benutzen"
 
-#, fuzzy
 msgid "Set the User ID of the OpenWebif from your fallback receiver"
-msgstr "Fügen Sie die User ID des OpenWebIf vom Reserve-Tuner ein"
+msgstr "User ID für das OpenWebIf des Fallback-Receivers"
 
-#, fuzzy
 msgid "Set the password of the OpenWebif from your fallback receiver"
-msgstr "Bestimmen Sie das Passwort vom OpenWebIf des Reserve-Tuners"
+msgstr "Passwort für das OpenWebIf des Fallback-Receivers"
 
-#, fuzzy
 msgid "Set the port of the OpenWebif from your fallback receiver"
-msgstr "Bestimmen Sie den Port vom OpenWebIf des Reserve-Tuners"
+msgstr "Port des OpenWebIf des Fallback-Receivers"
 
-#, fuzzy
 msgid "Set the type of the progress indication in the channel selection screen (right alignment only available in single line mode)."
-msgstr "Auswahl der Fortschritts-Anzeige welche in der Kanalauswahlliste angezeigt werden soll."
+msgstr "Auswahl der Fortschrittsanzeige in der Kanalauswahlliste (bei zweizeiliger Kanalliste rechts nur bedingt anwendbar)"
 
 msgid "Set time window to 1 hour"
 msgstr "Setze das Zeitfenster auf 1 Stunde"
@@ -8857,12 +8734,12 @@ msgstr "Kurze Dateinamen"
 msgid "Shortcut Actions"
 msgstr "Wähle Vorgang"
 
+#, fuzzy
 msgid "Show"
 msgstr "Anzeigen"
 
-#, fuzzy
 msgid "Show All Services"
-msgstr "Senderliste anzeigen"
+msgstr "Alle Sender anzeigen"
 
 msgid "Show Audioselection"
 msgstr "Ton-Auswahl anzeigen"
@@ -8879,9 +8756,8 @@ msgstr "EPG für aktuellen Kanal anzeigen…"
 msgid "Show EPG..."
 msgstr "EPG anzeigen…"
 
-#, fuzzy
 msgid "Show Favorites"
-msgstr "Favoriten-Liste anzeigen"
+msgstr "Favoritenliste"
 
 msgid "Show InfoBar"
 msgstr "Infoleiste anzeigen"
@@ -8889,13 +8765,11 @@ msgstr "Infoleiste anzeigen"
 msgid "Show PiP"
 msgstr "PiP (Bild in Bild) anzeigen"
 
-#, fuzzy
 msgid "Show Providers"
-msgstr "Filme anzeigen"
+msgstr "Anbieterliste"
 
-#, fuzzy
 msgid "Show Satellites"
-msgstr "Senderliste anzeigen"
+msgstr "Satellitenliste"
 
 msgid "Show True/False as graphical switch"
 msgstr "Zeige Ja/Nein als grafischen Schalter"
@@ -8906,15 +8780,14 @@ msgstr "VCR-SCART im Hauptmenü anzeigen"
 msgid "Show WLAN status"
 msgstr "WLAN-Status anzeigen"
 
-#, fuzzy
 msgid "Show additional information on infobar"
-msgstr "Verschlüsselung in Infoleiste anzeigen"
+msgstr "Zusatzinfos in Infoleiste anzeigen"
 
 msgid "Show alternatives"
 msgstr "Alternativen anzeigen"
 
 msgid "Show animation while busy"
-msgstr "Animation bei Beschäftigung anzeigen"
+msgstr "Animation bei Auslastung anzeigen"
 
 msgid "Show background behind subtitles"
 msgstr "Zeige Hintergrund bei Untertitel"
@@ -8926,7 +8799,7 @@ msgid "Show bouquet selection menu"
 msgstr "Bouquet-Auswahlmenü anzeigen"
 
 msgid "Show busy indicator when the system is busy."
-msgstr "Ladesymbol bei System-Beschäftigung anzeigen."
+msgstr "Zeigt das animierte Ladesymbol bei System-Auslastung."
 
 msgid "Show channel numbers in channel selection"
 msgstr "Kanalnummer in Kanalauswahlliste anzeigen"
@@ -8940,13 +8813,11 @@ msgstr "Verschlüsselungs-Symbole anzeigen"
 msgid "Show crypto info in infobar"
 msgstr "Verschlüsselung in Infoleiste anzeigen"
 
-#, fuzzy
 msgid "Show default after description"
-msgstr "Voreinstellung hinter Beschreibung anzeigen"
+msgstr "Ja, nach der Beschreibung"
 
-#, fuzzy
 msgid "Show default on new line"
-msgstr "Voreinstellung in neuer Zeile anzeigen"
+msgstr "Ja, unter der Beschreibung"
 
 msgid "Show detailed event info"
 msgstr "Detailierte Sendungsinformation anzeigen"
@@ -8958,7 +8829,7 @@ msgid "Show event details"
 msgstr "Sendungsdetails anzeigen"
 
 msgid "Show event-progress in channel selection"
-msgstr "Sendungs-Fortschritt in der Kanalauswahlliste anzeigen"
+msgstr "Sendungsfortschritt in der Kanalauswahlliste anzeigen"
 
 msgid "Show eventinfo plugins"
 msgstr "Eventinfo Erweiterungen anzeigen"
@@ -9024,16 +8895,16 @@ msgid "Show multi channel EPG"
 msgstr "Multi-Channel-EPG anzeigen"
 
 msgid "Show notification when import channels and/or EPG from remote receiver URL did not complete"
-msgstr "Benachrichtigung anzeigen, wenn Import von Kanälen und/oder EPG vom Reserve-Tuner nicht erfolgreich war."
+msgstr "Zeigt eine Benachrichtigung, wenn der Import von Kanälen und/oder EPG vom Master-Receiver nicht erfolgreich war."
 
 msgid "Show notification when import channels and/or EPG from remote receiver URL is completed"
-msgstr "Benachrichtigung anzeigen, wenn Import von Kanälen und/oder EPG vom Reserve-Tuner erfolgreich war."
+msgstr "Zeigt eine Benachrichtigung, wenn der Import von Kanälen und/oder EPG vom Master-Receiver erfolgreich war."
 
 msgid "Show notification when import channels was not successful"
-msgstr "Benachrichtigung für fehlgeschlagenen Import anzeigen"
+msgstr "Benachrichtigung bei fehlgeschlagenen Import"
 
 msgid "Show notification when import channels was successful"
-msgstr "Benachrichtigung für erfolgreichen Import anzeigen"
+msgstr "Benachrichtigung bei erfolgreichen Import"
 
 msgid "Show packages to be updated"
 msgstr "Zu aktualisierende Pakete anzeigen"
@@ -9080,26 +8951,23 @@ msgstr "Servicetyp-Symbole anzeigen"
 msgid "Show servicelist or movies"
 msgstr "Senderliste oder Filme anzeigen"
 
-#, fuzzy
 msgid "Show setup default values"
 msgstr "Standardeinstellungen anzeigen"
 
-#, fuzzy
 msgid "Show simple second infobar"
-msgstr "Zweite Infoleiste anzeigen"
+msgstr "Vereinfachte Zweite Infoleiste"
 
 msgid "Show single service EPG"
 msgstr "Einzel-Kanal-EPG anzeigen"
 
-#, fuzzy
 msgid "Show softcam information"
-msgstr "Softwaremanager Information"
+msgstr "Softcam Info anzeigen"
 
 msgid "Show softcam setup in extensions menu"
 msgstr "Softcam-Setup im Erweiterungsmenü anzeigen"
 
 msgid "Show status icons in movie list"
-msgstr "Status-Symbole in der Filmliste anzeigen"
+msgstr "Fortschritt-Anzeige in der Filmliste"
 
 msgid "Show status icons in movielist"
 msgstr "Status-Symbole in der Filmliste anzeigen"
@@ -9120,7 +8988,7 @@ msgid "Show the radio player..."
 msgstr "Radio-Wiedergabemodus…"
 
 msgid "Show the service information on two lines in the channel selection screen. You can choose between the current event description below the channel name, or the current event description next to the channel name, and the next event description on the second line."
-msgstr "Zeige die Kanalliste zweizeilig an. Sie können auswählen ob die aktuelle Sendung neben dem Sendernamen und die nächste Sendung unter dem Sendernamen angezeigt wird oder die aktuelle Sendung wird unter dem Sendernamen angezeigt."
+msgstr "Zeigt die Kanalliste zweizeilig an. Sie können auswählen ob die aktuelle Sendung unter dem Sendernamen angezeigt wird oder die aktuelle Sendung neben dem Sendernamen und die nächste Sendung unter dem Sendernamen angezeigt wird."
 
 msgid "Show the tv player..."
 msgstr "TV-Wiedergabemodus…"
@@ -9129,13 +8997,13 @@ msgid "Show transponder info"
 msgstr "Transponder-Info anzeigen"
 
 msgid "Show two lines per entry"
-msgstr "Zweizeilig pro Eintrag"
+msgstr "Zweite Zeile pro Eintrag"
 
 msgid "Show underline characters in filenames"
 msgstr "Unterstriche anzeigen"
 
 msgid "Show vertical timelines"
-msgstr "vertikale Zeitachsen anzeigen"
+msgstr "Vertikale Zeitachsen anzeigen"
 
 msgid "Show warning before set 'Ignore conflict'"
 msgstr "Show warning vor ‘Ignore conflict’"
@@ -9197,9 +9065,8 @@ msgstr "Ähnliche Sendungen:"
 msgid "Simple"
 msgstr "Einfach"
 
-#, fuzzy
 msgid "Simple second infobar"
-msgstr "Zweite Infoleiste anzeigen"
+msgstr "Zweite Infoleiste"
 
 msgid "Simple titleset (compatibility for legacy players)"
 msgstr "Schlicht (bessere Kompatibilität mit alten DVD-Playern)"
@@ -9211,7 +9078,7 @@ msgid "Single"
 msgstr "Einzeln"
 
 msgid "Single EPG"
-msgstr "Einfach-EPG"
+msgstr "Einzel-EPG"
 
 msgid "Single satellite"
 msgstr "Einzelner Satellit"
@@ -9232,15 +9099,14 @@ msgstr "Längengrad ausrichten"
 msgid "Skin & Resolution: %s (%sx%s)\n"
 msgstr "Skin & Auflösung: %s (%sx%s)\n"
 
-#, fuzzy
 msgid "Skin Selection"
-msgstr "Skin Auswahl Aktionen"
+msgstr "Skin Auswahl"
 
 msgid "Skin Selection Actions"
 msgstr "Skin Auswahl Aktionen"
 
 msgid "SkinSelector: Restart GUI"
-msgstr "Skin Auswahl: GUI neustarten"
+msgstr "Skin Auswahl: GUI neu starten"
 
 msgid "Skip empty services"
 msgstr "Überspringe leere Sender"
@@ -9256,16 +9122,16 @@ msgid "Sleep Timer Editor Actions"
 msgstr "Ausschalt-Timer Einstellungen"
 
 msgid "Sleep timer"
-msgstr "Ausschalt-Timer"
+msgstr "Sleeptimer"
 
 msgid "SleepTimer Configuration"
-msgstr "Ausschalt-Timer Einstellungen"
+msgstr "Sleeptimer Einstellungen"
 
 msgid "Sleeptimer"
-msgstr "Ausschalt-Timer"
+msgstr "Sleeptimer"
 
 msgid "Sleeptimer edit"
-msgstr "Ausschalt-Timer bearbeiten"
+msgstr "Sleeptimer bearbeiten"
 
 msgid "Slide picture in loop"
 msgstr "Bilder als Slideshow anzeigen (Schleife)"
@@ -9307,7 +9173,7 @@ msgid "Small"
 msgstr "Klein"
 
 msgid "Small progress"
-msgstr "Geringer Fortschritt"
+msgstr "Kurzer Balken"
 
 msgid "Smartcard PIN"
 msgstr "Smartcard PIN"
@@ -9363,9 +9229,8 @@ msgstr "Liste nach Voreinstellung sortieren und beenden?"
 msgid "Sort list:"
 msgstr "Sortiere Liste:"
 
-#, fuzzy
 msgid "Sort order for help screen"
-msgstr "Sortierreihenfolge für Hilfe-Einträge"
+msgstr "Sortierreihenfolge auf Hilfe-Seite"
 
 msgid "Sort order for menu entries"
 msgstr "Sortiere Reihenfolge der Menü-Einträge"
@@ -9376,9 +9241,8 @@ msgstr "Sortierreihenfolge für Setup-Einträge"
 msgid "Sort plugins list to default?"
 msgstr "Sortiere Erweiterungsliste nach Voreinstellung?"
 
-#, fuzzy
 msgid "Sort rating"
-msgstr "Sortiere nach Zeit"
+msgstr "Sortiere nach Bewertung"
 
 msgid "Sort time"
 msgstr "Sortiere nach Zeit"
@@ -9420,35 +9284,31 @@ msgid "Special 2"
 msgstr "Spezial 2"
 
 msgid "Specify extra timeframe to ignore inactivity sleeptimer"
-msgstr "Extra-Zeitbereich in dem der Inaktivitäts-Ausschalt-Timer ignoriert wird"
+msgstr "Extra-Zeitbereich in dem der Inaktivitäts-Sleeptmer ignoriert wird"
 
 msgid "Specify if you want to set the blocktimes separately by weekday"
 msgstr "Blockzeiten getrennt nach Wochentag festlegen."
 
 msgid "Specify the end time to ignore the shutdown timer when the receiver is in standby mode"
-msgstr "Endzeit um den Ausschalt-Timer zu ignorieren, wenn sich der Receiver im Standby-Modus befindet."
+msgstr "Uhrzeit bis wann der Ausschalt-Timer ignoriert wird, wenn der Receiver im Standby ist."
 
 msgid "Specify the end time until the inactivity sleeptimer should be ignored"
-msgstr "Endzeit bis wann der Inaktivitäts-Ausschalt-Timer ignoriert wird."
+msgstr "Endzeit bis wann der Inaktivitäts-Sleeptimer ignoriert wird"
 
 msgid "Specify the extra end time until the inactivity sleeptimer should be ignored"
-msgstr ""
-"Extra-Endzeit bis wann der\n"
-"Inaktivitäts-Ausschalt-Timer ignoriert wird."
+msgstr "Zeit bis wann der Inaktivitäts-Sleeptimer ignoriert wird"
 
 msgid "Specify the extra start time when the inactivity sleeptimer should be ignored"
-msgstr ""
-"Extra-Startzeit ab wann der\n"
-"Inaktivitäts-Ausschalt-Timer ignoriert wird."
+msgstr "Zeit ab wann der Inaktivitäts-Sleeptimer ignoriert wird"
 
 msgid "Specify the start time to ignore the shutdown timer when the receiver is in standby mode"
-msgstr "Startzeit um den Ausschalt-Timer zu ignorieren, wenn sich der Receiver im Standby-Modus befindet."
+msgstr "Uhrzeit ab wann der Ausschalt-Timer ignoriert wird, wenn der Receiver im Standby ist."
 
 msgid "Specify the start time when the inactivity sleeptimer should be ignored"
-msgstr "Startzeit ab wann der Inaktivitäts-Ausschalt-Timer ignoriert wird."
+msgstr "Startzeit ab wann der Inaktivitäts-Sleeptimer ignoriert wird"
 
 msgid "Specify timeframe to ignore inactivity sleeptimer"
-msgstr "Zeitbereich in dem der Inaktivitäts-Ausschalt-Timer ignoriert wird"
+msgstr "Zeitfenster definieren in dem der Inaktivitäts-Sleeptimer ignoriert wird"
 
 msgid "Specify timeframe to ignore the shutdown in standby"
 msgstr "Zeitbereich in dem nicht vom Standby in den Deep-Standby gewechselt wird"
@@ -9477,9 +9337,8 @@ msgstr "Standby"
 msgid "Standby / restart"
 msgstr "Standby / Neustart"
 
-#, fuzzy
 msgid "Standby Actions"
-msgstr "Standby in"
+msgstr ""
 
 msgid "Standby LED"
 msgstr "LED im Standby-Modus"
@@ -9496,7 +9355,7 @@ msgid "Standby fan %d voltage"
 msgstr "Standby Lüfter %d Spannung"
 
 msgid "Standby in "
-msgstr "Standby in"
+msgstr "Standby in "
 
 #, fuzzy
 msgid "Start CableScan"
@@ -9506,13 +9365,11 @@ msgstr "Kabelsuche starten"
 msgid "Start Cablescan"
 msgstr "Kabelsuche starten"
 
-#, fuzzy
 msgid "Start Fastscan"
-msgstr "Fast-Scan starten"
+msgstr "FastScan starten"
 
-#, fuzzy
 msgid "Start Sleeptimer"
-msgstr "Ausschalt-Timer"
+msgstr "Sleeptimer starten"
 
 msgid "Start directory"
 msgstr "Anfangsverzeichnis"
@@ -9521,10 +9378,10 @@ msgid "Start from the beginning"
 msgstr "Am Anfang starten"
 
 msgid "Start instant recording"
-msgstr "Sofortaufnahme beginnen?"
+msgstr "Sofortaufnahme..."
 
 msgid "Start of the time interval during which events must begin to be displayed. If the filter is active, use keys 1 and 4 to adjust the start time, and key 0 to save."
-msgstr "Start des Zeitintervalls, in dem Ereignisse angezeigt werden. Wenn der Filter aktiv ist, verwenden Sie die Tasten 1 und 4, um die Startzeit anzupassen, und die Taste 0, um zu speichern."
+msgstr "Start des Zeitintervalls, für das Ereignisse angezeigt werden. Wenn der Filter aktiv ist, verwenden Sie die Tasten 1 und 4, um die Startzeit anzupassen, und die Taste 0, um zu speichern."
 
 msgid "Start offline decode"
 msgstr "Starte lokale Entschlüsselung"
@@ -9545,10 +9402,10 @@ msgid "Start time"
 msgstr "Startzeit"
 
 msgid "Start time to ignore inactivity sleeptimer"
-msgstr "Startzeit zum Ignorieren des Inaktivitäts-Ausschalt-Timers"
+msgstr "Startzeit zum Ignorieren des Inaktivitäts-Sleeptimers"
 
 msgid "Start time to ignore shutdown in standby"
-msgstr "Startzeit kein Wechsel vom Standby in den Deep-Standby"
+msgstr "Kein Wechsel vom Standby in den Deep-Standby ab"
 
 msgid "Start timeshift"
 msgstr "Timeshift starten"
@@ -9583,9 +9440,8 @@ msgstr "Stopp"
 msgid "Stop PiP"
 msgstr "Beende Bild im Bild"
 
-#, fuzzy
 msgid "Stop Sleeptimer"
-msgstr "Ausschalt-Timer"
+msgstr "Sleeptimer stoppen"
 
 msgid "Stop all current recordings"
 msgstr "Alle laufenden Aufnahmen beenden"
@@ -9639,7 +9495,7 @@ msgid "Stop recordings:"
 msgstr "Aufnahmen beenden:"
 
 msgid "Stop service on return to movie list"
-msgstr "Anhalten und zur Filmliste zurückkehren"
+msgstr "Kein Live-Sender bei Rückkehr zur Filmliste"
 
 msgid "Stop test"
 msgstr "Test stoppen"
@@ -9680,17 +9536,14 @@ msgstr "Gespeicherte Position"
 msgid "Stream"
 msgstr "Stream"
 
-#, fuzzy
 msgid "Stream Relay delay"
-msgstr "Streamrelay-Verzögerrung"
+msgstr "Streamrelay Verzögerrung"
 
-#, fuzzy
 msgid "Stream Type"
-msgstr "Stream"
+msgstr "Stream Typ"
 
-#, fuzzy
 msgid "Stream URL"
-msgstr "Stream"
+msgstr "Stream URL"
 
 msgid "Stream request"
 msgstr "Stream Request"
@@ -9722,7 +9575,7 @@ msgid "Subtitle alignment"
 msgstr "Untertitel-Ausrichtung"
 
 msgid "Subtitle border width"
-msgstr "Untertitel-Randbreite"
+msgstr "Breite der Schriftumrandung"
 
 msgid "Subtitle delay when timing is bad"
 msgstr "Untertitel-Verzögerung wenn Timing nicht richtig ist"
@@ -9776,13 +9629,13 @@ msgid "Succeeded:"
 msgstr "Erfolgreich:"
 
 msgid "Successfully changed password for root user"
-msgstr ""
+msgstr "Root Passwort geändert."
 
 msgid "Successfully cleared password for root user"
-msgstr ""
+msgstr "Root Passwort gelöscht."
 
 msgid "Sudan"
-msgstr "Sudan"
+msgstr ""
 
 msgid "Suitable for ages 12+"
 msgstr ""
@@ -9837,7 +9690,7 @@ msgid "Switch TV to correct input"
 msgstr "Fernseher auf Receiver HDMI-Eingang schalten"
 
 msgid "Switch all other connected HDMI-CEC enabled receivers (not TV or audio systems) to standby when this box wakes up."
-msgstr ""
+msgstr "Die Box schickt beim Einschalten alle anderen am TV angeschlossenen Receiver in den Standby."
 
 msgid "Switch between filelist/playlist"
 msgstr "Umschalten zwischen Dateiliste/Abspielliste"
@@ -9876,7 +9729,7 @@ msgid "Switch to next bouquet"
 msgstr "Zum nächsten Bouquet wechseln"
 
 msgid "Switch to next channel"
-msgstr "Zum nächsten Kanal wechseln"
+msgstr "Zum nächsten Kanal schalten"
 
 msgid "Switch to next channel in history"
 msgstr "Nächster Kanal im Verlauf"
@@ -9973,9 +9826,8 @@ msgstr "SENDERSUCHE"
 msgid "TV"
 msgstr ""
 
-#, fuzzy
 msgid "TV mode"
-msgstr "Testmodus"
+msgstr "TV Modus"
 
 msgid "TV physical address report"
 msgstr "TV Physical Address Report"
@@ -10001,9 +9853,8 @@ msgstr "Tadschikistan"
 msgid "Tanzania, United Republic of"
 msgstr "Tansania"
 
-#, fuzzy
 msgid "Teletext Actions"
-msgstr "Wähle Vorgang"
+msgstr ""
 
 msgid "Teletext subtitle color"
 msgstr "Teletext-Untertitel Farbe"
@@ -10058,14 +9909,13 @@ msgstr ""
 "Vielen Dank, dass Sie den Assistenten benutzt haben.\n"
 "Drücken Sie OK zum Fortfahren."
 
-#, fuzzy
 msgid ""
 "Thank you for using the wizard. Your receiver is now ready for use.\n"
 "Press Blue or OK to start using your receiver."
 msgstr ""
 "Vielen Dank, dass Sie den Assistenten benutzt haben.\n"
 "Ihr Receiver ist nun bereit zur Verwendung.\n"
-"Drücken Sie OK zum Fortfahren."
+"Drücken Sie OK oder BLAU zum Fortfahren."
 
 #, python-format
 msgid "The %d min remaining before the end of the event."
@@ -10090,7 +9940,7 @@ msgid "The PIN codes you entered are different."
 msgstr "Die eingegebenen PIN-Codes sind unterschiedlich."
 
 msgid "The command to wake from standby will be sent multiple times."
-msgstr "Das Kommando \"Aufwachen nach Standby\" wird mehrere Male gesendet"
+msgstr "Das Kommando zum Einschalten wird mehrere Male gesendet."
 
 #, python-format
 msgid ""
@@ -10112,12 +9962,14 @@ msgid ""
 "The enigma.info file for the boxinformation is not available or the content is invalid.\n"
 "Press any key to continue?"
 msgstr ""
+"Die System-Datei enigma.info ist nicht vorhanden oder ungültig.\n"
+"Weiter mit beliebiger Taste?"
 
 msgid "The following files were found..."
 msgstr "Die folgenden Dateien wurden gefunden…"
 
 msgid "The hostname or the IP address of a local NTP server to synchronise the time with."
-msgstr "Der Hostname oder die IP-Adresse vom NTP-Server für die Zeitsynchronisation"
+msgstr "Hostname oder IP-Adresse eines optionalen NTP-Servers für die Zeitsynchronisation"
 
 msgid ""
 "The network wizard extension is not installed!\n"
@@ -10130,7 +9982,7 @@ msgid "The number of steps to change the volume on the device the keys are forwa
 msgstr "Die Anzahl der Schritte zum Ändern der Lautstärke auf dem Gerät, an das die Tasten weitergeleitet werden."
 
 msgid "The order and grouping of the help information list can be controlled using MENU>Setup>User Interface>Settings>Sort order for help screen or pressing long help"
-msgstr ""
+msgstr "Die Listenansicht der Hilfe-Seite kann in den Einstellungen der Benutzeroberfläche konfiguriert werden. Die Reihenfolge und Gruppierung der Einträge kann auch durch langes Drücken der HELP-Taste auf der Hilfe-Seite umgestellt werden."
 
 msgid ""
 "The overscan wizard has been completed.\n"
@@ -10193,7 +10045,7 @@ msgid "The sleep timer has been activated."
 msgstr "Der Sleeptimer wurde aktiviert."
 
 msgid "The sleep timer has been disabled."
-msgstr "Der Sleeptimer wurde deaktiviert"
+msgstr "Der Sleeptimer wurde deaktiviert."
 
 msgid ""
 "The software management extension is not installed!\n"
@@ -10253,7 +10105,7 @@ msgid "This DVD RW medium is already formatted - reformatting will erase all con
 msgstr "Dieses wiederbeschreibbare Medium ist bereits formatiert - durch eine Neuformatierung wird der gesamte Inhalt gelöscht"
 
 msgid "This allows you to change the font size relative to skin size, so 1 increases by 1 point size, and -1 decreases by 1 point size"
-msgstr ""
+msgstr "Hier kann die Schriftgröße des gewählten Elements vergrößert oder verkleinert werden."
 
 msgid "This bouquet is protected by a parental control PIN"
 msgstr "Dieses Bouquet ist durch einen Jugendschutz-PIN Code geschützt"
@@ -10347,7 +10199,7 @@ msgid "This option allows you to force the HLG modes for UHD"
 msgstr "Mit dieser Option können Sie die HLG-Modi für UHD erzwingen"
 
 msgid "This option allows you to hide and sort menu entries. When selecting user you can change order and hide menu items via the blue button. With the user defined hidden the blue button is not shown in the menus"
-msgstr "Diese Option erlaubt Ihnen Menü-Einträge zu verstecken und zu sortieren. Bei Auswahl 'Benutzerdefiniert' kann das Verändern der Reihenfolge und das Verstecken von Menü-Einträgen über die blaue Taste vorgenommen werden."
+msgstr "Diese Option erlaubt Ihnen Menü-Einträge zu verstecken und zu sortieren. Bei Auswahl 'Benutzerdefiniert' kann das Verändern der Reihenfolge und das Verstecken von Menü-Einträgen über die Taste BLAU vorgenommen werden."
 
 msgid "This option allows you to power off the display."
 msgstr "Mit dieser Option können Sie das Display ausschalten."
@@ -10357,11 +10209,11 @@ msgstr "Mit dieser Option können Sie alle Symbole auf dem Display anzeigen."
 
 msgid "This option allows you to show menu and/or plugin number quick links."
 msgstr ""
-"Mit dieser Option können Sie Menü und / oder\n"
-"Plugin-Einträge mit den Zifferntasten auswählen."
+"Mit dieser Option können Menü- und Plugin-Einträge\n"
+"mit Ziffern für Direkwahl versehen werden."
 
 msgid "This option allows you to show the full screen path leading to the current screen."
-msgstr "Mit dieser Option können Sie den kompletten Pfad vor dem Bildschirmnamen anzeigen lassen."
+msgstr "Mit dieser Option können Sie den kompletten Menü-Pfad in der Titelleiste anzeigen lassen."
 
 msgid "This option allows you to switch audio to bluetooth speakers."
 msgstr "Mit dieser Option können Sie zum Bluetooth-Lautsprecher wechseln."
@@ -10413,7 +10265,7 @@ msgid "This setting allows the tuner configuration to be a duplication of how an
 msgstr "Diese Einstellung ermöglicht es, die Tuner-Konfiguration zu duplizieren, wie ein anderer Tuner bereits konfiguriert ist."
 
 msgid "This setting allows you to increase or decrease the number of key repeats required to trigger a long press on the remote control or keyboard."
-msgstr ""
+msgstr "Hiermit wird eingestellt, wie lange man eine Taste gedrückt halten muss (wie viele Wiederholungen die Taste sendet), bis es als \"langer\" Tastendruck gilt."
 
 msgid "This setting depends on your cable provider and location. If you don't know the correct setting refer to the menu in the official cable receiver, or get it from your cable provider, or seek help via internet forum."
 msgstr "Diese Einstellung hängt von Ihrem Kabelanbieter und Standort ab. Wenn Sie die richtige Einstellung nicht kennen, beziehen Sie sich auf das Menü im offiziellen Kabelempfänger, oder holen Sie es von Ihrem Kabelanbieter, oder suchen Sie Hilfe über das Internetforum."
@@ -10501,7 +10353,7 @@ msgid "Time"
 msgstr "Zeit"
 
 msgid "Time scale"
-msgstr "Zeitskala"
+msgstr "Sichtbare Zeitskala (Minuten)"
 
 msgid "Time synchronization method"
 msgstr "Zeitsynchronisationsmethode"
@@ -10541,9 +10393,8 @@ msgstr ""
 msgid "Timer overview"
 msgstr "Timer-Übersicht"
 
-#, fuzzy
 msgid "Timer recording failed. No space left on device!\n"
-msgstr "Timeraufnahme-Verzeichnis"
+msgstr "Timeraufnahme fehlgeschlagen. Nicht genügend Speicherplatz!\n"
 
 msgid "Timer recording location"
 msgstr "Timeraufnahme-Verzeichnis"
@@ -10555,7 +10406,7 @@ msgid "Timer selection"
 msgstr "Timer-Liste"
 
 msgid "Timer selection..."
-msgstr "Timer-Auswahl…"
+msgstr "Timer-Übersicht…"
 
 msgid "Timer type"
 msgstr "Timertyp"
@@ -10595,14 +10446,14 @@ msgstr "Titelsatz-Modus"
 
 #, python-format
 msgid "To apply the selected '%s' skin the GUI needs to restart. Would you like to restart the GUI now?"
-msgstr "Um den gewählten Skin '%s' zu aktivieren, muss das GUI neugestartet werden. Soll das GUI jetzt neugestartet werden?"
+msgstr "Um den gewählten Skin '%s' zu aktivieren, muss die Benutzeroberfläche neu gestartet werden. Soll der Neustart jetzt erfolgen?"
 
 msgid "To audio selection"
 msgstr "Zur Ton-Auswahl"
 
 #, python-format
 msgid "To save and apply the selected '%s' skin the GUI needs to restart. Would you like to save the selection and restart the GUI now?"
-msgstr "Um den gewählten Skin '%s' zu speichern und auszuwählen, muss das GUI neugestartet werden. Soll das GUI jetzt neugestartet werden?"
+msgstr "Um die Einstellung zu speichern und den gewählten Skin '%s' zu aktivieren, muss die Benutzeroberfläche neu gestartet werden. Soll der Neustart jetzt erfolgen?"
 
 msgid "To subtitle selection"
 msgstr "Zur Untertitel-Auswahl"
@@ -10614,9 +10465,8 @@ msgstr "Heute"
 msgid "Toggle Configuration Mode or AutoDisqc"
 msgstr "Konfigurationsmodus: %s"
 
-#, fuzzy
 msgid "Toggle Filter Order"
-msgstr "Video-Modus umstellen"
+msgstr "Filter Reihenfolge umkehren"
 
 msgid "Toggle HDMI In"
 msgstr "Toggle HDMI In"
@@ -10689,9 +10539,8 @@ msgstr "Toneburst A/B"
 msgid "Tonga"
 msgstr "Tonga"
 
-#, fuzzy
 msgid "Top"
-msgstr "Oben"
+msgstr "Am Anfang"
 
 msgid "Top and bottom"
 msgstr "Oben und unten"
@@ -10826,13 +10675,11 @@ msgstr "Zur Ton-Auswahl"
 msgid "Two"
 msgstr "Zwei"
 
-#, fuzzy
 msgid "Two lines"
-msgstr "Zweizeilig"
+msgstr "Zweite Zeile für aktuelle Sendung"
 
-#, fuzzy
 msgid "Two lines and next event"
-msgstr "Zweizeilig und nächste Sendung"
+msgstr "Zweite Zeile für nächste Sendung"
 
 msgid "Type"
 msgstr "Typ"
@@ -10856,10 +10703,10 @@ msgid "URL"
 msgstr "URL"
 
 msgid "URL of fallback remote receiver"
-msgstr "URL des Reseve-Tuners, von dem Kanäle und/oder EPG importiert werden sollen."
+msgstr "Hier wird der Receiver ausgewählt bzw. eingetragen, von dem die Kanäle und/oder EPG importiert werden. Die URL muss vollständig, inklusive 'http://' und Port-Nummer (standard: 8001), eingegeben werden, z.B. http://zweite_box:8001."
 
 msgid "URL of remote receiver for imports"
-msgstr "URL vom Reserve-Receiver."
+msgstr "URL des Fallback-Receivers für den Import"
 
 msgid "USALS automatically moves a motorised dish to the correct satellite based on the coordinates entered by the user. Without USALS each satellite will need to be setup and saved individually."
 msgstr "USALS bewegt automatisch eine motorisierte Schüssel auf den richtigen Satelliten basierend auf den vom Benutzer eingegebenen Koordinaten. Ohne USALS muss jeder Satellit individuell eingerichtet und gespeichert werden."
@@ -10883,10 +10730,10 @@ msgid "Unable to backup settings as the AutoBackup plugin is missing, do you wan
 msgstr "Sie können die Einstellungen nicht sichern, da das AutoBackup-Plugin fehlt. Wollen Sie fortfahren?"
 
 msgid "Unable to change password for root user"
-msgstr ""
+msgstr "Das root Passwort konnte nicht geändert werden."
 
 msgid "Unable to clear password for root user"
-msgstr ""
+msgstr "Das root Passwort konnt nicht gelöscht werden."
 
 msgid "Unable to complete - Kexec Multiboot files missing!"
 msgstr "Abschluss nicht möglich – Kexec-Multiboot-Dateien fehlen!"
@@ -10953,7 +10800,7 @@ msgstr "Unbekannt"
 
 #, fuzzy
 msgid "Unknown image"
-msgstr "Unbekannt"
+msgstr "Unbekanntes Format"
 
 msgid "Unmark service as dedicated 3D service"
 msgstr "Sender als Sender mit 3D-Inhalt unmarkieren"
@@ -10961,9 +10808,8 @@ msgstr "Sender als Sender mit 3D-Inhalt unmarkieren"
 msgid "Unmount"
 msgstr "Aushängen"
 
-#, fuzzy
 msgid "Unpin Userbouquet"
-msgstr "Benutzer bouquets"
+msgstr "Benutzer Bouquet loslösen"
 
 msgid "Unsupported"
 msgstr "Nicht unterstützt"
@@ -11001,9 +10847,8 @@ msgstr "Aktualisierung abgeschlossen. Wollen Sie den Receiver neu starten?"
 msgid "Update failed. Your receiver does not have a working internet connection."
 msgstr "Aktualisierung fehlgeschlagen. Ihr Receiver hat keine Verbindung zum Internet aufbauen können."
 
-#, fuzzy
 msgid "Update has completed."
-msgstr "Installation abgeschlossen."
+msgstr "Aktualisierung abgeschlossen."
 
 msgid "Updating"
 msgstr "Aktualisiere"
@@ -11063,9 +10908,8 @@ msgstr "Lade EPG-Informationen im Virgin-Format wenn verfügbar."
 msgid "Use a gateway"
 msgstr "Einen Gateway verwenden?"
 
-#, fuzzy
 msgid "Use alternative skin"
-msgstr "Alternativen hinzufügen"
+msgstr "Alternative Ansicht"
 
 msgid "Use as PiP if possible"
 msgstr "Wenn möglich als PiP verwenden"
@@ -11074,13 +10918,13 @@ msgid "Use circular LNB"
 msgstr "Benutze zirkuläres LNB"
 
 msgid "Use current filter values as default"
-msgstr ""
+msgstr "Aktuelle Filter als Standard festlegen"
 
 msgid "Use fastscan channel names"
-msgstr "Benutze Fast-Scan Kanalnamen"
+msgstr "Verwende die FastScan Kanalnamen"
 
 msgid "Use fastscan channel numbering"
-msgstr "Benutze Fast-Scan Kanalnummern"
+msgstr "Verwende die FastScan Kanalnummern"
 
 msgid "Use frequency or channel"
 msgstr "Nutze Frequenz oder Kanal"
@@ -11103,22 +10947,20 @@ msgstr "Benutze originale Teletext-Position"
 msgid "Use power measurement"
 msgstr "Stromaufnahme messen"
 
-#, fuzzy
 msgid "Use skin default"
-msgstr "Skin-Voreinstellung verwenden"
+msgstr "Voreinstellung des Skins verwenden"
 
 msgid "Use streamrelay whitelist file"
-msgstr ""
+msgstr "Die Streamrelay Whitelist nutzen"
 
 msgid "Use the HD channel list provided by FastScan."
-msgstr ""
+msgstr "Die HD Kanalliste von FastScan verwenden."
 
-#, fuzzy
 msgid "Use the alternative screen"
-msgstr "Alternativen bearbeiten"
+msgstr "Umschalten auf die alternative Darstellung der Filmliste"
 
 msgid "Use the channel numbering provided by FastScan, including gaps. When disabled, channels are numbered consecutively without gaps."
-msgstr ""
+msgstr "Wenn aktiviert, werden die Kanalnummern so übernommen wie FastScan sie liefert, ggf. mit Lücken. Wenn deaktiviert, erfolgt eine fortlaufende Nummerierung, ohne Lücken."
 
 msgid "Use the network wizard to configure selected network adapter"
 msgstr "Nutzen Sie den Netzwerkassistenten, um den selektierten Adapter zu konfigurieren"
@@ -11126,9 +10968,8 @@ msgstr "Nutzen Sie den Netzwerkassistenten, um den selektierten Adapter zu konfi
 msgid "Use the network wizard to configure your network\n"
 msgstr "Nutzen Sie den Netzwerkassistenten, um Ihr Netzwerk zu konfigurieren\n"
 
-#, fuzzy
 msgid "Use the up/down keys on your remote control to select an option. After that, press Blue or OK."
-msgstr "Mit den hoch/runter-Tasten können Sie eine Option auswählen. Danach bitte OK drücken."
+msgstr "Mit den Auf/Ab Tasten können Sie eine Option auswählen. Danach weiter mit OK oder BLAU."
 
 msgid "Use the wizard to set up basic features"
 msgstr "Grundeinstellungen jetzt vornehmen"
@@ -11154,13 +10995,13 @@ msgid "User Band %d (%s)"
 msgstr "User Band %d (%s)"
 
 msgid "User ID"
-msgstr "Benutzer ID"
+msgstr "Benutzer"
 
 msgid "User Mode"
 msgstr "Benutzermodus"
 
 msgid "User bouquets"
-msgstr "Benutzer bouquets"
+msgstr "Benutzer Bouquets"
 
 msgid "User defined"
 msgstr "Benutzerdefiniert"
@@ -11179,7 +11020,7 @@ msgid "Using fixed address"
 msgstr "Benutze feste Adresse"
 
 msgid "Using the 'Stop' button will cyclically switch displaying events starting: 'outside the interval', 'within the interval', and 'without filtering', instead of 'within the interval', 'outside the interval', and 'without filtering'."
-msgstr ""
+msgstr "Hier kann die Reihenfolge der mit STOP gewählten Zeitfilter umgekehrt werden. Standard Reihenfolge: 'im Zeitintervall' -> 'außerhalb des Zeitintervalls' -> 'ungefiltert'"
 
 #, python-format
 msgid "Using tuner %s"
@@ -11380,7 +11221,7 @@ msgid "Wake On LAN"
 msgstr "Wake On LAN"
 
 msgid "Wake the receiver from standby when selected wake command is sent from the TV."
-msgstr "Receiver wird auch aufgewacht wenn der TV eingeschaltet wird."
+msgstr "Receiver aufwachen wenn der Fernseher eingeschaltet wird."
 
 msgid "Wakeup"
 msgstr "Anschalten"
@@ -11404,7 +11245,7 @@ msgid "Wakeup signal from TV"
 msgstr "Anschaltsignal vom Fernseher"
 
 msgid "Wakeup time"
-msgstr "Aufwachzeit"
+msgstr "Weckzeit"
 
 msgid "Wakeup type"
 msgstr "Aufweck-Modus"
@@ -11477,7 +11318,6 @@ msgstr ""
 "\n"
 "Drücken Sie OK, um Ihr Netzwerk zu konfigurieren"
 
-#, fuzzy
 msgid ""
 "Welcome.\n"
 "\n"
@@ -11487,7 +11327,7 @@ msgstr ""
 "Willkommen.\n"
 "\n"
 "Der Startassistent wird Sie durch die Grundeinstellungen Ihres Receivers führen.\n"
-"Drücken Sie OK auf Ihrer Fernbedienung, um zum nächsten Schritt zu gelangen."
+"Drücken Sie OK oder BLAU auf Ihrer Fernbedienung, um zum nächsten Schritt zu gelangen."
 
 msgid "Welcome..."
 msgstr "Willkommen…"
@@ -11504,16 +11344,14 @@ msgstr "Westsahara"
 msgid "What type of service scan do you want?"
 msgstr "Welche Art von Service-Scan wollen Sie durchführen?"
 
-#, fuzzy
 msgid "When enabled a simplified version from the second infobar is shown. This can also be toggled instantly by holding the OK button when the second infobar is visible. When we have on the OK button the channellist that it will be long exit. The infobar will shortly disappear and then shown in the other mode."
-msgstr "Wenn aktiviert, wird eine vereinfachte Version der zweiten Infoleiste angezeigt. Diese kann auch sofort umgeschaltet werden, indem Sie die OK-Taste gedrückt halten, wenn die zweite Infoleiste sichtbar ist. Die Infoleiste verschwindet kurz und wird dann im anderen Modus angezeigt."
+msgstr "Wenn aktiviert, wird eine vereinfachte Version der zweiten Infoleiste angezeigt. Falls die Sofortumstellung freigegeben wurde, kann die Umschaltung auch durch langes Drücken der OK-Taste, während die zweite Infoleiste angezeigt wird, erfolgen. Falls die OK Taste zum Öffnen der Kanalliste konfiguriert wurde, drücke stattdessen lange die Exit Taste."
 
 msgid "When enabled enigma2 will load unlinked userbouquets. This means that userbouquets that are available, but not included in the bouquets.tv or bouquets.radio files, will still be loaded. This allows you for example to keep your own user bouquet while installed settings are updated"
 msgstr "Wenn aktiviert, werden alle vorhandenen Kanallisten geladen, auch wenn diese nicht in der bouquets.tv oder bouquets.radio verlinkt sind. Dies erlaubt Ihnen z.B. Ihre eigenen Kanallisten zu erhalten, wenn eine Aktualisierung von installierten Kanallisten erfolgt."
 
-#, fuzzy
 msgid "When enabled extra information is shown on the infobar. This can also be toggled instantly by holding the OK button when the inforbar is not visible. When we have on the OK button the channellist that it will be long exit."
-msgstr "Wenn aktiviert, werden zusätzliche Informationen in der Infoleiste angezeigt. Diese Funktion kann auch sofort aktiviert werden, indem Sie die OK-Taste gedrückt halten, wenn die Infoleiste nicht sichtbar ist."
+msgstr "Wenn aktiviert, werden zusätzliche Informationen in der Infoleiste angezeigt. Falls die Sofortumstellung freigegeben wurde, kann die Umschaltung auch durch langes drücken der OK-Taste, während die Infoleiste angezeigt wird, erfolgen. Falls die OK Taste zum Öffnen der Kanalliste konfiguriert wurde, drücke stattdessen lange die Exit Taste."
 
 msgid "When enabled the Picture in Picture window can be closed with 'exit' button."
 msgstr "Wenn aktiviert, kann PiP mit der Exit-Taste geschlossen werden."
@@ -11528,48 +11366,45 @@ msgid "When enabled the receiver will automatically return to standby when the T
 msgstr "Wenn aktiviert, dann wird Receiver auch ausgeschaltet sobald TV ausgeschaltet wird."
 
 msgid "When enabled the receiver will automatically wake from standby when the TV is turned on."
-msgstr "Wenn aktiviert, dann wird Receiver auch eingeschaltet sobald TV eingeschaltet wird."
+msgstr "Wenn aktiviert, geht der Receiver an sobald der Fernseher eingeschaltet wird."
 
 msgid "When enabled the set top box is able to wakeup on LAN"
 msgstr "Wenn aktiviert, kann die Set-Top-Box über LAN aufwachen."
 
 msgid "When enabled the timer from the fallback receiver is imported"
-msgstr "Wenn aktiviert, wird der Timer vom Reserve-Tuner importiert."
+msgstr "Wenn aktiviert, erscheinen in der Timer-Übersicht auch die Timer vom Fallback-Receiver."
 
 msgid "When enabled then when you select a new channel in the channel selection the channel selection will not close. It will only close when you select the current playing service. This is a kind of preview mode"
 msgstr "Wenn aktiviert wird bei Auswahl eines neuen Senders in der Kanalauswahlliste diese nicht geschlossen. Die Kanalauswahlliste schließt nur wenn der aktuell laufende Sender ausgewählt wird. Das ist eine Art Vorschau-Modus."
 
-#, fuzzy
 msgid "When enabled timers are created on the fallback received by default"
-msgstr "Wenn aktiviert, wird der Timer vom Reserve-Tuner zum Standard-Timer."
+msgstr "Es kann voreingestellt werden, dass neue Timer als Fallback-Timer (auf dem Fallback-Receiver) erstellt werden. Falls ein lokaler Timer erwünscht ist, kann die Option vor dem Speichern im Timer umgestellt werden."
 
 msgid "When enabled you can control the volume with the arrow buttons instead of getting the channel selection list"
 msgstr "Wenn aktiviert, dann lässt sich die Lautstärke über die Pfeiltasten regeln. Wenn nicht aktiviert, rufen die Pfeiltasten die Kanalauswahlliste auf."
 
 msgid "When enabled you can customize the OpenWebIf settings for the fallback receiver"
-msgstr "Wenn aktiviert, kann der Reserve-Tuner im OpenWebIf konfiguriert werden."
+msgstr "Eine Anpassung ist nur dann erforderlich, wenn der Zugang zum OpenWebIF im Fallback-Receiver geändert wurde und vom Standard abweicht."
 
 msgid "When enabled you can instantly toggle with long OK or when the channellist appears with long OK it will be long exit list via the OK button, the infobar toggle is then transfered to exit button between two different second infobars and two different standard infobars when the skin does support this feature"
-msgstr ""
+msgstr "Wenn aktiviert, kann durch langes Drücken der OK Taste auf die alternative Infoleiste umgeschaltet werden, falls der Skin dies unterstützt. Falls die OK Taste zum Öffnen der Kanalliste konfiguriert wurde, drücke stattdessen lange die Exit Taste."
 
 msgid "When enabled you can specify a timeframe to ignore the shutdown timer when the receiver is in standby mode"
-msgstr ""
-"Wenn aktiviert, kann ein Zeitfenster angegeben werden, indem der Ausschalt-Timer nicht beachtet wird, auch wenn sich der Receiver im\n"
-"Standby-Modus befindet."
+msgstr "Wenn aktiviert, kann ein Zeitfenster angegeben werden, in dem der Ausschalt-Timer nicht beachtet wird."
 
 msgid "When enabled you can specify a timeframe when the inactivity sleeptimer is ignored. Not the detection is disabled during this timeframe but the inactivity timeout is disabled"
-msgstr ""
-"Wenn aktiviert ist, können Sie einen Zeitrahmen angeben, wann der\n"
-"Inaktivitäts-Ausschalt-Timer ignoriert wird. Während dieses Zeitraums ist die Erkennung nicht deaktiviert, das Inaktivitätszeitlimit ist jedoch deaktiviert."
+msgstr "Hier können Zeitfenster definiert werden, in denen der Sleeptimer pausieren soll."
 
 msgid "When enabled you can specify an extra timeframe when the inactivity sleeptimer is ignored. Not the detection is disabled during this timeframe but the inactivity timeout is disabled"
-msgstr "Wenn aktiviert ist, können Sie einen zusätzlichen Zeitrahmen angeben, wann der Inaktivitäts-Ausschalt-Timer ignoriert wird. Während dieses Zeitraums ist die Erkennung nicht deaktiviert, das Inaktivitätszeitlimit ist jedoch deaktiviert."
+msgstr "Hier können Sie ein weiteres Zeitfenster angeben, in dem der Inaktivitäts-Sleeptimer ignoriert wird."
 
 msgid "When enabled you can zap channels with the CH+/-, B+/-, P+/- buttons instead of opening the channel selection list."
 msgstr "Wenn aktiviert, kann mit den Tasten links / rechts sowie mit den CH+/-, B+/-, P+/- Tasten zwischen den Kanälen umgeschaltet werden statt die Kanalliste zu öffnen."
 
 msgid "When enabled you get the channel selection list via the OK button, the infobar toggle is then transfered to exit button"
-msgstr "Beim Betätigen der OK-Taste wird die Kanalauswahlliste angezeigt und die Anzeige der Infoleiste auf die EXIT-Taste gelegt, wenn diese Einstellung aktiviert ist."
+msgstr ""
+"Durch Aktivieren dieser Option wird die Kanalauswahlliste mit OK geöffnet.\n"
+"Die Anzeige der Infoleiste erfolgt dann mit der Taste EXIT."
 
 msgid "When enabled, AIT data will be included in http streams. This allows a client receiver to use HbbTV."
 msgstr "Wenn aktiviert, werden AIT-Daten in HTTP-Streams eingefügt. Dies ermöglicht Client-Receivern HbbTV zu benutzen."
@@ -11679,7 +11514,7 @@ msgid "When enabled, the VCR scart option will be shown on the main menu"
 msgstr "VCR-SCART im Hauptmenü angezeigen."
 
 msgid "When enabled, the channel selection list will be hidden while listening to a radio channel. When disabled, the option 'Auto play last service in radio mode' is available."
-msgstr "Kanalliste während dem Radiohören ausblenden."
+msgstr "Bei der Einstellung 'Nein' wird im Radio-Modus die Senderliste permanent angezeigt. Mit der Einstellung \"Ja' kann die Kanalliste ein- und ausgeblendet werden."
 
 msgid "When enabled, the infobar will be displayed when a new event starts."
 msgstr "Infoleiste einblenden wenn eine neue Sendung beginnt."
@@ -11694,10 +11529,10 @@ msgid "When enabled, the lenght of each recording will be shown in the movielist
 msgstr "Spielzeit aller Aufnahmen in der Filmliste anzeigen (verursacht höhere Ladezeiten)."
 
 msgid "When enabled, the receiver will automatically use the audio track which you selected before."
-msgstr "Automatische Wahl der zuvor ausgewählten Audiospur."
+msgstr "Immer die individuell eingestellte Audiospur des Senders verwenden."
 
 msgid "When enabled, the receiver will automatically use the subtitles which you selected before."
-msgstr "Automatische Wahl der zuvor ausgewählten Untertitel."
+msgstr "Immer die individuell eingestellte Untertitel-Option des Senders verwenden."
 
 msgid "When enabled, the receiver will no longer monitor the tuned transponder for possible changes. Do not use this option unless you know what you are doing."
 msgstr "Veränderungen des Tuner-Transponders nicht mehr überwachen. Bitte wählen Sie diese Option nur falls Sie sich ganz sicher sind was Sie tun."
@@ -11738,9 +11573,8 @@ msgstr "Wenn der Receiver aus dem Standby-Modus aufwacht, weist er den Fernseher
 msgid "When selected this allows video modes to be selected even if they are not reported as supported."
 msgstr "Videomodi können ausgewählt werden, auch wenn sie nicht als unterstützt gemeldet werden."
 
-#, fuzzy
 msgid "When set to 'Yes', all locations where SNR is displayed in dB's will show an SNR percentage, and vice versa."
-msgstr "Wenn \"Ja\" eingestellt ist, wird überall, wo das SNR in dB angezeigt wird, der SNR-Prozentsatz angezeigt und umgekehrt."
+msgstr "Wenn \"Ja\" eingestellt ist, wird überall, wo SNR in dB angezeigt wurde, stattdessen der SNR Prozentsatz angezeigt und umgekehrt."
 
 msgid "When switching the filter, the selected EPG sorting is preserved."
 msgstr "Beim Wechseln des Filters bleibt die ausgewählte EPG-Sortierung erhalten."
@@ -11757,9 +11591,8 @@ msgstr "Wenn der Receiver aus Standby oder Deep Standby startet, sendet er ein K
 msgid "Where to save temporary timeshift recordings?"
 msgstr "Wo sollen temporäre Timeshift-Aufnahmen gespeichert werden?"
 
-#, fuzzy
 msgid "Whitelist"
-msgstr "DVD-Titelliste"
+msgstr ""
 
 #, fuzzy
 msgid "Window Actions"
@@ -11831,7 +11664,7 @@ msgid "Write to /tmp/positionersetup.log"
 msgstr "Schreibe in /tmp/positionersetup.log"
 
 msgid "YELLOW"
-msgstr ""
+msgstr "GELB"
 
 msgid "YES"
 msgstr "JA"
@@ -11868,7 +11701,7 @@ msgid "Yes, I do want to install plugins"
 msgstr "Ja, ich will Plugins installieren"
 
 msgid "Yes, after cold start only"
-msgstr ""
+msgstr "Ja, nur nach Kaltstart"
 
 msgid "Yes, always"
 msgstr "Ja, immer"
@@ -11885,9 +11718,8 @@ msgstr "Ja, nur aus dem Deep-Standby"
 msgid "Yes, only from standby"
 msgstr "Ja, nur aus dem Standby"
 
-#, fuzzy
 msgid "Yes, only wake-up timers"
-msgstr "Aktiviere Aufwach-Timer"
+msgstr "Ja, nur Weck-Timer"
 
 msgid "Yes, returning to movie list"
 msgstr "Ja, zurück zur Filmauswahl"
@@ -11914,20 +11746,20 @@ msgid "You can continue watching TV etc. while this is running."
 msgstr "Der Vorgang findet im Hintergrund statt, Sie können Ihren Receiver ganz normal weiter nutzen."
 
 msgid "You can enable if will be displayed extended EPG description for item."
-msgstr "Sie können aktivieren, wenn erweiterte EPG-Beschreibung für Artikel angezeigt werden soll."
+msgstr "Hier können Sie wählen, ob die erweiterte Beschreibung für die Aufnahme angezeigt werden soll."
 
 msgid "You can only burn receiver recordings!"
 msgstr "Sie können nur Receiver-Aufnahmen brennen!"
 
 msgid "You can set selected directory as 'root' directory for movie player."
-msgstr "Sie können das ausgewählte Verzeichnis als “root” -Verzeichnis für den Movie-Player festlegen."
+msgstr "Sie können das ausgewählte Verzeichnis als “root” -Verzeichnis für den Movieplayer festlegen."
 
 msgid "You can set sorting type for items in movielist."
 msgstr "Sie können den Sortiertyp für die Einträge in der Filmliste festlegen."
 
-#, fuzzy, python-format
+#, python-format
 msgid "You can't update the software because %s can not be reached."
-msgstr "Der Status des aktuellen Images konnte nicht überprüft werden, da %s nicht erreicht werden kann."
+msgstr "Software Update nicht möglich, da %s nicht erreicht werden kann."
 
 msgid "You cannot delete this!"
 msgstr "Löschen nicht möglich!"
@@ -12053,10 +11885,10 @@ msgid "Your receiver is shutting down"
 msgstr "Ihr Receiver wird ausgeschaltet"
 
 msgid "Your receiver might be unusable now. Please consult the manual for further assistance before rebooting your receiver."
-msgstr "Ihr Receiver könnte jetzt unbenutzbar sein. Bitte konsultieren Sie das Handbuch, bevor Sie Ihren Receiver neustarten."
+msgstr "Ihr Receiver könnte jetzt unbenutzbar sein. Bitte konsultieren Sie das Handbuch, bevor Sie Ihren Receiver neu starten."
 
 msgid "Your receiver will got to stand by due to the sleeptimer."
-msgstr "Der Receiver geht jetzt gemäß des Sleeptimers in den Standby."
+msgstr "Der Receiver geht jetzt über den Sleeptimer in den Standby."
 
 msgid "Your receiver will got to standby due to inactivity."
 msgstr "Der Receiver geht jetzt wegen Inaktivität in den Standby."
@@ -12096,7 +11928,7 @@ msgstr ""
 "Öffnen der Motor-Einstellungen lief?"
 
 msgid "Zap bouquets blindly on zap buttons"
-msgstr "Zap Blumensträuße blind auf Zap-Tasten"
+msgstr "Bouquet Zapping aktivieren"
 
 msgid "Zap down"
 msgstr "Kanal +"
@@ -12113,9 +11945,8 @@ msgstr "Zap-Modus"
 msgid "Zap to"
 msgstr "Umschalten"
 
-#, fuzzy
 msgid "Zap to channel number"
-msgstr "Schalte um zu Sendernummer"
+msgstr "Sendernummer"
 
 msgid "Zap to selected channel"
 msgstr "Schalte zum ausgewählten Sender um"
@@ -12256,7 +12087,7 @@ msgstr "Ballett"
 
 #, python-format
 msgid "bc%d"
-msgstr ""
+msgstr "bc%d"
 
 #, python-format
 msgid "bc%s"
@@ -12272,7 +12103,7 @@ msgid "blacklist"
 msgstr "Negativliste"
 
 msgid "blue"
-msgstr "Blau"
+msgstr "blau"
 
 msgid "bottom"
 msgstr "Unten"
@@ -12433,9 +12264,8 @@ msgstr "Netzwerkadaptermenü verlassen"
 msgid "experimental film/video"
 msgstr "Experimentelle Filme/Videos"
 
-#, fuzzy
 msgid "extra high"
-msgstr "extra breit"
+msgstr "extra hoch"
 
 msgid "extra wide"
 msgstr "extra breit"
@@ -12513,7 +12343,7 @@ msgid "green"
 msgstr "Grün"
 
 msgid "half an hour"
-msgstr "eine halbe Stunde"
+msgstr "30 Minuten"
 
 msgid "handicraft"
 msgstr "Handarbeit"
@@ -12530,29 +12360,26 @@ msgstr "hoch"
 msgid "horizontal"
 msgstr "Horizontal"
 
-#, fuzzy
 msgid "iCAM descrambing"
-msgstr "Einstellungen"
+msgstr ""
 
-#, fuzzy
 msgid "iCAM descrambling"
-msgstr "Einstellungen"
+msgstr ""
 
-#, fuzzy
 msgid "iCAM descrambling (SoftCSA)"
-msgstr "Einstellungen"
+msgstr ""
 
 msgid "iCAM descrambling: "
 msgstr ""
 
 msgid "in menu and plugins"
-msgstr "im Menü und den Plugins"
+msgstr "Menü und Plugins"
 
 msgid "in menu only"
-msgstr "nur im Menü"
+msgstr "nur Menü"
 
 msgid "in plugins only"
-msgstr "nur bei den Plugins"
+msgstr "nur Plugins"
 
 msgid "information/education/school program"
 msgstr "Information/Bildung/Schule"
@@ -12822,9 +12649,8 @@ msgstr "Bitte warten, Bild wird geladen…"
 msgid "popular culture/traditional arts"
 msgstr "Popkultur/Traditionelle Kunst"
 
-#, fuzzy
 msgid "port"
-msgstr "Sport"
+msgstr "Port"
 
 msgid "pre-school children's program"
 msgstr "Vorschul Kinderprogramm"
@@ -12853,9 +12679,8 @@ msgstr "Außergewöhnliche Menschen"
 msgid "remove after this position"
 msgstr "Nach dieser Position entfernen"
 
-#, fuzzy
 msgid "remove all cuts and marks"
-msgstr "Diese Markierung entfernen"
+msgstr "Alle Markierungen und Schnitte löschen"
 
 msgid "remove before this position"
 msgstr "Vor dieser Position entfernen"
@@ -13187,7 +13012,7 @@ msgid "with_errors"
 msgstr "mit_Fehlern"
 
 msgid "yellow"
-msgstr "Gelb"
+msgstr "gelb"
 
 msgid "yes"
 msgstr "Ja"
