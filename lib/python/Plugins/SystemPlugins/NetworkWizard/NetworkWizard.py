@@ -166,7 +166,7 @@ class NetworkWizard(WizardLanguage, Rc):
 				self.resetRef = self.session.openWithCallback(self.resetNetworkConfigFinished, MessageBox, _("Please wait while we prepare your network interfaces..."), type=MessageBox.TYPE_INFO, enable_input=False)
 			if iface in iNetwork.getInstalledAdapters():
 				if iface in iNetwork.configuredNetworkAdapters and len(iNetwork.configuredNetworkAdapters) == 1:
-					self.isInterfaceUp = iNetwork.getAdapterAttribute(iface, 'up')
+					self.isInterfaceUp = iNetwork.getAdapterAttribute(iface, 'up') is True
 					self.currStep = self.getStepWithID(self.NextStep)
 					self.afterAsyncCode()
 				else:
@@ -191,7 +191,7 @@ class NetworkWizard(WizardLanguage, Rc):
 
 	def getInterfacesFinished(self, data):
 		if data:
-			self.isInterfaceUp = iNetwork.getAdapterAttribute(self.selectedInterface, 'up')
+			self.isInterfaceUp = iNetwork.getAdapterAttribute(self.selectedInterface, 'up') is True
 			self.resetRef.close(True)
 		else:
 			print("we should never come here!")
