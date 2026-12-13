@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-03-14 15:22+0200\n"
+"POT-Creation-Date: 2026-12-13 20:44+0100\n"
+"PO-Revision-Date: 2026-11-22 10:00+0200\n"
 "Last-Translator: Мартин Петков <marto74bg@yahoo.co.uk>\n"
 "Language-Team: Bulgarian\n"
 "Language: bg\n"
@@ -11,7 +11,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 msgid ""
 "\n"
@@ -29,13 +29,6 @@ msgstr ""
 
 msgid ""
 "\n"
-"Press OK on your remote control to continue."
-msgstr ""
-"\n"
-"Натиснете ОК на дистанционното за да продължите."
-
-msgid ""
-"\n"
 "Press OK or Exit to abort!"
 msgstr ""
 "\n"
@@ -48,6 +41,7 @@ msgstr ""
 "\n"
 "Извършва се запис."
 
+#, python-format
 msgid ""
 "\n"
 "Timer '%s' disabled!"
@@ -61,9 +55,11 @@ msgstr " (+5 волта наземна)"
 msgid " (0 - all networks)"
 msgstr " (0 - всички мрежи)"
 
+#, python-format
 msgid " (Channel %s)"
 msgstr " (Канал %s)"
 
+#, python-format
 msgid " (Partition %d)"
 msgstr " (Раздел %d)"
 
@@ -112,116 +108,163 @@ msgstr " ms"
 msgid " unicable LNB input of rotor"
 msgstr " unicable LNB вход от мотор"
 
+#, python-format
 msgid "%(freespace)s %(percent)s free disk space"
 msgstr "%(freespace)s %(percent)s свободно място на диска"
 
+#, python-format
 msgid "%.1f° E"
 msgstr "%.1f° E"
 
+#, python-format
 msgid "%.1f° W"
 msgstr "%.1f° W"
 
+#, python-format
 msgid "%.2f GB"
 msgstr "%.2f ГБ"
 
+#, python-format
+msgid "%.3f MHz"
+msgstr ""
+
+#, python-format
 msgid "%02d:%02d"
 msgstr "%2d:%02d"
 
+#, python-format
 msgid "%2.1f sec"
 msgstr "%2.1f сек"
 
+#, python-format
 msgid "%3.01f dB"
 msgstr "%3.01f dB"
 
 msgid "%A %d %B"
 msgstr "%A %d %B"
 
+#. TRANSLATORS: long date representations dayname daynum monthname in strftime() format! See 'man strftime'
 msgid "%A %e %B"
 msgstr "%A %d %B"
 
+#. TRANSLATORS: full date representation dayname daynum monthname year in strftime() format! See 'man strftime'
 msgid "%A %e %B %Y"
 msgstr "%A %e %B %Y"
 
 msgid "%H:%M"
 msgstr "%Ч:%М"
 
+msgid "%R"
+msgstr ""
+
+#. TRANSLATORS: full date representations short dayname daynum monthname long year in strftime() format! See 'man strftime'
 msgid "%a %e %B %Y"
 msgstr "%a %e %B %Y"
 
+#. TRANSLATORS: short date representation short dayname daynum short monthname in strftime() format! See 'man strftime'
 msgid "%a %e/%m"
 msgstr "%a %e/%m"
 
+#. TRANSLATORS: long date representation short dayname daynum short monthname hour:minute in strftime() format! See 'man strftime'
 msgid "%a %e/%m  %-H:%M"
 msgstr "%a %e/%m  %-Ч:%М"
 
+#, python-format
 msgid "%d MB"
 msgstr "%d MB"
 
+#. TRANSLATORS: Intermediate scanning result, '%d' channel(s) have been found so far
+#, python-format
 msgid "%d channel found"
 msgid_plural "%d channels found"
 msgstr[0] "%d намерен канал"
 msgstr[1] "%d намерени канала"
 
+#, python-format
 msgid "%d core"
 msgid_plural "%d cores"
 msgstr[0] "%d ядро"
 msgstr[1] "%d ядра"
 
+#, python-format
 msgid "%d day"
 msgid_plural "%d days"
 msgstr[0] "%d ден"
 msgstr[1] "%d дни"
 
+#, python-format
 msgid "%d file"
 msgid_plural "%d files"
 msgstr[0] "%d файл"
 msgstr[1] "%d файла"
 
+#, python-format
 msgid "%d fps"
 msgstr "%d fps"
 
+#, python-format
 msgid "%d hour"
 msgid_plural "%d hours"
 msgstr[0] "%d час"
 msgstr[1] "%d часа"
 
+#, python-format
 msgid "%d job is running in the background!"
 msgid_plural "%d jobs are running in the background!"
 msgstr[0] "%d процес се изпълнява във фонов режим!"
 msgstr[1] "%d процеси се изпълняват във фонов режим!"
 
+#, python-format
+msgid "%d kB/s"
+msgstr ""
+
+#, python-format
 msgid "%d min"
 msgstr "%d мин"
 
+#, python-format
 msgid "%d minute"
 msgid_plural "%d minutes"
 msgstr[0] "%d минута"
 msgstr[1] "%d минути"
 
+#, python-format
 msgid "%d minutes"
 msgstr "%d минути"
 
+#, python-format
 msgid "%d ms"
 msgstr "%d мс"
 
+#, python-format
 msgid "%d pixel wide"
 msgid_plural "%d pixels wide"
 msgstr[0] "ширина на пиксела %d"
 msgstr[1] "ширина на пикселите %d"
 
+#, python-format
 msgid "%d sec"
 msgstr "%d сек"
 
+#, python-format
 msgid "%d second"
 msgid_plural "%d seconds"
 msgstr[0] "%d секунда"
 msgstr[1] "%d секунди"
 
+#, python-format
 msgid "%d subdirectory"
 msgid_plural "%d subdirectories"
 msgstr[0] "%d поддиректория"
 msgstr[1] "%d поддиректории"
 
+#, python-format
+msgid "%d week"
+msgid_plural "%d weeks"
+msgstr[0] "%d седмица"
+msgstr[1] "%d седмици"
+
+#, python-format
 msgid "%d wireless network found!"
 msgid_plural "%d wireless networks found!"
 msgstr[0] "%d безжична мрежа е открита!"
@@ -230,24 +273,30 @@ msgstr[1] "%d безжични мрежи са открити!"
 msgid "%d-%m"
 msgstr "%d-%m"
 
+#, python-format
 msgid "%d.%02d. %02d:%02d"
 msgstr "%d.%02d. %02d:%02d"
 
 msgid "%d.%B %Y"
 msgstr "%d.%B %Y"
 
+#, python-format
 msgid "%d.%d"
 msgstr "%d.%d"
 
+#, python-format
 msgid "%d.%d.%d"
 msgstr "%d.%d %d"
 
+#, python-format
 msgid "%d:%02d"
 msgstr "%d:%02d"
 
+#. TRANSLATORS: VFD hour:minute daynum short monthname in strftime() format! See 'man strftime'
 msgid "%k:%M %e/%m"
 msgstr "%k:%M %e/%m"
 
+#, python-format
 msgid ""
 "%s\n"
 "Do you still want to flash image\n"
@@ -257,6 +306,7 @@ msgstr ""
 "Все още ли искате да флашнете имидж\n"
 "%s?"
 
+#, python-format
 msgid ""
 "%s\n"
 "Press ok for multiboot selection\n"
@@ -266,26 +316,46 @@ msgstr ""
 "Натиснете ОК за избор на мултибуут\n"
 "Натиснете Изход за затваряне"
 
+#, python-format
 msgid "%s %d.%d"
 msgstr "%s %d.%d"
 
+#, python-format
+msgid "%s (%s)"
+msgstr "%s (%s)"
+
+#, python-format
 msgid "%s (files)"
 msgstr "%s (файлове)"
 
+#, python-format
+msgid "%s KSymb/s"
+msgstr ""
+
+#, python-format
+msgid "%s MHz"
+msgstr ""
+
+#, python-format
 msgid "%s connected successfully."
 msgstr "%s е успешно свързан."
 
+#, python-format
 msgid "%s imported from fallback tuner"
 msgstr "%s импортирани от резервния тунер"
 
+#. TRANSLATORS: The satellite with name '%s' is no longer used after a configuration change. The user is asked whether or not the satellite should be deleted.
+#, python-format
 msgid "%s is no longer used. Should it be deleted?"
 msgstr "%s вече не се използва. Да се изтрие ли?"
 
+#, python-format
 msgid "%s updated package available"
 msgid_plural "%s updated packages available"
 msgstr[0] "%s актуализиран пакет е наличен"
 msgstr[1] "%s актуализирани пакети са налични"
 
+#, python-format
 msgid "%s%s(Default: %s)"
 msgstr "%s%s(По подразбиране: %s)"
 
@@ -304,14 +374,21 @@ msgstr "(Превключване като PiP)"
 msgid "(ZAP)"
 msgstr "(Превключване)"
 
+#, python-format
 msgid "(activated +%d min)"
 msgstr "(активиран +%d мин)"
+
+msgid "(current image)"
+msgstr "(текущ имидж)"
 
 msgid "(empty)"
 msgstr "(празно)"
 
 msgid "(not activated)"
 msgstr "(не активиран)"
+
+msgid "(old model)"
+msgstr "(стар ммодел)"
 
 msgid "(show optional DVD audio menu)"
 msgstr "(покажи DVD аудио меню)"
@@ -325,9 +402,14 @@ msgstr "* = Необходим е Рестарт"
 msgid "* Only available if more than one interface is active."
 msgstr "* На разположение само ако е активен повече от един интерфейс."
 
+msgctxt "Text list separator"
+msgid ", "
+msgstr ""
+
 msgid "-NO SERVICE\n"
 msgstr "-НЯМА КАНАЛ\n"
 
+#, python-format
 msgid "-SERVICE ERROR:%d\n"
 msgstr "-ГРЕШКА ПРИ КАНАЛ:%d\n"
 
@@ -336,6 +418,9 @@ msgstr "/с"
 
 msgid "0"
 msgstr "0"
+
+msgid "0 minutes"
+msgstr "0 минути"
 
 msgid "1"
 msgstr "1"
@@ -363,6 +448,9 @@ msgstr "16:9 Letterbox"
 
 msgid "16:9 always"
 msgstr "16:9 винаги"
+
+msgid "16K"
+msgstr ""
 
 msgid "18 V"
 msgstr "18 V"
@@ -469,6 +557,7 @@ msgstr "Таймера при завършване на запис желае д
 msgid "A completed recording timer is about to shut down your receiver. Would you like to proceed?"
 msgstr "Таймера при завършване на запис желае да изключи вашия приемник. Изключване сега?"
 
+#, python-format
 msgid "A configuration file (%s) has been modified since it was installed. Would you like to keep the modified version?"
 msgstr "Конфигурационният файл (%s) беше променен след инсталирането. Искате ли да запазите промяната?"
 
@@ -478,6 +567,10 @@ msgstr "Използва се файл от устройството!"
 msgid "A graphical EPG for all services of a specific bouquet"
 msgstr "Графичен режим на EPG за всички програми от определен букет"
 
+msgid "A highlight on the remote control image shows which button the help refers to. If more than one button performs the indicated function, more than one highlight will be shown. Text below the list indicates whether the function is for a long press of the button(s)."
+msgstr ""
+
+#, python-format
 msgid ""
 "A recording has started:\n"
 "%s"
@@ -504,11 +597,9 @@ msgstr "В момента тече запис. Моля спрете запис�
 msgid "A repeating event is currently recording. What would you like to do?"
 msgstr "Повтарящо се предаване се записва. Какво искате да направите?"
 
+#, python-format
 msgid "A required tool (%s) was not found."
 msgstr "Исканото устройство (%s) не беше намерено."
-
-msgid "A search for available updates is currently in progress."
-msgstr "Търсят се налични актуализации."
 
 msgid ""
 "A second configured interface has been found.\n"
@@ -524,9 +615,6 @@ msgstr "Таймера за сън иска да превключи receiver в 
 
 msgid "A sleep timer is about to shut down your receiver. Would you like to proceed?"
 msgstr "Таймера за сън иска да изключи вашия приемник. Изключване сега?"
-
-msgid "A small overview of the available icon states and actions."
-msgstr "Кратък обзор на наличните икони и действия."
 
 msgid ""
 "A timer failed to record!\n"
@@ -582,10 +670,6 @@ msgstr "АУДИО"
 
 msgid "AUTOTIMER"
 msgstr "АВТО ТАЙМЕР"
-
-msgctxt "Abbreviation of \"Configurable\""
-msgid "C"
-msgstr "C"
 
 msgid "Abort"
 msgstr "Отмени"
@@ -707,6 +791,9 @@ msgstr "Добавяне/премахване/промяна таймер за �
 msgid "Additional cable of motorized LNB"
 msgstr "Допълнителен кабел от LNB на мотор"
 
+msgid "Additional information on infobar"
+msgstr "Допълнителна информация в инфо-лентата"
+
 msgid "Additional motor options allow you to enter details from your motor's spec sheet so enigma can work out how long it will take to move the dish from one satellite to another satellite."
 msgstr "Допълнителни опциии за мотора Ви позволяват да въведете данни от спецификацията на мотора, така че енигма2 да може да изчисли колко време ще отнеме завъртането на антената от един сателит до друг."
 
@@ -719,23 +806,14 @@ msgstr "3D настройки"
 msgid "Adjust the color settings so that all the color shades are distinguishable, but appear as saturated as possible. If you are happy with the result, press OK to close the video fine-tuning, or use the number keys to select other test screens."
 msgstr "Настройте цветовете така, че всички цветови нюанса да са различимии и максимално наситени. Ако сте доволни от резултата, натиснете OK за да затворите фината настройка на картината, или използвайте цифровите бутони за да изберете друг тест екран."
 
+msgid "Adult Audience, Strong Violence 15+"
+msgstr "За възрастни, интензивно насилие 15+"
+
 msgid "Advanced"
 msgstr "Разширено"
 
 msgid "Advanced options"
 msgstr "Разширени настройки"
-
-msgid "Advanced options and settings."
-msgstr "Допълнителни опции и настройки."
-
-msgid "Advanced restore"
-msgstr "Експертно възстановяване"
-
-msgid "Advanced software"
-msgstr "Допълнителен софтуер"
-
-msgid "Advanced software plugin"
-msgstr "Плъгин за допълнителен софтуер"
 
 msgid "Advanced video enhancement setup"
 msgstr "Разширени настройки за подобряване на картината"
@@ -812,6 +890,9 @@ msgstr "Позволи 10bit"
 msgid "Allow 12bit"
 msgstr "Позволи 12bit"
 
+msgid "Allow instantly toggle alternative infobars"
+msgstr "Позволи незабавно превключване на алтернативни инфо-ленти"
+
 msgid "Allow quitting movie player with exit"
 msgstr "Позволи изход от видеоплейъра с exit"
 
@@ -859,9 +940,6 @@ msgstr "Алтернативен номериран режим"
 
 msgid "Alternative services tuner priority"
 msgstr "Алтернативен приоритет на тунера"
-
-msgid "Always ask"
-msgstr "Винаги питай"
 
 msgid "Always hide infobar"
 msgstr "Винаги скривай инфо-лентата"
@@ -911,6 +989,9 @@ msgstr "Което и да е действие"
 msgid "Arabic"
 msgstr "Арабски"
 
+msgid "Are you sure to delete all cuts and marks?"
+msgstr "Наистина ли искате да изтриете всички изрезки и отметки?"
+
 msgid "Are you sure to delete image:"
 msgstr "Наистина ли искате да изтриете имидж:"
 
@@ -920,6 +1001,8 @@ msgstr "Наистина ли искате да премахнете всичк�
 msgid "Are you sure to reboot to"
 msgstr "Наистина ли искате да рестартирате към"
 
+#. TRANSLATORS: The user is asked to delete all satellite services from a specific orbital position after a configuration change
+#, python-format
 msgid "Are you sure to remove all %s services?"
 msgstr "Наистина ли искате да изтриете всички %s канали?"
 
@@ -942,13 +1025,6 @@ msgstr ""
 "Искате ли да активирате тези мрежови настройки?\n"
 "\n"
 
-msgid ""
-"Are you sure you want to delete\n"
-"the following backup:\n"
-msgstr ""
-"Сигурни ли сте, че искате да изтриете\n"
-"следния backup:\n"
-
 msgid "Are you sure you want to exit this wizard?"
 msgstr "Сигурни ли сте,че искате да излезете от помощника?"
 
@@ -958,24 +1034,6 @@ msgid ""
 msgstr ""
 "Искате ли да рестартирате вашия мрежов интерфейс?\n"
 "\n"
-
-msgid ""
-"Are you sure you want to restore\n"
-"the following backup:\n"
-"%s\n"
-"Your receiver will restart after the backup has been restored!"
-msgstr ""
-"Сигурни ли сте,че искате да възстановите\n"
-"следния backup:\n"
-"%s\n"
-"Приемникът ще се рестартира след възстановяването!"
-
-msgid ""
-"Are you sure you want to restore the backup?\n"
-"Your receiver will restart after the backup has been restored!"
-msgstr ""
-"Искате ли да възстановите вашия backup?\n"
-"Приемникът ще се рестартира след възстановяването!"
 
 msgid "Argentina"
 msgstr "Аржентина"
@@ -1036,6 +1094,7 @@ msgstr "Аудио / Видео"
 msgid "Audio PID"
 msgstr "Аудио PID"
 
+#, python-format
 msgid "Audio PID%s, codec & lang"
 msgstr "Аудио PID%s, кодек и език"
 
@@ -1066,9 +1125,11 @@ msgstr "Аудио настройки..."
 msgid "Audio plugins"
 msgstr "Аудио плъгини"
 
+#, python-format
 msgid "Audio track (%s) format"
 msgstr "Аудио пътечка (%s) формат"
 
+#, python-format
 msgid "Audio track (%s) language"
 msgstr "Аудио пътечка (%s) език"
 
@@ -1084,12 +1145,10 @@ msgstr "Австралийски"
 msgid "Austria"
 msgstr "Австрия"
 
-msgid "Author: "
-msgstr "Автор: "
-
 msgid "Authoring mode"
 msgstr "Режим авторизация"
 
+#. TRANSLATORS: (aspect ratio policy: automatically select the best aspect ratio mode)
 msgid "Auto"
 msgstr "Авто"
 
@@ -1123,6 +1182,7 @@ msgstr "Авто включване на последния канал в реж
 msgid "Auto scart switching"
 msgstr "Автом.скарт превключване"
 
+#, python-format
 msgid "Autoinstalling %s"
 msgstr "Автоинсталиране %s"
 
@@ -1131,9 +1191,6 @@ msgstr "Автоинсталирането завърши"
 
 msgid "Autoinstalling please wait for packages being updated"
 msgstr "Автоинсталиране, моля изчакайте актуализацията на пакетите"
-
-msgid "Automatic"
-msgstr "Автоматично"
 
 msgid "Automatic Language"
 msgstr "Автоматичен Език"
@@ -1153,6 +1210,9 @@ msgstr "Автоматично изключване на приемника."
 msgid "Automatically put the TV in standby whenever the receiver goes into standby or deep standby."
 msgstr "Автоматично постави ТВ в режим готовност независимо дали приемника се изключва или преминава в режим готовност."
 
+msgid "Automatically run FastScan 90 seconds after each entry into standby and every 24 hours while remaining in standby. If a recording is in progress, retry after one hour. Select 'multi' to scan multiple providers."
+msgstr ""
+
 msgid "Automatically start timeshift after"
 msgstr "Автоматично стартиране на таймшифт след"
 
@@ -1171,11 +1231,30 @@ msgstr "Азербайджан"
 msgid "B"
 msgstr "B"
 
+msgid "BACK"
+msgstr "НАЗАД"
+
+#, python-format
+msgid "BC%d"
+msgstr ""
+
 msgid "BER"
 msgstr "BER"
 
 msgid "BER:"
 msgstr "BER:"
+
+msgid "BLUE"
+msgstr "СИН"
+
+msgid "BOUQUET+"
+msgstr "БУКЕТ+"
+
+msgid "BOUQUET-"
+msgstr "БУКЕТ-"
+
+msgid "Back"
+msgstr "Назад"
 
 msgid "Background"
 msgstr "Фон"
@@ -1189,32 +1268,21 @@ msgstr "Настройка за изтриване на заден план"
 msgid "Background delete speed"
 msgstr "Скорост на изтриване на заден план"
 
+#, python-format
 msgid "Backing up to: %s"
 msgstr "Резервно копие на: %s"
 
-msgid "Backup completed."
-msgstr "Резервното копие е завършено."
-
-msgid "Backup failed."
-msgstr "Резервното копие е неуспешно."
-
-msgid "Backup is running..."
-msgstr "Извършва се резервно копие..."
-
 msgid "Backup settings"
 msgstr "Настройки за Резервно копие"
-
-msgid "Backup system settings"
-msgstr "Резервно копие на системните настройки"
-
-msgid "Backup your receiver settings."
-msgstr "Копие на вашите настройките за приемника."
 
 msgid "Bahamas"
 msgstr "Бахамски острови"
 
 msgid "Bahrain"
 msgstr "Бахрейн"
+
+msgid "Bambini Accompagnati"
+msgstr ""
 
 msgid "Band"
 msgstr "Лента"
@@ -1238,7 +1306,7 @@ msgid "Basque"
 msgstr "Баски"
 
 msgid "Before sending the command to switch the TV to standby, the receiver can test if a device connected to the TV responds to a network 'ping'. If it does, instead of the 'standby' command the 'sourceinactive' command will be sent to the TV."
-msgstr "Преди изпращане на команда за изключване на ТВ, приемника проверява дали устройство свързано с ТВ отговаря на мрежов 'пинг'. Ако отговаря, то вместо 'режим готовност' команда, към ТВ ще бъде изпратена 'неактивен източник' ​​команда."
+msgstr "Преди изпращане на команда за изключване на ТВ, приемника проверява дали устройство свързано с ТВ отговаря на мрежов 'пинг'. Ако отговаря, то вместо 'режим готовност' команда, към ТВ ще бъде изпратена 'неактивен източник' ??команда."
 
 msgid "Before sending the command to switch the TV to standby, the receiver tests if all the other devices plugged to TV are in standby. If they are not, the 'sourceinactive' command will be sent to the TV instead of the 'standby' command."
 msgstr "Преди изпращане на команда за изключване на ТВ, приемника проверява дали всички останали устройства включени в ТВ са спрени. Ако не са, 'неактивен източник' команда ще бъде изпратена към ТВ вместо 'режим готовност' команда."
@@ -1327,6 +1395,7 @@ msgstr "Подсилване на зелен цвят"
 msgid "Boot to Android image"
 msgstr "Зареждане на Андроид имидж"
 
+#, python-format
 msgid "Boot to Recovery image - slot0 %s"
 msgstr "Зареждане на Recovery имидж - слот0 %s"
 
@@ -1339,11 +1408,20 @@ msgstr "Време за зареждане"
 msgid "Bosnia and Herzegovina"
 msgstr "Босна и Херцеговина"
 
+msgid "Both panels"
+msgstr "И двата панела"
+
 msgid "Botswana"
 msgstr "Ботсуана"
 
 msgid "Bottom"
 msgstr "Долу"
+
+msgid "Bouquet down"
+msgstr "Букет надолу"
+
+msgid "Bouquet up"
+msgstr "Букет нагоре"
 
 msgid "Bouvet Island"
 msgstr "Остров Буве"
@@ -1363,6 +1441,7 @@ msgstr "Британска територия в Индийския Океан"
 msgid "Brunei Darussalam"
 msgstr "Бруней Дарюсалам"
 
+#, python-format
 msgid "Buffering %d%%"
 msgstr "Буфериране %d%%"
 
@@ -1381,6 +1460,7 @@ msgstr "Буркина Фасо"
 msgid "Burn DVD"
 msgstr "Запиши DVD"
 
+#, python-format
 msgid "Burn audio track (%s)"
 msgstr "Запис на аудио пътечка (%s)"
 
@@ -1402,12 +1482,17 @@ msgstr "Прескачане на HDMI EDID проверка"
 msgid "C"
 msgstr "C"
 
+msgctxt "Abbreviation of \"Configurable\""
+msgid "C"
+msgstr "C"
+
 msgid "C-Band"
 msgstr "C-Band"
 
 msgid "CH"
 msgstr "CH"
 
+#, python-format
 msgid "CH%s"
 msgstr "CH%s"
 
@@ -1437,6 +1522,10 @@ msgstr "Кабел"
 
 msgid "Cable Scan"
 msgstr "Кабелно Търсене"
+
+#, python-format
+msgid "Cable scan executable utility not found '%s'!"
+msgstr "Кабелен модул за сканиране '%s' не е намерен!"
 
 msgid "Cabo Verde"
 msgstr "Кабо Верде"
@@ -1537,6 +1626,9 @@ msgstr "Не може да се определи"
 msgid "Cannot find any signal ..., aborting !"
 msgstr "Не може да се открие сигнал ..., изход !"
 
+msgid "Cannot find images - please try later or select an alternate image"
+msgstr "Имиджите не са намерени – моля опитайте по-късно, или изберете друг имидж"
+
 msgid "Cannot move files on a different disk or system to the trash can"
 msgstr "Не може да се преместват файлове от различни дискове или системи в кошчето"
 
@@ -1579,6 +1671,9 @@ msgstr "Смяна PIN-код"
 msgid "Change Password"
 msgstr "Смяна на Паролата"
 
+msgid "Change Root Password"
+msgstr "Смяна на Паролата"
+
 msgid "Change bouquets in quickzap"
 msgstr "Смяна на букет при бързо превключване"
 
@@ -1600,6 +1695,9 @@ msgstr "Промени размера на стъпката"
 msgid "Change timer"
 msgstr "Промяна таймер"
 
+msgid "Change view mode"
+msgstr "Промяна на режима на преглед"
+
 msgid "Channel"
 msgstr "Канал"
 
@@ -1608,6 +1706,9 @@ msgstr "Информация за канала"
 
 msgid "Channel Select Base Actions"
 msgstr "Основни действия за Избор на канали"
+
+msgid "Channel Select EPG Actions"
+msgstr "Действия в EPG за избрания канал"
 
 msgid "Channel Select Edit Actions"
 msgstr "Редактиране на действия за Избор на канали"
@@ -1678,12 +1779,16 @@ msgstr "Проверка на файловата с-ма..."
 msgid "Checking the internet connection"
 msgstr "Проверка на връзката с интернет"
 
+#, python-format
 msgid ""
 "Checking tuner %s\n"
 "DiSEqC port %s for %s"
 msgstr ""
 "Проверка на тунера %s\n"
 "DiSEqC порт %s за %s"
+
+msgid "Children"
+msgstr "Деца"
 
 msgid "Children/Youth/Education/Science"
 msgstr "Деца/Младежи/Образование/Наука"
@@ -1732,9 +1837,6 @@ msgstr "Изберете дали да се сканира един трансп
 
 msgid "Choose whether to scan for free services only or whether to include paid/encrypted services too."
 msgstr "Изберете дали да се сканират само свободните канали, или и платените/кодирани канали също."
-
-msgid "Choose whether to use the streamrelay_whitelist file. The whitelist file should be disabled if you are using softcsa."
-msgstr "Изберете дали да използвате файла streamrelay_whitelist. Файлът с белия списък трябва да бъде деактивиран, ако използвате softcsa."
 
 msgid "Choose which tuner to configure."
 msgstr "Изберете тунер за конфигуриране."
@@ -1802,6 +1904,10 @@ msgstr "Скорост кодиране HP"
 msgid "Code rate LP"
 msgstr "Скорост кодиране LP"
 
+#, python-format
+msgid "Codec & lang%s"
+msgstr "Кодек & ези%s"
+
 msgid "Collapse"
 msgstr "Свий"
 
@@ -1847,9 +1953,6 @@ msgstr "Common Interface"
 msgid "Common Interface assignment"
 msgstr "Common Interface назначение"
 
-msgid "Communication"
-msgstr "Комуникация"
-
 msgid "Comoros"
 msgstr "Коморски Острови"
 
@@ -1880,6 +1983,7 @@ msgstr "Конфигурация"
 msgid "Configuration mode"
 msgstr "Режим Конфигурация"
 
+#, python-format
 msgid "Configuration mode: %s"
 msgstr "Режим Конфигурация: %s"
 
@@ -2008,6 +2112,9 @@ msgstr "Настройка на продължителността в часов
 
 msgid "Configure the duration in minutes for the screensaver."
 msgstr "Настройка на продължителността в минути на скрийнсейвъра."
+
+msgid "Configure the duration in minutes for the sleeptimer. Select this entry and press blue to start/restart the sleeptimer or use yellow for stop active sleeptimer."
+msgstr "Задайте продължителността в минути за таймера за заспиване. Изберете тази опция и натиснете синия бутон, за да стартирате или рестартирате таймера, или използвайте жълтия бутон, за да спрете активния таймер."
 
 msgid "Configure the duration when the receiver should go to shut down in case the receiver is in standby mode."
 msgstr "Настройка на продължителността време до изключване на приемника, ако той се намира в режим готовност."
@@ -2159,6 +2266,9 @@ msgstr "Настройка на начина по който приемника 
 msgid "Configure this tuner using simple or advanced options, or loop it through to another tuner, or copy a configuration from another tuner, or disable it."
 msgstr "Настройте този тунер използвайки опростени или разширени опции, или го свържете към друг тунер, или копирайте настройките от друг тунер, или го изключете."
 
+msgid "Configure when the set-top box should enter standby after startup or restart."
+msgstr "Конфигурирайте кога приемникът да преминава в режим на готовност след стартиране или рестартиране."
+
 msgid "Configure where completed timers show up in the timer list."
 msgstr "Настройка къде завършените таймери да се показват в таймер списъка."
 
@@ -2252,8 +2362,8 @@ msgstr "Консултирайте се със спецификацията на
 msgid "Content does not fit on DVD!"
 msgstr "Съдържанието не се побира на DVD!"
 
-msgid "Continue"
-msgstr "Продължи"
+msgid "Context Menu"
+msgstr "Контексно меню"
 
 msgid "Continue playback"
 msgstr "Продължи възпроизвеждането"
@@ -2271,7 +2381,7 @@ msgid "Cook Islands"
 msgstr "Готварски Острови"
 
 msgid "Copy"
-msgstr "Копие"
+msgstr "Копиране"
 
 msgid "Copy to bouquets"
 msgstr "Копиране в букет"
@@ -2297,9 +2407,11 @@ msgstr "Не може да се зареди съдържанието! Не е �
 msgid "Could not open Picture in Picture"
 msgstr "Не може да се отвори Картина в Картината"
 
+#, python-format
 msgid "Could not record due to conflicting timer %s"
 msgstr "Неуспешно записване поради несъвместим таймер %s"
 
+#, python-format
 msgid "Could not record due to invalid service %s"
 msgstr "Неуспешно записване поради невалиден канал %s"
 
@@ -2318,6 +2430,9 @@ msgstr "Скрийте мигащата линия за този канал"
 msgid "Create DVD-ISO"
 msgstr "Създай DVD-ISO"
 
+msgid "Create a separate bouquet for radio services. When disabled, radio services are included in the TV bouquet."
+msgstr "Създайте отделен букет за радиоуслугите. Когато тази опция е изключена, радиоуслугите се включват в ТВ букет."
+
 msgid "Create directory"
 msgstr "Създай директория"
 
@@ -2327,6 +2442,7 @@ msgstr "Създаване на нова папка и изход"
 msgid "Create separate radio userbouquet"
 msgstr "Създаване на отделен радио букет"
 
+#, python-format
 msgid "Creating directory %s failed."
 msgstr "Грешка при създаване директория %s."
 
@@ -2367,8 +2483,12 @@ msgstr ""
 "Текущото предаване завърши.\n"
 "Изберете вариант за съхранение на таймшифт файла."
 
+#, python-format
 msgid "Current mode: %s \n"
 msgstr "Текущ режим: %s \n"
+
+msgid "Current password incorrect"
+msgstr "Текущата парола е грешна"
 
 msgid "Current rotor position: "
 msgstr "Текуща позиция на мотора: "
@@ -2397,6 +2517,9 @@ msgstr "Настройка на прескочения времеви интер
 msgid "Customize"
 msgstr "Лични настройки"
 
+msgid "Customize OpenWebIF settings for fallback receiver"
+msgstr "Персонализиране настройките на OpenWebIf за резервния тунер"
+
 msgid "Customize channel list cursor behavior"
 msgstr "Настройка поведението на курсора в списка с канали"
 
@@ -2414,6 +2537,9 @@ msgstr "Редактор на изрезки"
 
 msgid "Cutlist editor..."
 msgstr "Редактор на изрезки..."
+
+msgid "Cyan"
+msgstr "Циан"
 
 msgid "Cyprus"
 msgstr "Кипър"
@@ -2494,7 +2620,25 @@ msgid "DVD titlelist"
 msgstr "DVD списък на заглавията"
 
 msgid "DVDPlayer"
-msgstr "DVD плейър"
+msgstr "DVD Плейър"
+
+msgid "DVDPlayer Actions"
+msgstr "Действия на DVD Плейър"
+
+msgid "DVDTitle List"
+msgstr "DVD списък на заглавията"
+
+msgid "DVDToolbox"
+msgstr "DVD медия инструменти"
+
+msgid "Dai 12 anni in su"
+msgstr "За възраст 12 и повече години"
+
+msgid "Dai 14 anni in su"
+msgstr "За възраст 14 и повече години"
+
+msgid "Dai 18 anni in su"
+msgstr "За възраст 18 и повече години"
 
 msgid "Danish"
 msgstr "Датски"
@@ -2511,15 +2655,6 @@ msgstr "Отстраняване на грешки"
 msgid "Debug to file"
 msgstr "Отстраняване на грешки във файл"
 
-msgid "Decoder release strategy"
-msgstr "Стратегия за освобождаване на декодера"
-
-msgid "Decoder start delay"
-msgstr "Закъснение при стартиране на декодера"
-
-msgid "Decoder start timeout"
-msgstr "Време за изчакване при стартиране на декодера"
-
 msgid "Deep Standby LED"
 msgstr "LED при Изключване"
 
@@ -2532,14 +2667,12 @@ msgstr "По подразбиране"
 msgid "Default Services Scanner"
 msgstr "Търсене на канали по подразбиране"
 
+#, python-format
 msgid "Default duration: %d mins"
 msgstr "Продължителност по подразбиране: %d мин"
 
 msgid "Default movie location"
 msgstr "Местоположение на филмите по подразбиране"
-
-msgid "Default settings"
-msgstr "Стандартни Настройки"
 
 msgid "Default timer type"
 msgstr "Тип на таймера по подразбиране"
@@ -2547,6 +2680,7 @@ msgstr "Тип на таймера по подразбиране"
 msgid "Default+Picon"
 msgstr "По подразбиране + Пикон"
 
+#, python-format
 msgid "Default: '%s'."
 msgstr "По подразбиране: '%s'."
 
@@ -2697,9 +2831,6 @@ msgstr "Разкодиране на канала чрез стриймрилей
 msgid "Description"
 msgstr "Описание"
 
-msgid "Deselect"
-msgstr "Отмяна Избор"
-
 msgid "Destination of fallback remote receiver"
 msgstr "Въведете URL на резервния приемник"
 
@@ -2712,9 +2843,7 @@ msgstr "Въведете URL на резервния приемник за DVB-C
 msgid "Destination of fallback remote receiver for DVB-T"
 msgstr "Въведете URL на резервния приемник за DVB-T"
 
-msgid "Details for plugin: "
-msgstr "Подробно за плъгина: "
-
+#, python-format
 msgid "Detect box%s via network"
 msgstr "Откриване на приемници%s чрез мрежа"
 
@@ -2754,6 +2883,7 @@ msgstr "DiSEqC Тестване"
 msgid "DiSEqC mode"
 msgstr "DiSEqC режим"
 
+#, python-format
 msgid "DiSEqC port %s: %s"
 msgstr "DiSEqC порт %s: %s"
 
@@ -2775,12 +2905,14 @@ msgstr "Действия на Посока"
 msgid "Directory"
 msgstr "Директория"
 
+#, python-format
 msgid "Directory %s does not exist."
 msgstr "Директория %s не съществува."
 
 msgid "Directory browser"
 msgstr "Браузър директории"
 
+#, python-format
 msgid "Directory contains %(file)s and %(subdir)s."
 msgstr "Директорията съдържа %(file)s и %(subdir)s."
 
@@ -2838,9 +2970,6 @@ msgstr "Покажи EPG лист за текущия канал"
 msgid "Display Skin"
 msgstr "Скин на Дисплея"
 
-msgid "Display and userinterface"
-msgstr "Дисплей и потребителски интерфейс"
-
 msgid "Display message before playing next movie"
 msgstr "Показване на съобщение преди изпълнението на следващия филм"
 
@@ -2896,9 +3025,11 @@ msgstr ""
 msgid "Do you really want to clear this playlist?"
 msgstr "Наистина ли искате да изчистите плейлиста?"
 
+#, python-format
 msgid "Do you really want to delete %s?"
 msgstr "Наистина ли искате да изтриете %s?"
 
+#, python-format
 msgid ""
 "Do you really want to download\n"
 "the plugin \"%s\"?"
@@ -2916,6 +3047,7 @@ msgstr ""
 "Наистина ли искате да инициализирате устройството?\n"
 "Ще загубите цялата информация на диска!"
 
+#, python-format
 msgid ""
 "Do you really want to remove\n"
 "the plugin \"%s\"?"
@@ -2923,12 +3055,15 @@ msgstr ""
 "Искате ли да премахнете\n"
 "плъгина \"%s\"?"
 
+#, python-format
 msgid "Do you really want to remove directory %s from the disk?"
 msgstr "Наистина ли искате да премахнете директория %s от диска?"
 
+#, python-format
 msgid "Do you really want to remove your bookmark of %s?"
 msgstr "Наистина ли искате да премахнете вашия bookmark от %s?"
 
+#, python-format
 msgid "Do you really want to stop current event and delete timer %s?"
 msgstr "Наистина ли искате да спрете текущото предаване и изтриете таймер %s?"
 
@@ -2941,6 +3076,7 @@ msgstr "Искате ли автоматично да възстановите �
 msgid "Do you want to burn this collection to DVD medium?"
 msgstr "Наистина ли искате да запишете тази колекция на DVD?"
 
+#, python-format
 msgid ""
 "Do you want to flash image\n"
 "%s"
@@ -2985,8 +3121,9 @@ msgid "Do you want to select a different skin?"
 msgstr "Искате ли да изберете друг скин?"
 
 msgid "Do you want to update the package:\n"
-msgstr "Искате ли да ъпгрейднете този пакет:\n"
+msgstr "Искате ли да актуализирате пакета:\n"
 
+#, python-format
 msgid "Do you want to update your receiver to %s?"
 msgstr "Искате ли да актуализирате вашия приемник към %s?"
 
@@ -3020,11 +3157,13 @@ msgstr "Не превключвай и премахни таймера"
 msgid "Done"
 msgstr "Готово"
 
+#, python-format
 msgid "Done - Installed, updated or removed %d package (%s)"
 msgid_plural "Done - Installed, updated or removed %d packages (%s)"
 msgstr[0] "Изпълнено - Инсталиран, обновен или изтрит %d пакет (%s)"
 msgstr[1] "Изпълнено - Инсталирани, обновени или изтрити %d пакета (%s)"
 
+#, python-format
 msgid ""
 "Download Successful\n"
 "%s"
@@ -3051,10 +3190,10 @@ msgid "Downloading Image"
 msgstr "Изтегляне на Имиджа"
 
 msgid "Downloading a new packet list. Please wait..."
-msgstr "Опит за изтегляне на нов списък с пакети. Моля изчакайте..."
+msgstr "Изтегля се нов списък с пакети. Моля изчакайте..."
 
 msgid "Downloading plugin information. Please wait..."
-msgstr "Изтеглям информация за плъгина. Моля изчакайте..."
+msgstr "Изтегля се информация за плъгина. Моля изчакайте..."
 
 msgid "Downmix"
 msgstr "Смесване до стерео"
@@ -3092,6 +3231,9 @@ msgstr "EPG"
 msgid "EPG Select Actions"
 msgstr "EPG Избор на Действия"
 
+msgid "EPG filter switching"
+msgstr "Превключване на EPG филтър"
+
 msgid "EPG language selection 1"
 msgstr "EPG избор на език 1"
 
@@ -3110,9 +3252,16 @@ msgstr "EPG настройки"
 msgid "EPG:"
 msgstr "EPG:"
 
+msgid "EPGCatch Up Actions"
+msgstr "EPG Архив Действия"
+
+msgid "EPGFilter Actions"
+msgstr "EPG Филтър Действия"
+
 msgid "EPGSETUP"
 msgstr "EPG НАСТРОЙКИ"
 
+#, python-format
 msgid "ERROR - failed to scan (%s)!"
 msgstr "Грешка при сканиране (%s)!"
 
@@ -3152,17 +3301,11 @@ msgstr "Редактиране DNS настройките за вашия при
 msgid "Edit the network configuration of your receiver.\n"
 msgstr "Редактиране мрежовите настройки за вашия приемник.\n"
 
-msgid "Edit the update source address."
-msgstr "Редакция на адреса за ъпгрейд."
-
 msgid "Edit timer"
 msgstr "Редактиране на таймер"
 
 msgid "Edit title"
 msgstr "Редакт.заглавие"
-
-msgid "Edit update source url"
-msgstr "Редакция на адреса за актуализации(url)"
 
 msgid "Egypt"
 msgstr "Египет"
@@ -3227,6 +3370,7 @@ msgstr "Активиране на кабелно автосканиране"
 msgid "Enable auto fastscan"
 msgstr "Активиране на бързо автосканиране"
 
+#, python-format
 msgid "Enable auto fastscan for %s"
 msgstr "Вкл. на бързо автосканиране за %s"
 
@@ -3251,6 +3395,9 @@ msgstr "Активиране на филтриране в SingleEPG"
 msgid "Enable freesat EPG"
 msgstr "Активиране на freesat EPG"
 
+msgid "Enable import timer from fallback receiver"
+msgstr "Включи импортиране на таймер от резервен приемник"
+
 msgid "Enable move mode"
 msgstr "Включи режим преместване на канал"
 
@@ -3271,6 +3418,9 @@ msgstr "Разрешете да се опита пускането на стри
 
 msgid "Enable setting a time interval for filtering events in SingleEPG using the 'Stop' button."
 msgstr "Активирайте задаването на времеви интервал за филтриране на събития в SingleEPG, като използвате бутона „Стоп“."
+
+msgid "Enable sorting by rating under the yellow button in SingleEPG."
+msgstr "Активирайте сортирането по рейтинг с жълтия бутон в SingleEPG"
 
 msgid "Enable teletext caching"
 msgstr "Разреши кеширане на телетекст"
@@ -3320,6 +3470,9 @@ msgstr "Редактирането на букет завърши"
 msgid "End favourites edit"
 msgstr "Редактирането на любими завърши"
 
+msgid "End of the time interval during which events must begin to be displayed. If the filter is active, use keys 3 and 6 to adjust the end time, and key 0 to save."
+msgstr "Край на времевия интервал, през който трябва да започне показването на събитията. Ако филтърът е активен, използвайте бутони 3 и 6, за да настроите крайния час, а бутон 0 – за запазване."
+
 msgid "End time"
 msgstr "Край"
 
@@ -3332,9 +3485,11 @@ msgstr "Краен час за игнориране на изключванет�
 msgid "English"
 msgstr "Английски"
 
+#, python-format
 msgid "Enigma (re)starts: %d\n"
 msgstr "Енигма (ре)стартирания: %d\n"
 
+#, python-format
 msgid "Enigma debug level: %d\n"
 msgstr "Енигма ниво отстраняване на грешки: %d\n"
 
@@ -3419,6 +3574,7 @@ msgstr "Грешка"
 msgid "Error code"
 msgstr "Грешен код"
 
+#, python-format
 msgid ""
 "Error during backup settings\n"
 "%s"
@@ -3426,6 +3582,7 @@ msgstr ""
 "Грешка при създаване копие на настройките\n"
 "%s"
 
+#, python-format
 msgid ""
 "Error during downloading image\n"
 "%s\n"
@@ -3435,6 +3592,7 @@ msgstr ""
 "%s\n"
 "%s"
 
+#, python-format
 msgid ""
 "Error during unzipping image\n"
 "%s"
@@ -3454,6 +3612,7 @@ msgstr "Грешка при преместване на epg.dat до место�
 msgid "Error while retrieving epg.dat from the fallback receiver"
 msgstr "Грешка при извличане на epg.dat от резервния приемник"
 
+#, python-format
 msgid ""
 "Error while retrieving fallback timer information\n"
 "%s"
@@ -3464,6 +3623,7 @@ msgstr ""
 msgid "Error while retrieving location of epg.dat on the fallback receiver"
 msgstr "Грешка при"
 
+#, python-format
 msgid ""
 "Error: %s\n"
 "Retry?"
@@ -3488,6 +3648,9 @@ msgstr "Етиопия"
 
 msgid "Event View Actions"
 msgstr "Действия за преглед на събития"
+
+msgid "Event View EPG Actions"
+msgstr "EPG Действия при преглед на събитие"
 
 msgid "Event font size (relative to skin size)"
 msgstr "Размер за шрифта на предаването (в съответствие с това на скина)"
@@ -3579,12 +3742,6 @@ msgstr "Разширен"
 msgid "Extended PID info"
 msgstr "Разширена PID инфо"
 
-msgid "Extended Software"
-msgstr "Разширен Софтуер"
-
-msgid "Extended Software Plugin"
-msgstr "Разширен Софтуер Плъгин"
-
 msgid "Extended info"
 msgstr "Разширена информация"
 
@@ -3597,9 +3754,6 @@ msgstr "Разширени Настройки..."
 msgid "Extensions"
 msgstr "Разширения"
 
-msgid "Extensions management"
-msgstr "Управление на разширенията"
-
 msgid "Extensions menu"
 msgstr "Меню на разширенията"
 
@@ -3609,6 +3763,7 @@ msgstr "Външен"
 msgid "External PiP"
 msgstr "Външен PiP"
 
+#, python-format
 msgid "External Storage %s"
 msgstr "Външен Диск %s"
 
@@ -3661,6 +3816,7 @@ msgstr ""
 "FBC - автоматично\n"
 "свързан с"
 
+#, python-format
 msgid ""
 "FBC automatic\n"
 "connected to %s"
@@ -3720,6 +3876,9 @@ msgstr "Неуспешно:"
 msgid "Falkland Islands (Malvinas)"
 msgstr "Фолкландски Острови"
 
+msgid "Fallback API did not return a valid result."
+msgstr "Резервният API не върна валиден резултат."
+
 msgid "Fallback Timer"
 msgstr "Резервен Таймер"
 
@@ -3753,12 +3912,15 @@ msgstr "Настройки на резервен тунер"
 msgid "False"
 msgstr "Грешно"
 
+#, python-format
 msgid "Fan %d"
 msgstr "Вентилатор %d"
 
+#, python-format
 msgid "Fan %d PWM"
 msgstr "Вентилатор %d PWM"
 
+#, python-format
 msgid "Fan %d voltage"
 msgstr "Вентилатор %d волтаж"
 
@@ -3794,6 +3956,9 @@ msgstr "Скорости за превъртане напред"
 
 msgid "FastScan"
 msgstr "Бързо Сканиране"
+
+msgid "FastScan may rename existing services and prevent them from being updated by a regular scan. FastScan updates still work. Disabling this option will not restore the original names or regular scan updates. To restore them, scan the services again with 'Clear before scan' set to 'Yes'."
+msgstr "Бързо Сканиране може да преименува съществуващи услуги и да предотврати актуализирането им чрез стандартно сканиране. Актуализациите чрез FastScan продължават да работят. Деактивирането на тази опция няма да възстанови първоначалните имена или актуализациите чрез стандартно сканиране. За да ги възстановите, сканирайте услугите отново, като зададете опцията „Изчистване преди сканиране“ на „Да“."
 
 msgid "Fastscan"
 msgstr "Бързо Сканиране"
@@ -3864,6 +4029,7 @@ msgstr "Флашване на имидж"
 msgid "Flashing image successful"
 msgstr "Флашването на имиджа завърши успешно"
 
+#, python-format
 msgid ""
 "Flashing image was not successful\n"
 "%s"
@@ -3880,11 +4046,11 @@ msgstr "По група на бутон на дистанционното"
 msgid "Flat by position on remote"
 msgstr "По позиция на дистанционното"
 
-msgid "Following tasks will be done after you press OK!"
-msgstr "Следните задачи ще бъдат изпълнени, след като натиснете OK!"
-
 msgid "For this box, the network connection can also be used for detection."
 msgstr "За този приемник, мрежовата връзка може да се използва и за откриване."
+
+msgid "For universal LNBs, leave set to 'yes'. Select 'no' only for special setups requiring a fixed 14V supply without the 22kHz tone."
+msgstr "За универсални LNB-та оставете настройката на „да“. Изберете „не“ само при специални конфигурации, изискващи фиксирано захранване от 14 V без 22 kHz сигнал."
 
 msgid "Force legacy signal stats"
 msgstr "Избиране на старите стат.данни за сигнала"
@@ -3955,12 +4121,14 @@ msgstr "Петък"
 msgid "From:"
 msgstr "От:"
 
+#, python-format
 msgid "Frontprocessor version: %s"
 msgstr "Версия на фронтпроцесора: %s"
 
 msgid "Full description separator"
 msgstr "Разделител за пълното описание"
 
+#. TRANSLATORS: (aspect ratio policy: display as fullscreen, even if the content aspect ratio does not match the screen ratio)
 msgid "Full screen"
 msgstr "Пълен екран"
 
@@ -4018,6 +4186,9 @@ msgstr "Гамбия"
 
 msgid "Gateway"
 msgstr "Шлюз"
+
+msgid "General"
+msgstr ""
 
 msgid "General AC3 delay"
 msgstr "Общо AC3 закъснение"
@@ -4364,14 +4535,14 @@ msgstr "Настройка на Бързи Бутони"
 msgid "Hotkey zap"
 msgstr "Превключване Бързи Бутони"
 
+msgid "Hotplug"
+msgstr "Включване под напрежение"
+
 msgid "How many minutes do you want add to the recording?"
 msgstr "Колко минути желаете да добавите към записа?"
 
 msgid "How many minutes do you want to record?"
 msgstr "Колко минути желаете да запишете?"
-
-msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs clean shutdown first (more stable on some boxes)."
-msgstr "Как да освободите хардуерния декодер при превключване към софтуерно декодиране. „Бързо“ освобождава незабавно (по-бързо превключване). „Нормално“ извършва първо чисто изключване (по-стабилно при някои приемници)."
 
 msgid "Http(s) stream start delay"
 msgstr "Задръжка при старт на Http(s) стрийм"
@@ -4396,6 +4567,9 @@ msgstr "СВОБОДЕН"
 
 msgid "INFO"
 msgstr "ИНФО"
+
+msgid "INS"
+msgstr ""
 
 msgid "IP"
 msgstr "IP"
@@ -4496,9 +4670,13 @@ msgstr "Игнориране DVB-T елементите на под-мрежа"
 msgid "Ignore conflict"
 msgstr "Игнориране на конфликт"
 
+msgid "Ignore services on satellites that are not configured in the tuner settings."
+msgstr "Игнорирайте каналите на спътници, които не са конфигурирани в настройките на тунера."
+
 msgid "Image View On"
 msgstr "Показване на картина"
 
+#, python-format
 msgid ""
 "Image to install is invalid\n"
 "%s"
@@ -4518,6 +4696,7 @@ msgstr "Импортиране на канали и/или EPG от резерв
 msgid "Import channels and/or EPG from remote receiver URL when receiver or enigma2 is restarted"
 msgstr "Импортиране на канали и/или EPG от резервния приемник при рестарт на приемника или enigma2"
 
+#, python-format
 msgid "Import from fallback tuner failed, %s"
 msgstr "Неуспешно импортиране от резервния тунер %s"
 
@@ -4592,6 +4771,9 @@ msgstr "ИнфоЛента за Избор на канали"
 
 msgid "Infobar Cue Sheet Actions"
 msgstr "Действия на ИнфоЛентата за Листа с реплики"
+
+msgid "Infobar EPG Actions"
+msgstr "ИнфоЛента EPG Действия"
 
 msgid "Infobar Extensions"
 msgstr "ИнфоЛента разширения"
@@ -4725,17 +4907,11 @@ msgstr "Инсталирай списък с канали"
 msgid "Install extensions"
 msgstr "Инсталирай разширения"
 
-msgid "Install local extension"
-msgstr "Инсталирай разширение от HDD,USB или .tmp"
+msgid "Install picons on"
+msgstr "Инсталирай пикони"
 
 msgid "Install plugin"
 msgstr "Инсталирай плъгин"
-
-msgid "Installation has completed."
-msgstr "Инсталирането завърши."
-
-msgid "Installation or removal has completed."
-msgstr "Инсталирането или премахването завърши."
 
 msgid "Installing"
 msgstr "Инсталиране"
@@ -4764,12 +4940,16 @@ msgstr "Вътрешна Флаш"
 msgid "Internal hdd only"
 msgstr "Само вътрешен HDD"
 
+msgid "Internet"
+msgstr "Интернет"
+
 msgid "Internet (ntp)"
 msgstr "Интернет (NTP)"
 
 msgid "Interval between keys when repeating:"
 msgstr "Интервал между бутоните при повторения:"
 
+#, python-format
 msgid "Invalid directory selected: %s"
 msgstr "Избрана грешна директория: %s"
 
@@ -4869,9 +5049,16 @@ msgstr "Преминете към последния елемент в спис�
 msgid "Jump to next marked position"
 msgstr "Прескочи към следващата отметка"
 
+msgid "Jump to next marker"
+msgstr "Прескочи към следващата отметка"
+
 msgid "Jump to previous marked position"
 msgstr "Прескочи към предишната отметка"
 
+msgid "Jump to previous marker"
+msgstr "Прескочи към предишната отметка"
+
+#. TRANSLATORS: (aspect ratio policy: scale as close to fullscreen as possible)
 msgid "Just scale"
 msgstr "Само мащаб"
 
@@ -4882,7 +5069,10 @@ msgid "Kazakhstan"
 msgstr "Казахстан"
 
 msgid "Keep service"
-msgstr "Задръж на канала"
+msgstr "Запази канала"
+
+msgid "Keep sorting"
+msgstr "Запази подредбата"
 
 msgid "Kenya"
 msgstr "Кения"
@@ -4958,6 +5148,9 @@ msgstr "СПИСЪК"
 msgid "LNB"
 msgstr "LNB"
 
+msgid "LOSTLOCK"
+msgstr ""
+
 msgid "Label not defined"
 msgstr "Етикетът не е определен"
 
@@ -5000,9 +5193,6 @@ msgstr "Латвийски"
 msgid "Leave DVD player?"
 msgstr "Изход от DVD плейъра?"
 
-msgid "Leave this set to 'yes' unless you fully understand why you are adjusting it."
-msgstr "Оставете тази настройка на ‘да’ освен ако напълно осъзнавате защо я променяте."
-
 msgid "Lebanon"
 msgstr "Ливан"
 
@@ -5015,6 +5205,7 @@ msgstr "Отляво на името на канала"
 msgid "Lesotho"
 msgstr "Лесото"
 
+#. TRANSLATORS: (aspect ratio policy: black bars on top/bottom) in doubt, keep english term.
 msgid "Letterbox"
 msgstr "Letterbox"
 
@@ -5075,6 +5266,7 @@ msgstr "Списък с устройствата за съхранение"
 msgid "List type"
 msgstr "Вид на списъка"
 
+#, python-format
 msgid "List version %(ver)d, found %(num)d channel"
 msgid_plural "List version %(ver)d, found %(num)d channels"
 msgstr[0] "Списък версия %(ver)d, намерен %(num)d канал"
@@ -5146,6 +5338,9 @@ msgstr "Дълго наименование"
 msgid "Long key press"
 msgstr "Дълго натискане на Бутон"
 
+msgid "Long press delay threshold"
+msgstr ""
+
 msgid "Long press: "
 msgstr "Дълго натискане: "
 
@@ -5197,6 +5392,9 @@ msgstr "Макао"
 msgid "Madagascar"
 msgstr "Мадагаскар"
 
+msgid "Magenta"
+msgstr "Магента"
+
 msgid "Main menu"
 msgstr "Основно Меню"
 
@@ -5230,14 +5428,8 @@ msgstr "Мали"
 msgid "Malta"
 msgstr "Малта"
 
-msgid "Manage extensions"
-msgstr "Управление на разширения"
-
-msgid "Manage extensions or plugins for your receiver."
-msgstr "Управление на разширенията или плъгините за вашия приемник."
-
-msgid "Manage your receiver's software"
-msgstr "Управление софтуера на ресийвъра"
+msgid "Manage optional software packages"
+msgstr ""
 
 msgid "Manual"
 msgstr "Ръчно"
@@ -5282,6 +5474,12 @@ msgstr "Маршалски Острови"
 msgid "Martinique"
 msgstr "Мартиник"
 
+msgid "Mature Adult Audience 15+"
+msgstr "Зряла аудитория 15+"
+
+msgid "Mature Audience 15+"
+msgstr "Зряла аудитория 15+"
+
 msgid "Mauritania"
 msgstr "Мавритания"
 
@@ -5296,9 +5494,6 @@ msgstr "Макс. запаметени позиции"
 
 msgid "Max. bitrate: "
 msgstr "Макс. битрейт: "
-
-msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
-msgstr "Максимално време за изчакване на първия декодиращ ключ (CW) преди стартиране на декодера. „Забранено“ стартира декодера незабавно, без да чака."
 
 msgid "Maybe the reason that recording is currently running. Please stop the recording before trying to configure the positioner."
 msgstr "Може би причината е, че в момента тече запис. Моля спрете записа, преди настройка на позиционера."
@@ -5345,6 +5540,7 @@ msgstr "Меню Действия"
 msgid "Menu button function"
 msgstr "Функция на бутон Меню"
 
+#, python-format
 msgid "Menusort (%s)"
 msgstr "Меню за подреждане (%s)"
 
@@ -5363,6 +5559,7 @@ msgstr "Мексико"
 msgid "Micronesia (Federated States of)"
 msgstr "Микронезия (Федерален Щат)"
 
+#, python-format
 msgid "Minimum age %d years"
 msgstr "Категория минимум %d години"
 
@@ -5375,6 +5572,14 @@ msgstr "Действия при въвеждане на Минути"
 msgid "Missing "
 msgstr "Липсва "
 
+msgid "Mode"
+msgstr "Режим"
+
+msgctxt "Satellite configuration mode"
+msgid "Mode"
+msgstr "Режим"
+
+msgctxt "Video output mode"
 msgid "Mode"
 msgstr "Режим"
 
@@ -5450,6 +5655,9 @@ msgstr "Премести реда надолу"
 msgid "Move down a screen"
 msgstr "Преместване на екрана надолу"
 
+msgid "Move down in bouquet list"
+msgstr "Премести надолу в букет списъка"
+
 msgid "Move east"
 msgstr "Завърти на изток"
 
@@ -5504,6 +5712,9 @@ msgstr "Преместване ред нагоре"
 msgid "Move up a screen"
 msgstr "Преместване екран нагоре"
 
+msgid "Move up in bouquet list"
+msgstr "Премести нагоре в букет списъка"
+
 msgid "Move west"
 msgstr "Завърти на запад"
 
@@ -5549,6 +5760,9 @@ msgstr "Завъртвам на запад..."
 msgid "Mozambique"
 msgstr "Мозамбик"
 
+msgid "Msg Box Actions"
+msgstr "Действия със съобщителни прозорци"
+
 msgid "Multi EPG"
 msgstr "Мулти ЕПГ"
 
@@ -5566,9 +5780,6 @@ msgstr "Избор на Мултибуут имидж"
 
 msgid "Multichannel PCM"
 msgstr "Многоканален PCM"
-
-msgid "Multimedia"
-msgstr "Мултимедиа"
 
 msgid "Multiple service support"
 msgstr "Поддръжка на много канали"
@@ -5660,6 +5871,7 @@ msgstr "Мрежова Конфигурация..."
 msgid "Network mount"
 msgstr "Мрежов Маунт"
 
+#, python-format
 msgid "Network mount %s"
 msgstr "Мрежов Маунт %s"
 
@@ -5702,8 +5914,19 @@ msgstr "Нова Каледония"
 msgid "New Zealand"
 msgstr "Нова Зеландия"
 
+msgid "New password not the same as the repeat password"
+msgstr ""
+
 msgid "News/Current Affairs/Social"
 msgstr "Новини/Текущи Събития/Социални"
+
+msgctxt "button label, 'next screen'"
+msgid "Next"
+msgstr "Следващ"
+
+msgctxt "now/next: 'next' event label"
+msgid "Next"
+msgstr "Следва"
 
 msgid "Next Wizard"
 msgstr "Следващ Помощник"
@@ -5760,9 +5983,6 @@ msgstr "Все още няма данни"
 msgid "No delay"
 msgstr "Без задръжка"
 
-msgid "No description available."
-msgstr "Няма налично описание."
-
 msgid "No displayable files on this medium found!"
 msgstr "Няма поддържани файлове на този носител!"
 
@@ -5783,9 +6003,6 @@ msgstr "Няма свободен тунер!"
 
 msgid "No images found"
 msgstr "Не са открити имиджи"
-
-msgid "No network connection available."
-msgstr "Няма достъпна мрежова връзка."
 
 msgid "No networks found"
 msgstr "Не са открити мрежи"
@@ -5872,15 +6089,16 @@ msgstr "Не, но рестартирай от начало"
 msgid "No, do not flash image"
 msgstr "Не, не флашвай имидж"
 
-msgid "No, except Wakeup timer"
-msgstr "Не, с изключение на таймера за включване"
+msgid "No, only download"
+msgstr "Не, само изтегли"
 
-msgid "No, never"
-msgstr "Не, никога"
+msgid "Non Classificato"
+msgstr ""
 
 msgid "None"
 msgstr "Никой"
 
+#. TRANSLATORS: (aspect ratio policy: display as fullscreen, with stretching the left/right)
 msgid "Nonlinear"
 msgstr "Нелинеен"
 
@@ -5908,6 +6126,9 @@ msgstr "Нервегия"
 msgid "Norwegian"
 msgstr "Норвежки"
 
+msgid "Not Classified"
+msgstr "Не Класифициран"
+
 msgid "Not Installed"
 msgstr "Не е Инсталиран"
 
@@ -5917,14 +6138,15 @@ msgstr "Не асоцииран"
 msgid "Not defined"
 msgstr "Не определен"
 
+#, python-format
 msgid "Not enough disk space. Please free up some disk space and try again. (%(req)d MB required, %(avail)d MB available)"
 msgstr "Няма достатъчно място на диска. Моля освободете място на диска и опитайте отново. (%(req)d MB трябват, %(avail)d MB налични)"
 
 msgid "Not tested:"
 msgstr "Не е тестван:"
 
-msgid "Note: when enabled, and you do want standby mode after wake up, set option 'Startup to Standby' as 'No, except Wakeup timer'."
-msgstr "Отбележете: ако е активирано и Вие искате да преминете в режим готовност след включване, изберете опция 'Режим готовност при старт' като 'Не, с изключение на таймера за включване'."
+msgid "Note: when enabled, and you do want standby mode after wake up, set option 'Startup to Standby' as 'Yes, only wake-up timers'."
+msgstr "Забележка: ако функцията е активирана и желаете устройството да премине в режим на готовност след събуждане, задайте опцията „Startup to Standby“ на „Yes, only wake-up timers“."
 
 msgid ""
 "Nothing to scan!\n"
@@ -5936,6 +6158,10 @@ msgstr ""
 msgid "Nothing to scan! Setup your tuner and try again."
 msgstr "Нищо за сканиране! Настройте вашия тунер и опитайте отново."
 
+msgid "Now"
+msgstr "Сега"
+
+msgctxt "now/next: 'now' event label"
 msgid "Now"
 msgstr "Сега"
 
@@ -5956,6 +6182,36 @@ msgstr "Брой повторения на текста на дисплея."
 
 msgid "Number or SMS style data entry"
 msgstr "Въвеждане на данни в стил или номер на SMS"
+
+msgid "Numberbuttons Seek"
+msgstr "Търсене с цифрови бутони"
+
+msgid "Numberbuttons Zap"
+msgstr "Превключване с цифрови бутони"
+
+msgid "Numberzap"
+msgstr ""
+
+msgid "Numberzap or seek backward big step"
+msgstr "Numberzap или превъртане назад с голяма стъпка"
+
+msgid "Numberzap or seek backward medium step"
+msgstr "Numberzap или превъртане назад със средна стъпка"
+
+msgid "Numberzap or seek backward small step"
+msgstr "Numberzap или превъртане назад с малка стъпка"
+
+msgid "Numberzap or seek forward big step"
+msgstr "Numberzap или превъртане напред с голяма стъпка"
+
+msgid "Numberzap or seek forward medium step"
+msgstr "Numberzap или превъртане напред със средна стъпка"
+
+msgid "Numberzap or seek forward small step"
+msgstr "Numberzap или превъртане напред с малка стъпка"
+
+msgid "Numberzap or zap to previous service"
+msgstr "Връщане или превключване към предишния канал"
 
 msgid "OE Version: "
 msgstr "ОЕ Версия: "
@@ -6011,14 +6267,8 @@ msgstr "При валидни ONID, игнорирай честотната ча
 msgid "One"
 msgstr "Един"
 
-msgid "Online update of your receiver software."
-msgstr "Мрежова актуализация за софтуера на вашия приемник."
-
 msgid "Only change this setting if you are using a SCR device that has been reprogrammed with a custom programmer. For further information check with the person that reprogrammed the device."
 msgstr "Променете тези настройки само ако използвате SCR който е препрограмиран с персонализиран програматор. За повече информация се обърнете към човека програмирал устройството ви."
-
-msgid "Only extensions."
-msgstr "Само разширения."
 
 msgid "Only free scan"
 msgstr "Търсене само Свободни"
@@ -6095,9 +6345,6 @@ msgstr "Оригинален звук"
 msgid "Original language"
 msgstr "Оригинален език"
 
-msgid "Oscam Streamrelay"
-msgstr "Oscam Стриймрилей"
-
 msgid "Other"
 msgstr "Друг"
 
@@ -6119,12 +6366,6 @@ msgstr "Общ прогрес:"
 msgid "Overscan wizard"
 msgstr "Помощник за Свръхсканиране"
 
-msgid "Overwrite configuration files during software update?"
-msgstr "Презаписване на конфигурационните файлове по време на актуализация?"
-
-msgid "Overwrite configuration files?"
-msgstr "Презаписване на конфигурационните файлове?"
-
 msgid "PAGEDOWN"
 msgstr "СТРАНИЦА НАДОЛУ"
 
@@ -6142,6 +6383,9 @@ msgstr "PCR PID"
 
 msgid "PDC"
 msgstr "PDC"
+
+msgid "PG - Parental Guidance"
+msgstr "PG – Изисква се родителски надзор"
 
 msgid "PGS file"
 msgstr "PGS файл"
@@ -6200,14 +6444,17 @@ msgstr "PVR"
 msgid "Package list update"
 msgstr "Обновяване на списъка с пакети"
 
+msgid "Package manager"
+msgstr "Мениджър на пакети"
+
 msgid "Packages to update"
 msgstr "Пакети за актуализиране"
 
-msgid "Packet management"
-msgstr "Управление на пакети"
+msgid "Page down"
+msgstr "Страница надолу"
 
-msgid "Packet manager"
-msgstr "Управление на пакети"
+msgid "Page up"
+msgstr "Страница нагоре"
 
 msgid "Pakistan"
 msgstr "Пакистан"
@@ -6218,6 +6465,7 @@ msgstr "Палау"
 msgid "Palestine, State of"
 msgstr "Палестина"
 
+#. TRANSLATORS: (aspect ratio policy: cropped content on left/right) in doubt, keep english term
 msgid "Pan&scan"
 msgstr "Pan&Scan"
 
@@ -6235,6 +6483,9 @@ msgstr "Парагвай"
 
 msgid "Parent directory"
 msgstr "Главна Директория"
+
+msgid "Parental Guidance Recommended"
+msgstr "Препоръчва се родителски контрол"
 
 msgid "Parental control"
 msgstr "Родителски контрол"
@@ -6272,6 +6523,9 @@ msgstr "Пауза/Продължение на възпроизвежданет�
 msgid "Pending restart"
 msgstr "Очаква рестарт"
 
+msgid "Per Tutti"
+msgstr "За Всички"
+
 msgid "Percentage left"
 msgstr "Процента отляво"
 
@@ -6296,6 +6550,9 @@ msgstr "Филипини"
 msgid "PiP setup"
 msgstr "PiP настройка"
 
+msgid "PiPSetup Actions"
+msgstr "КвК Действия за Настройки"
+
 msgid "Picon"
 msgstr "Пикон"
 
@@ -6305,6 +6562,7 @@ msgstr "Пикон и име на канала"
 msgid "Picture player"
 msgstr "Разглеждане на снимки"
 
+#. TRANSLATORS: (aspect ratio policy: black bars on left/right) in doubt, keep english term.
 msgid "Pillarbox"
 msgstr "Pillarbox"
 
@@ -6331,6 +6589,9 @@ msgstr "Възпроизвеждане на DVD"
 
 msgid "Play DVDs"
 msgstr "Възпроизвеждане на DVD"
+
+msgid "Play archive"
+msgstr "Възпроизвеждане на архив"
 
 msgid "Play as Picture in Picture"
 msgstr "Включи като картина в картината"
@@ -6388,6 +6649,9 @@ msgstr "Променете времето за край на записа"
 
 msgid "Please choose an extension..."
 msgstr "Моля изберете разширение..."
+
+msgid "Please configure the fallback tuner setup"
+msgstr "Моля настройте резервния тунер"
 
 msgid ""
 "Please configure your internet connection by filling out the required values.\n"
@@ -6464,9 +6728,6 @@ msgstr "Моля изберете подканал..."
 
 msgid "Please select medium to be scanned"
 msgstr "Моля изберете устройство за Сканиране"
-
-msgid "Please select medium to use as backup location"
-msgstr "Моля изберете устройство за backup"
 
 msgid "Please select tag to filter..."
 msgstr "Моля изберете таг за филтъра..."
@@ -6593,12 +6854,6 @@ msgstr "Плъгин Браузър"
 
 msgid "Plugin browser"
 msgstr "Плъгин браузър"
-
-msgid "Plugin manager activity information"
-msgstr "Плъгин мениджър - информация"
-
-msgid "Plugin manager help"
-msgstr "Плъгин мениджър - помощ"
 
 msgid "Plugins"
 msgstr "Плъгини"
@@ -6744,6 +6999,9 @@ msgstr "Приоритетен тунер за записи"
 msgid "Preparing... Please wait"
 msgstr "Подготовка... Моля изчакайте"
 
+msgid "Preschool"
+msgstr "Предучилищна възраст"
+
 msgid "Press '0' to toggle PiP mode"
 msgstr "Натиснете '0', за смяна на режима PiP"
 
@@ -6759,15 +7017,23 @@ msgstr "Натиснете „OK“ за премахване на елемен�
 msgid "Press 'OK' for remove item or < > for change order or 'CH+/-' for toggle to list of features."
 msgstr "Натиснете „OK“ за премахване на елемент или <> за реда за промяна или „CH +/-“ за превключване към списък с функции."
 
-msgid "Press INFO on your remote control for additional information."
-msgstr "Натиснете бутон INFO на Вашето дистанционно за допълнителна информация."
-
-msgid "Press MENU on your remote control for additional options."
-msgstr "Натиснете бутон MENU на Вашето дистанционно за допълнителни опции."
+msgid ""
+"Press Green key to enable MultiBoot!\n"
+"\n"
+"Will reboot within 10 seconds,\n"
+"unless you have eMMC slots to restore.\n"
+"Restoring eMMC slots can take from 1 -> 5 minutes per slot."
+msgstr ""
+"Натиснете зеления бутон, за да активирате Мултибуут!\n"
+"\n"
+"Ще се рестартира след 10 секунди,\n"
+"освен ако имате eMMC слотове за възстановяване.\n"
+"Възстановяването на eMMC слотове може да отнеме от 1 -> 5 минути на слот."
 
 msgid "Press OK on your remote control to continue."
 msgstr "Натиснете ОК на Вашето дистанционно за да продължите."
 
+#, python-format
 msgid "Press OK to activate the selected %s skin."
 msgstr "Натиснете OK за активиране на избрания %s скин."
 
@@ -6777,9 +7043,11 @@ msgstr "Натиснете ОК за да активирате настройк�
 msgid "Press OK to edit the settings."
 msgstr "Натиснете ОК за да редактирате настройките."
 
+#, python-format
 msgid "Press OK to get further details for %s"
 msgstr "Натиснете ОК за повече детайли относно %s"
 
+#, python-format
 msgid "Press OK to keep the currently selected %s skin."
 msgstr "Натиснете OK за да запазите избрания %s скин."
 
@@ -6825,6 +7093,10 @@ msgstr "Натиснете жълтия бутон за повторно зад�
 msgid "Press yellow to set this interface as default interface."
 msgstr "Натиснете жълтия бутон за избор на този интерфейс като дефолтен."
 
+msgctxt "button label, 'previous screen'"
+msgid "Prev"
+msgstr "Предишен"
+
 msgid "Preview"
 msgstr "Преглед"
 
@@ -6833,6 +7105,9 @@ msgstr "Меню преглед"
 
 msgid "Preview selected channel"
 msgstr "Преглед на избрания канал"
+
+msgid "Previous Wizard"
+msgstr "Предишен Помощник"
 
 msgid "Primary DNS"
 msgstr "Основен DNS"
@@ -6845,9 +7120,6 @@ msgstr "Прайм тайм"
 
 msgid "Priority"
 msgstr "Приоритет"
-
-msgid "Process"
-msgstr "Процес"
 
 msgid "Progress"
 msgstr "Прогрес"
@@ -6951,6 +7223,9 @@ msgstr "РАДИО"
 msgid "REC"
 msgstr "REC"
 
+msgid "RECALL"
+msgstr ""
+
 msgid "RECORD"
 msgstr "ЗАПИС"
 
@@ -6969,6 +7244,9 @@ msgstr "ДЯСНО"
 msgid "Radio"
 msgstr "Радио"
 
+msgid "Radio mode"
+msgstr "Радио режим"
+
 msgid "Ram disk"
 msgstr "Ram диск"
 
@@ -6978,8 +7256,12 @@ msgstr "Произволно"
 msgid "Rass Interactive Actions"
 msgstr "Преглед на интерактивния Rass"
 
+#, python-format
 msgid "Rating defined by broadcaster - %d"
 msgstr "Рейтинг определен от излъчващия - %d"
+
+msgid "Rating sort in SingleEPG"
+msgstr "Сортиране по рейтинг в SingleEPG"
 
 msgid "Rating undefined"
 msgstr "Неопределен рейтинг"
@@ -6996,6 +7278,12 @@ msgstr "Изход от бързо превключване на подкана�
 msgid "Really perform a manufacturer reset now?"
 msgstr "Да се извърши ли фабрично нулиране сега?"
 
+#, python-format
+msgid ""
+"Really permanently delete MultiBoot files?\n"
+"%s"
+msgstr ""
+
 msgid "Really reboot now?"
 msgstr "Да рестартирам ли сега?"
 
@@ -7008,6 +7296,7 @@ msgstr "Да рестартирам ли сега?"
 msgid "Really shutdown now?"
 msgstr "Да изключа ли приемника?"
 
+#, python-format
 msgid "Really store at index %2d for current position?"
 msgstr "Да съхраня ли с номер %2d текущата позиция?"
 
@@ -7032,6 +7321,7 @@ msgstr "Параметри за приема"
 msgid "Record"
 msgstr "Запис"
 
+#, python-format
 msgid "Record time limited due to conflicting timer %s"
 msgstr "Времето за запис е ограничено поради конфликт с таймер %s"
 
@@ -7040,6 +7330,11 @@ msgstr "Записани файлове..."
 
 msgid "Recording"
 msgstr "Запис"
+
+msgid ""
+"Recording IPTV with ServiceApp player enabled, timer ended!\n"
+"Please recheck it!"
+msgstr ""
 
 msgid "Recording Setup"
 msgstr "Настройка за записи"
@@ -7058,9 +7353,6 @@ msgstr "Тип записи"
 
 msgid "Recording(s) are in progress or coming up in few seconds!"
 msgstr "Запис(и) се извършват или ще започнат до няколко секунди!"
-
-msgid "Recordings"
-msgstr "Записи"
 
 msgid "Recordings always have priority"
 msgstr "Записите винаги са с приоритет"
@@ -7129,7 +7421,7 @@ msgid "Remote control type setup"
 msgstr "Настройка на типа дистанционно"
 
 msgid "Removal has completed."
-msgstr "Изтриването приключи."
+msgstr "Премахването завърши."
 
 msgid "Remove"
 msgstr "Премахни"
@@ -7203,6 +7495,7 @@ msgstr "Премахни заглавие"
 msgid "Removing"
 msgstr "Премахвам"
 
+#, python-format
 msgid "Removing directory %s failed. (Maybe not empty.)"
 msgstr "Грешка при премахване на директория %s. (Може би не е празна.)"
 
@@ -7320,12 +7613,6 @@ msgstr "Рестарт тест"
 msgid "Restart your network connection and interfaces.\n"
 msgstr "Рестартиране на мрежата и интерфейсите.\n"
 
-msgid "Restore"
-msgstr "Възстановаване"
-
-msgid "Restore backups"
-msgstr "Възстановяване на резервно копие"
-
 msgid "Restore defaults"
 msgstr "Възстанови настройките по подразбиране"
 
@@ -7335,24 +7622,23 @@ msgstr "Възстанови изтритите имиджи"
 msgid "Restore deleted user bouquets"
 msgstr "Възстанови изтритите букети"
 
-msgid "Restore system settings"
-msgstr "Възстановяване на системните настройки"
-
-msgid "Restore your backups by date."
-msgstr "Възстановяване на вашите копия по дата."
-
-msgid "Restore your receiver settings."
-msgstr "Възстановяване настройките на вашия приемник."
-
-msgid "Restoring..."
-msgstr "Възстановяване..."
+msgid "Restricted 18+"
+msgstr "Ограничено 18+"
 
 msgid "Resume from last position"
 msgstr "Възобнови от последното място"
 
+#, python-format
 msgid "Resume position at %s"
 msgstr "Текуща позиция %s"
 
+#. TRANSLATORS: The string "Resuming playback" flashes for a moment
+#. TRANSLATORS: at the start of a movie, when the user has selected
+#. TRANSLATORS: "Resume from last position" as start behavior.
+#. TRANSLATORS: The purpose is to notify the user that the movie starts
+#. TRANSLATORS: in the middle somewhere and not from the beginning.
+#. TRANSLATORS: (Some translators seem to have interpreted it as a
+#. TRANSLATORS: question or a choice, but it is a statement.)
 msgid "Resuming playback"
 msgstr "Възобновяване на възпроизвеждането"
 
@@ -7524,15 +7810,8 @@ msgstr "Съб"
 msgid "Satellite"
 msgstr "Сателит"
 
-msgctxt "Satellite configuration mode"
-msgid "Mode"
-msgstr "Режим"
-
 msgid "Satellite dish setup"
 msgstr "Настройка на сателитната антена"
-
-msgid "Satellite equipment"
-msgstr "Сателитно оборудване"
 
 msgid "Satellite equipment setup"
 msgstr "Настройка на сателитното оборудване"
@@ -7542,6 +7821,9 @@ msgstr "Геогр.дължина на сателита:"
 
 msgid "Satellites"
 msgstr "Сателити"
+
+msgid "Satlist Shortcut Action"
+msgstr "Действие за пряк път към Сатсписък"
 
 msgid "Sats"
 msgstr "Сателити"
@@ -7621,15 +7903,20 @@ msgstr "Търсене"
 msgid "Scan "
 msgstr "Търсене "
 
+#. TRANSLATORS: option name, indicating which type of (DVB-C) modulation should be scanned. The modulation type is printed in '%s'. E.g.: 'Scan QAM16'
+#, python-format
 msgid "Scan %s"
 msgstr "Търсене %s"
 
+#. TRANSLATORS: option name, indicating which type of (DVB-C) band should be scanned. The name of the band is printed in '%s'. E.g.: 'Scan EU MID band'
+#, python-format
 msgid "Scan %s band"
 msgstr "Търсене %s диапазон"
 
 msgid "Scan additional SR"
 msgstr "Търсене на допълнителни SR"
 
+#, python-format
 msgid "Scan completed, %d channel found."
 msgid_plural "Scan completed, %d channels found."
 msgstr[0] "Търсенето завърши, %d канал е намерен."
@@ -7640,9 +7927,6 @@ msgstr "Грешка при търсенето!"
 
 msgid "Scan files..."
 msgstr "Търсене на файлове..."
-
-msgid "Scan for local extensions and install them."
-msgstr "Сканиране за локални разширения и инсталация."
 
 msgid "Scan options"
 msgstr "Параметри за търсене"
@@ -7659,14 +7943,18 @@ msgstr "Търсене на безжични мрежи"
 msgid "Scan your network for wireless access points and connect to them using your selected wireless device.\n"
 msgstr "Търсене за налични безжични точки на достъп и свързване към тях с Вашето безжично устройство.\n"
 
+#, python-format
 msgid "Scanning %s..."
 msgstr "Търсене %s..."
 
+#. TRANSLATORS: The stb is performing a channel scan, progress percentage is printed in '%d' (and '%%' will show a single '%' symbol)
+#, python-format
 msgid "Scanning - %d%% completed"
 msgid_plural "Scanning - %d%% completed"
 msgstr[0] "Търсенето - %d%% завърши"
 msgstr[1] "Търсенето - %d%% завърши"
 
+#, python-format
 msgid "Scanning completed, %d channel found"
 msgid_plural "Scanning completed, %d channels found"
 msgstr[0] "Търсенето завърши, %d канал е намерен"
@@ -7690,6 +7978,9 @@ msgstr "Търси"
 msgid "Search east"
 msgstr "Търсене на изток"
 
+msgid "Search in SMS mode"
+msgstr "Търсене в SMS режим"
+
 msgid "Search west"
 msgstr "Търсене на запад"
 
@@ -7698,12 +7989,6 @@ msgstr "Търсене"
 
 msgid "Searching east..."
 msgstr "Търсене на изток..."
-
-msgid "Searching for available updates. Please wait..."
-msgstr "Търсят се налични актуализации. Моля изчакайте..."
-
-msgid "Searching for new installed or removed packages. Please wait..."
-msgstr "Търсене на нови инсталирани или премахнати пакети. Моля изчакайте..."
 
 msgid "Searching west..."
 msgstr "Търсене на запад..."
@@ -7771,17 +8056,23 @@ msgstr "Изберете ‘да’ ако този тунер е свързан
 msgid "Select 'yes' to choose what bands or step sizes will be scanned."
 msgstr "Изберете ‘да’ за избор на ленти или размер стъпка за сканиране."
 
+#, python-format
 msgid "Select 'yes' to include %s multiplexes in your search."
 msgstr "Изберете ‘да’ за да включите %s мултиплекси в търсенето."
 
+#, python-format
 msgid "Select 'yes' to include symbol rate %s in your search."
 msgstr "Изберете ‘да’ за да включите скорост на сигнала %s в търсенето."
 
+#, python-format
 msgid "Select 'yes' to include the %s band in your search."
 msgstr "Изберете ‘да’ за да включите %s лента в търсенето."
 
 msgid "Select 'yes' to only send the DiSEqC command when changing from one satellite to another, or select 'no' for the DiSEqC command to be resent on every zap."
 msgstr "Изберете ‘да’ за изпращане на DiSEqC команда само при смяна от един сателит на друг, или изберете ‘не’ за изпращане на DiSEqC команда при всяко превключване на канал."
+
+msgid "Select Audio"
+msgstr "Избор на Аудио"
 
 msgid "Select CAId"
 msgstr "Избор CAId"
@@ -7822,6 +8113,7 @@ msgstr "Изберете безжична мрежа"
 msgid "Select action"
 msgstr "Изберете действие"
 
+#, python-format
 msgid "Select action for timer '%s'."
 msgstr "Изберете действие за таймер '%s'."
 
@@ -7833,12 +8125,6 @@ msgstr "Изберете имидж от екип"
 
 msgid "Select audio track"
 msgstr "Изберете аудио"
-
-msgid "Select backup files"
-msgstr "Изберете файлове за резервно копие"
-
-msgid "Select backup location"
-msgstr "Изберете местоположение за резервно копие"
 
 msgid "Select channel"
 msgstr "Избор на канал"
@@ -7858,12 +8144,6 @@ msgstr "Избор на местоположение за:"
 msgid "Select directory for logfile"
 msgstr "Избор на място за съхранение на лог-файл"
 
-msgid "Select files for backup."
-msgstr "Избор на файлове за резервно копие."
-
-msgid "Select files/folders to backup"
-msgstr "Избор на файлове/папки за резервно копие"
-
 msgid "Select function"
 msgstr "Избор на функция"
 
@@ -7875,9 +8155,6 @@ msgstr "Избор на хоризонтална резолюция:"
 
 msgid "Select how quickly the dish should move between satellites."
 msgstr "Изберете колко бързо да се движи антената при смяна на сателити."
-
-msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
-msgstr "Изберете как да се обработва потокът от декодирания стрийм. „Автоматично“ използва асинхронни записи (по-ниско използване на процесора) с автоматично връщане към синхронен режим, ако ядрото не поддържа AIO. „Синхронно“ налага блокиране на записите (стабилно, най-съвместимо)."
 
 msgid "Select how the satellite dish is set up. i.e. fixed dish, single LNB, DiSEqC switch, positioner, etc."
 msgstr "Изберете конфигурацията на сателитната антена. Например: фиксирана, единичен LNB, DiSEqC ключ, позиционер и т.н."
@@ -7918,6 +8195,9 @@ msgstr "Изберете скорост за обновяване"
 msgid "Select satellites"
 msgstr "Избор на сателити"
 
+msgid "Select service"
+msgstr "Избор на Канал"
+
 msgid "Select service name"
 msgstr "Изберете Име на канала"
 
@@ -7942,6 +8222,9 @@ msgstr "Изберете вид на стрийма"
 msgid "Select target folder"
 msgstr "Изберете целева папка"
 
+msgid "Select the FastScan provider."
+msgstr "Изберете провайдър за Бързо сканиране."
+
 msgid "Select the User Band channel to be assigned to this tuner. This is an index into the table of frequencies the SCR switch or SCR LNB uses to pass the requested transponder to the tuner."
 msgstr "Изберете канал от потребителска лента, който ще бъде присвоен на този тунер. Това е индекс в таблицата на честотите, който превключвателят SCR или SCR LNB използва, за да предаде искания транспондер на тунера."
 
@@ -7953,9 +8236,6 @@ msgstr "Изберете потребителската лента, която �
 
 msgid "Select the character or action under the keyboard cursor"
 msgstr "Изберете знака или действието под курсора на клавиатурата"
-
-msgid "Select the delay to buffer descrambled data before starting playback. This can reduce AC3 audio dropouts by ensuring enough data is available when the decoder starts. Higher values are more stable but increase channel switch time."
-msgstr "Изберете забавянето за буфериране на декодираните данни преди стартиране на възпроизвеждането. Това може да намали прекъсванията на AC3 аудиото, като гарантира, че има достатъчно налични данни, когато декодерът стартира. По-високите стойности са по-стабилни, но увеличават времето за превключване на каналите."
 
 msgid "Select the locale from a menu"
 msgstr "Изберете място от менюто"
@@ -8014,6 +8294,9 @@ msgstr "Изберете тунера контролиращ моторизир�
 msgid "Select the tuner that this loopthrough depends on."
 msgstr "Изберете тунера от който зависи тази преминаваща(loopthrough) връзка."
 
+msgid "Select the tuner to use for FastScan."
+msgstr "Изберете кой тунер да се използва за Бързо сканиране."
+
 msgid "Select the tuner to which the signal cable of the SCR device is connected."
 msgstr "Изберете тунера, към който е свързан сигналния кабел на SCR устройството."
 
@@ -8022,12 +8305,6 @@ msgstr "Изберете типа LNB/устройство което се из�
 
 msgid "Select the type of Single Cable Reception device you are using."
 msgstr "Изберете типа устройство за прием с единичен кабел (SCR), което използвате."
-
-msgid "Select update source"
-msgstr "Избор на източника за обновяване"
-
-msgid "Select update source to edit"
-msgstr "Редактиране на източника за обновяване"
 
 msgid "Select video input with up/down buttons"
 msgstr "Изберете видео вход с бутони нaгоре/надолу"
@@ -8053,13 +8330,6 @@ msgstr "Изберете безжична мрежа"
 msgid "Select your ATSC provider."
 msgstr "Изберете Вашия ATSC провайдър."
 
-msgid ""
-"Select your backup device.\n"
-"Current device: "
-msgstr ""
-"Изберете вашето backup устройство.\n"
-"Текущо устройство: "
-
 msgid "Select your country. If not available select 'all'."
 msgstr "Изберете Вашата страна. Ако не е налична, изберете ‘всички’."
 
@@ -8071,6 +8341,9 @@ msgstr "Изберете Вашия регион. Ако не е наличен,
 
 msgid "Select your time zone area or region."
 msgstr "Изберете вашата часова зона или регион."
+
+msgid "Select, toggle, process or edit the current entry"
+msgstr "Изберете, превключете, обработете или редактирайте текущия запис"
 
 msgid "Selecting satellites 1 (USALS)"
 msgstr "Избор сателити 1 (USALS)"
@@ -8204,6 +8477,10 @@ msgstr "Име на канала"
 msgid "Services"
 msgstr "Канали"
 
+#, python-format
+msgid "Set %s as default?"
+msgstr "Задаване %s по подразбиране"
+
 msgid "Set CI assignment for detection of available services."
 msgstr "CI назначаване за откриване на налични канали."
 
@@ -8216,11 +8493,17 @@ msgstr "Настройка какво да се случи когато завъ
 msgid "Set all hotkey to default?"
 msgstr "Задаване на всички бързи бутони по подразбиране?"
 
+msgid "Set all the settings back as they were"
+msgstr "Върнете всички настройки така, както бяха."
+
 msgid "Set alternative fallback tuners for DVB-T/C or ATSC"
 msgstr "Задаване на допълнителни резервни тунери за DVB-T/C или ATSC"
 
 msgid "Set as startup service"
 msgstr "Задаване като стартиращ канал"
+
+msgid "Set auto DiSEqC search order"
+msgstr "Задаване на реда за автоматично търсене през DiSEqC"
 
 msgid "Set blocktimes by weekday"
 msgstr "Задаване на забранени часове по дни"
@@ -8260,6 +8543,15 @@ msgstr "Задайте последователните повторения, а
 
 msgid "Set startup service"
 msgstr "Задаване като стартови канал"
+
+msgid "Set the User ID of the OpenWebif from your fallback receiver"
+msgstr "Задайте потребител (User ID) за OpenWebif от вашия резервен приемник"
+
+msgid "Set the password of the OpenWebif from your fallback receiver"
+msgstr "Задайте паролата за OpenWebif от вашия резервен приемник"
+
+msgid "Set the port of the OpenWebif from your fallback receiver"
+msgstr "Задайте порта за OpenWebif от вашия резервен приемник"
 
 msgid "Set the type of the progress indication in the channel selection screen (right alignment only available in single line mode)."
 msgstr "Задайте типа на индикацията за напредъка в екрана за избор на канал (подравняването в дясно е достъпно само в режим на един ред)."
@@ -8333,6 +8625,9 @@ msgstr "Действия за бърз достъп"
 msgid "Show"
 msgstr "Покажи"
 
+msgid "Show All Services"
+msgstr "Покажи всички канали"
+
 msgid "Show Audioselection"
 msgstr "Покажи аудио меню"
 
@@ -8348,11 +8643,20 @@ msgstr "Покажи EPG за текущия канал..."
 msgid "Show EPG..."
 msgstr "Покажи EPG..."
 
+msgid "Show Favorites"
+msgstr "Покажи Любими"
+
 msgid "Show InfoBar"
 msgstr "Показвай Инфо-лента"
 
 msgid "Show PiP"
 msgstr "Покажи PiP"
+
+msgid "Show Providers"
+msgstr "Покажи Провайдъри"
+
+msgid "Show Satellites"
+msgstr "Покажи Спътници"
 
 msgid "Show True/False as graphical switch"
 msgstr "Показвай Да/Не като графичен превключвател"
@@ -8648,6 +8952,9 @@ msgstr "Подобни предавания:"
 msgid "Simple"
 msgstr "Опростен"
 
+msgid "Simple second infobar"
+msgstr "Опростена втора инфо-лента"
+
 msgid "Simple titleset (compatibility for legacy players)"
 msgstr "Опростени заглавия (съвместимост с остарели плеери)"
 
@@ -8675,6 +8982,7 @@ msgstr "Географска Ширина"
 msgid "Site longitude"
 msgstr "Географска Дължина"
 
+#, python-format
 msgid "Skin & Resolution: %s (%sx%s)\n"
 msgstr "Скин & Резолюция: %s (%sx%s)\n"
 
@@ -8686,9 +8994,6 @@ msgstr "Действия за Избор на Скин"
 
 msgid "SkinSelector: Restart GUI"
 msgstr "Избор на Скин: Рестарт GUI"
-
-msgid "Skins"
-msgstr "Скинове"
 
 msgid "Skip empty services"
 msgstr "Пропусни празните сървиси"
@@ -8720,12 +9025,15 @@ msgstr "Показвай слайдовете циклично"
 msgid "Slide show interval (sec.)"
 msgstr "Слайдшоу интервал (сек.)"
 
+#, python-format
 msgid "Slot %d"
 msgstr "Слот %d"
 
+#, python-format
 msgid "Slot %s / FBC in %s"
 msgstr "Слот %s / FBC в %s"
 
+#, python-format
 msgid "Slot %s / FBC virtual %s"
 msgstr "Слот %s / FBC виртуални %s"
 
@@ -8762,9 +9070,6 @@ msgstr "Гладък"
 msgid "SocketMMI"
 msgstr "MMI Адаптер"
 
-msgid "SoftCSA Settings"
-msgstr "SoftCSA Настройки"
-
 msgid "SoftCam / CI"
 msgstr "Емулатор / CI"
 
@@ -8774,23 +9079,8 @@ msgstr "Настройки на емулатора"
 msgid "Softcam setup"
 msgstr "Настройки на емулатора"
 
-msgid "Software"
-msgstr "Софтуер"
-
-msgid "Software descrambling: "
-msgstr "Софтуерно разкодиране: "
-
-msgid "Software management"
-msgstr "Управление Софтуер"
-
-msgid "Software manager setup"
-msgstr "Настройки на софтуер мениджъра"
-
 msgid "Software update"
 msgstr "Актуализация на Софтуера"
-
-msgid "Softwaremanager information"
-msgstr "Информация за софтуер мениджъра"
 
 msgid "Solomon Islands"
 msgstr "Соломонови Острови"
@@ -8804,27 +9094,11 @@ msgstr "Някои ТВ не могат да се включат от режим
 msgid "Some plugins are not available:\n"
 msgstr "Някои плъгини не са налични:\n"
 
-msgid "Sorry, %s has not been installed!"
-msgstr "Извинете, %s не беше инсталиран!"
-
 msgid "Sorry, deleting directories can (for now) only be done through the trash can."
 msgstr "Извинете, изтриване на директории (за сега) може да се извърши само от кошчето."
 
-msgid "Sorry, no backups found!"
-msgstr "Не са открити резервни копия!"
-
-msgid "Sorry, no details available!"
-msgstr "Извинете, няма достъпно описание!"
-
 msgid "Sorry, this tuner is in use."
 msgstr "Извинете, но този тунер е зает в момента."
-
-msgid ""
-"Sorry, your backup destination is not writeable.\n"
-"Please select a different one."
-msgstr ""
-"Извинете, мястото за съхранение на резервно копие не е достъпно за запис.\n"
-"Моля, изберете друго."
 
 msgid "Sort"
 msgstr "Подреждане"
@@ -8852,6 +9126,9 @@ msgstr "Начин на подреждане на редовете в настр
 
 msgid "Sort plugins list to default?"
 msgstr "Подреждане на списъка с плъгини по подразбиране?"
+
+msgid "Sort rating"
+msgstr "Подреждане по рейтинг"
 
 msgid "Sort time"
 msgstr "По време"
@@ -8955,9 +9232,11 @@ msgstr "LED в Готовност"
 msgid "Standby after current event"
 msgstr "Режим готовност след текущото предаване"
 
+#, python-format
 msgid "Standby fan %d PWM"
 msgstr "Вентилатор в режим готовност %d PWM"
 
+#, python-format
 msgid "Standby fan %d voltage"
 msgstr "Вентилатор в режим готовност %d напрежение"
 
@@ -8984,6 +9263,9 @@ msgstr "Започни от началото"
 
 msgid "Start instant recording"
 msgstr "Започни незабавен запис"
+
+msgid "Start of the time interval during which events must begin to be displayed. If the filter is active, use keys 1 and 4 to adjust the start time, and key 0 to save."
+msgstr ""
 
 msgid "Start offline decode"
 msgstr "Започни отложеното декодиране"
@@ -9017,9 +9299,6 @@ msgstr "Започни с последния екран"
 
 msgid "Starting on"
 msgstr "Стартиране"
-
-msgid "Startup the set top box in standby"
-msgstr "Преход в режим готовност при включване на приемника"
 
 msgid "Startup to Standby"
 msgstr "Режим готовност при включване"
@@ -9126,6 +9405,9 @@ msgstr "Отмяна на канала като стартиращ при зар
 msgid "Stopped"
 msgstr "Спрян"
 
+msgid "Storage device not available or not initialized."
+msgstr "Устройство за съхранение не е налично или не е инициализирано."
+
 msgid "Store at index"
 msgstr "Запази с номер"
 
@@ -9149,6 +9431,12 @@ msgstr "Стрийм URL"
 
 msgid "Stream request"
 msgstr "Искане за стрийм"
+
+msgid "Stream-tv"
+msgstr "Стрийм-тв"
+
+msgid "Streaming"
+msgstr "Стрийминг"
 
 msgid "Streaming clients info"
 msgstr "Информация за стрийминг клиенти"
@@ -9222,8 +9510,23 @@ msgstr "Субтитрите са включени"
 msgid "Succeeded:"
 msgstr "Успя:"
 
+msgid "Successfully changed password for root user"
+msgstr "Паролата за потребителя root е успешно променена"
+
+msgid "Successfully cleared password for root user"
+msgstr "Паролата за потребителя root е успешно изчистена"
+
 msgid "Sudan"
 msgstr "Судан"
+
+msgid "Suitable for ages 12+"
+msgstr "Подходящо за възраст 12+"
+
+msgid "Suitable for ages 15+"
+msgstr "Подходящо за възраст 15+"
+
+msgid "Suitable only for Adults"
+msgstr "Подходящо само за Възрастни"
 
 msgid "Sun"
 msgstr "Нед"
@@ -9267,6 +9570,9 @@ msgstr "Превключвател"
 
 msgid "Switch TV to correct input"
 msgstr "Превключи ТВ към правилния вход"
+
+msgid "Switch all other connected HDMI-CEC enabled receivers (not TV or audio systems) to standby when this box wakes up."
+msgstr "Преведете всички останали свързани устройства (с изключение на телевизори или аудиосистеми), поддържащи HDMI-CEC, в режим на готовност, когато това устройство се събуди."
 
 msgid "Switch between filelist/playlist"
 msgstr "Смяна между списък с файлове/плейлист"
@@ -9346,9 +9652,6 @@ msgstr "Скорост на символите:"
 msgid "Sync failure moving back to origin !"
 msgstr "Грешка при синхронизация,връщане към оригинала!"
 
-msgid "Sync mode"
-msgstr "Режим на синхронизация"
-
 msgid "Syrian Arab Republic"
 msgstr "Сирия Арабска Република"
 
@@ -9379,8 +9682,9 @@ msgstr "ТАЙМЕР"
 msgid "TIMESHIFT"
 msgstr "ТАЙМШИФТ"
 
+#. TRANSLATORS: Add here whatever should be shown in the "translator" about screen, up to 6 lines (use \n for newline)
 msgid "TRANSLATOR_INFO"
-msgstr "Мартин Петков - България - 14.03.2026"
+msgstr "Мартин Петков - България - 22.11.2026"
 
 msgid "TS file is too large for ISO9660 level 1!"
 msgstr "TS файл е твърде голям за ISO9660 ниво 1!"
@@ -9396,6 +9700,9 @@ msgstr "НАСТРОЙКА"
 
 msgid "TV"
 msgstr "ТВ"
+
+msgid "TV mode"
+msgstr "ТВ режим"
 
 msgid "TV physical address report"
 msgstr "Инфо от физическия адрес на ТВ"
@@ -9476,6 +9783,12 @@ msgstr ""
 "Благодаря Ви,че използвахте помощника.\n"
 "Моля натиснете ОК за да продължите."
 
+msgid ""
+"Thank you for using the wizard. Your receiver is now ready for use.\n"
+"Press Blue or OK to start using your receiver."
+msgstr ""
+
+#, python-format
 msgid "The %d min remaining before the end of the event."
 msgstr "Остават %d мин до завършване на текущото предаване."
 
@@ -9500,6 +9813,7 @@ msgstr "Въведените PIN-кодове са различни."
 msgid "The command to wake from standby will be sent multiple times."
 msgstr "Командата за включване от режим готовност ще се изпрати няколко пъти."
 
+#, python-format
 msgid ""
 "The current image might not be stable.\n"
 "For more information see %s."
@@ -9507,12 +9821,18 @@ msgstr ""
 "Текущата версия может да не е стабилна.\n"
 "За получаване на допълнителна информация четете на %s."
 
+#, python-format
 msgid ""
 "The directory %s is not writable.\n"
 "Make sure you select a writable directory instead."
 msgstr ""
 "В тази директория %s не може да се записва.\n"
 "Убедете се, че сте избрали презаписваема директория."
+
+msgid ""
+"The enigma.info file for the boxinformation is not available or the content is invalid.\n"
+"Press any key to continue?"
+msgstr ""
 
 msgid "The following files were found..."
 msgstr "Следните файлове бяха открити..."
@@ -9529,6 +9849,9 @@ msgstr ""
 
 msgid "The number of steps to change the volume on the device the keys are forwarded to."
 msgstr "Броят стъпки за промяна на силата на звука на устройството, към което са пренасочени бутоните."
+
+msgid "The order and grouping of the help information list can be controlled using MENU>Setup>User Interface>Settings>Sort order for help screen or pressing long help"
+msgstr ""
 
 msgid ""
 "The overscan wizard has been completed.\n"
@@ -9568,17 +9891,22 @@ msgstr ""
 "\n"
 "Тестова картина от TigerDave - www.tigerdave.com/ht_menu.htm"
 
+#, python-format
 msgid "The path %s already exists."
 msgstr "Пътя %s вече съществува."
 
 msgid "The port from the streamrelay server that is used to descramble services that can only be encrypted via streamrelay"
 msgstr "Портът от стриймрилей сървъра, който се използва за декодиране на канали, които могат да бъдат шифровани само чрез стриймрилей"
 
+#, python-format
 msgid "The results have been written to %s"
 msgstr "Резултатите бяха записани в %s"
 
 msgid "The saved PIN was cleared."
 msgstr "Съхранения PIN-код беше изчистен."
+
+msgid "The services/bouquets list is reloaded!"
+msgstr "Списъка с канали/букети е презареден"
 
 msgid "The sleep timer has been activated."
 msgstr "Tаймера за сън е активиран."
@@ -9593,6 +9921,7 @@ msgstr ""
 "Софтуер мениджър плъгина не е инсталиран!\n"
 "Моля инсталирайте го."
 
+#, python-format
 msgid "The status of the current image could not be checked because %s can not be reached."
 msgstr "Състоянието на текущия имидж не може да бъде проверено, тъй като %s не може да се достигне."
 
@@ -9622,20 +9951,11 @@ msgstr ""
 "Плъгинът за безжична LAN не е инсталиран!\n"
 "Моля инсталирайте го."
 
-msgid "There are at least %d updates available."
-msgstr "Има %d достъпни актуализации."
-
-msgid "There are currently no outstanding actions."
-msgstr "В момента няма належащи действия."
-
 msgid "There are no saved playlists to delete!"
 msgstr "Няма запазени плейлисти за изтриване!"
 
 msgid "There are no saved playlists to load!"
 msgstr "Няма запазени плейлисти за зареждане!"
-
-msgid "There are no updates available."
-msgstr "Няма налични актуализации."
 
 msgid "There is no signal to lock on !"
 msgstr "Не може да се открие сигнал !"
@@ -9659,6 +9979,7 @@ msgstr "Този букет е защитен с ПИН кода на родит
 msgid "This can be useful when using the CI(+) module. After the end of the recording, the service will be automatically stopped."
 msgstr "Това може да бъде полезно при използване на CI(+) модул. След завършване на записа, канала ще бъде спрян автоматично."
 
+#, python-format
 msgid "This field allows you to search an additional symbol rate up to %s."
 msgstr "Това Ви позволява да търсите с допълнителна скорост на сигнала до %s."
 
@@ -9676,6 +9997,9 @@ msgstr "Това е многостранен тунер. Наличните оп
 
 msgid "This is the order in which DiSEqC commands are sent to the aerial system. The order must correspond exactly with the order the physical devices are arranged along the signal cable (starting from the receiver end)."
 msgstr "Това е реда по който DiSEqC командите се изпращат към антената. Реда трябва точно да отговаря на реда на устройствата подредени по антенния кабел (започвайки с приемника)."
+
+msgid "This not valid ONID/TSID"
+msgstr "Това не е валиден ONID/TSID"
 
 msgid "This option allows to reduce the block-noise in the picture. Obviously this is at the cost of the picture's sharpness."
 msgstr "Тази опция позволява да намалите пикселизацията на картината. Очевидно това е за сметка на остротата на картината."
@@ -9794,18 +10118,7 @@ msgstr "Тази опция настройва поддтискането на �
 msgid "This option sets up the picture sharpness, used when the picture is being upscaled."
 msgstr "Тази опция настройва остротата на картината при мащабиране (upscale)."
 
-msgid "This plugin is installed."
-msgstr "Този плъгин е инсталиран."
-
-msgid "This plugin is not installed."
-msgstr "Този плъгин не е инсталиран."
-
-msgid "This plugin will be installed."
-msgstr "Плъгинът ще се инсталира."
-
-msgid "This plugin will be removed."
-msgstr "Плъгинът ще бъде премахнат."
-
+#, python-format
 msgid "This receiver cannot decode %s streams!"
 msgstr "Този приемник не може да декодира %s стриймове!"
 
@@ -9814,6 +10127,9 @@ msgstr "Този канал е заключен с ПИН за родителс�
 
 msgid "This setting allows the tuner configuration to be a duplication of how another tuner is already configured."
 msgstr "Тази опция позволява настройките от един тунер да се дублират на друг."
+
+msgid "This setting allows you to increase or decrease the number of key repeats required to trigger a long press on the remote control or keyboard."
+msgstr ""
 
 msgid "This setting depends on your cable provider and location. If you don't know the correct setting refer to the menu in the official cable receiver, or get it from your cable provider, or seek help via internet forum."
 msgstr "Тази настройка зависи от Вашия кабелен провайдър и местоположението Ви. Ако не знаете точните настройки погледнете в настройките на фирмения приемник, поискайте ги от Вашия кабелен провайдър, или потърсете в интернет форум."
@@ -9854,8 +10170,20 @@ msgstr ""
 "- валиден IP-адрес не е открит\n"
 "- моля проверете Вашия DHCP, мрежовия кабел и настройките на адаптера"
 
+msgid ""
+"This test checks whether your LAN adapter is set up for automatic IP address configuration with DHCP.\n"
+"If you get a \"disabled\" message:\n"
+"- then your LAN adapter is configured for manual IP setup\n"
+"- verify thay you have entered the correct IP information in the adapter setup dialog.\n"
+"If you get an \"enabeld\" message:\n"
+"- verify that you have a configured and working DHCP server in your network."
+msgstr ""
+
 msgid "This test detects your configured LAN adapter."
 msgstr "Този тест открива вашия конфигуриран LAN адаптер."
+
+msgid "This valid ONID/TSID"
+msgstr "Валиден ONID/TSID"
 
 msgid ""
 "This will (re-)calculate all positions of your rotor and may remove previously memorised positions and fine-tuning!\n"
@@ -9973,12 +10301,14 @@ msgstr "Заглавие свойства"
 msgid "Titleset mode"
 msgstr "Режим за задаване на заглавие"
 
+#, python-format
 msgid "To apply the selected '%s' skin the GUI needs to restart. Would you like to restart the GUI now?"
 msgstr "За да се приложи избрания '%s' скин, GUI трябва да се рестартира. Искате ли да рестартирате GUI сега?"
 
 msgid "To audio selection"
 msgstr "Към избор на аудио"
 
+#, python-format
 msgid "To save and apply the selected '%s' skin the GUI needs to restart. Would you like to save the selection and restart the GUI now?"
 msgstr "За да се запази и приложи избрания скин '%s', GUI трябва да се рестартира. Искате ли да запазите избора и да рестартирате GUI сега?"
 
@@ -9991,6 +10321,9 @@ msgstr "Днес"
 msgid "Toggle Configuration Mode or AutoDisqc"
 msgstr "Превключете режима на конфигурация или AutoDisqc"
 
+msgid "Toggle Filter Order"
+msgstr "Превключване реда на филтрите"
+
 msgid "Toggle HDMI In"
 msgstr "Включи HDMI In"
 
@@ -10000,17 +10333,26 @@ msgstr "Включи LCD LiveTV"
 msgid "Toggle PiPzap"
 msgstr "Превключи Pipzap"
 
+msgid "Toggle TV Radio mode"
+msgstr "Превключване ТВ Радио режим"
+
 msgid "Toggle TV/RADIO mode"
 msgstr "Превключвател ТВ/РАДИО режим"
 
 msgid "Toggle a cut mark at the current position"
 msgstr "Добави/премахни отметка в текущата позиция"
 
+msgid "Toggle between zap and seek mode"
+msgstr "Превключване между режим „превключване“ и режим „търсене“"
+
 msgid "Toggle dashed flickering line for this service"
 msgstr "Покажи/скрий мигаща линия за този канал"
 
 msgid "Toggle infoBar"
 msgstr "Смяна на инфо-лентата"
+
+msgid "Toggle movemode"
+msgstr "Изберете видео режим"
 
 msgid "Toggle new text inserts before or overwrites existing text"
 msgstr "Превключване на нововъведен текст преди или презаписване на съществуващ текст"
@@ -10098,6 +10440,9 @@ msgstr "Тринидад и Тобаго"
 
 msgid "Troubleshoot"
 msgstr "Решение на проблем"
+
+msgid "True"
+msgstr ""
 
 msgid "Tue"
 msgstr "Вто"
@@ -10198,6 +10543,9 @@ msgstr "Тип LNB/устройство"
 msgid "Type of scan"
 msgstr "Тип търсене"
 
+msgid "U - Suitable for all"
+msgstr "U – Подходящо за всички"
+
 msgid "UNKNOWN"
 msgstr "НЕПОЗНАТ"
 
@@ -10206,6 +10554,9 @@ msgstr "ГОРЕ"
 
 msgid "URL"
 msgstr "URL"
+
+msgid "URL of fallback remote receiver"
+msgstr "URL на резервния отдалечен приемник"
 
 msgid "URL of remote receiver for imports"
 msgstr "Въведете URL на резервния приемник"
@@ -10231,6 +10582,15 @@ msgstr "Украински"
 msgid "Unable to backup settings as the AutoBackup plugin is missing, do you want to continue?"
 msgstr "Не можа да се съхрани копие на настройките, защото AutoBackup плъгин липсва, искате ли да продължите?"
 
+msgid "Unable to change password for root user"
+msgstr "Неуспешна смяна на паролата за потребител root"
+
+msgid "Unable to clear password for root user"
+msgstr "Неуспешно изчистване на паролата за потребител root"
+
+msgid "Unable to complete - Kexec Multiboot files missing!"
+msgstr "Не може да се завърши – липсват файлове за Kexec Мултибуут!"
+
 msgid "Unable to create the required directories on the media (e.g. USB stick or Harddisk) - Please verify media and try again!"
 msgstr "Не може да се създадат необходимите директории на носителя (например USB флаш или твърд диск) - Моля, проверете носителя и опитайте отново!"
 
@@ -10248,12 +10608,6 @@ msgstr "Показвай мигаща линия за този канал"
 
 msgid "Undefined"
 msgstr "Неопределен"
-
-msgid "Undo install"
-msgstr "Отмяна на инсталацията"
-
-msgid "Undo uninstall"
-msgstr "Отмяна на деинсталирането"
 
 msgid "Unencrypted"
 msgstr "Некодирана (открита)"
@@ -10275,9 +10629,6 @@ msgstr "Закъснение след вкл. напрежение преди к
 
 msgid "Unicable delay after last diseqc command"
 msgstr "Закъснение след последната DiSEqC команда"
-
-msgid "Uninstall"
-msgstr "Деинсталирай"
 
 msgid "United Arab Emirates"
 msgstr "Обединени Арабски Емирстав"
@@ -10336,6 +10687,7 @@ msgstr "Актуализиране на отметки"
 msgid "Update channel list only"
 msgstr "Актуализирай само списъка с канали"
 
+#, python-format
 msgid "Update completed, %d package was installed."
 msgid_plural "Update completed, %d packages were installed."
 msgstr[0] "Актуализацията завърши, %d пакет беше инсталиран."
@@ -10347,21 +10699,16 @@ msgstr "Актуализацията завърши. Искате ли да ре
 msgid "Update failed. Your receiver does not have a working internet connection."
 msgstr "Неуспешна актуализация. Приемникът няма работеща интернет връзка."
 
-msgid "Update feed not available."
-msgstr "Няма наличен фийд за актуализации."
-
 msgid "Update has completed."
-msgstr "Актуализацията завърши."
+msgstr "Актуализирането завърши."
 
 msgid "Updating"
 msgstr "Ъпгрейдвам"
 
-msgid "Updating software catalog"
-msgstr "Актуализирам софтуер каталога"
-
 msgid "Upper case"
 msgstr "Главни букви"
 
+#, python-format
 msgid "Uptime: %s\n"
 msgstr "Време на работа: %s\n"
 
@@ -10422,6 +10769,9 @@ msgstr "Използвай като PiP при възможност"
 msgid "Use circular LNB"
 msgstr "Използвай LNB за кръгова поляризация"
 
+msgid "Use current filter values as default"
+msgstr "Използване на текущите стойности на филтрите по подразбиране"
+
 msgid "Use fastscan channel names"
 msgstr "Имена на каналите от бързо търсене"
 
@@ -10452,11 +10802,14 @@ msgstr "Използвай мерител на напрежение"
 msgid "Use skin default"
 msgstr "Според скина"
 
-msgid "Use streamrelay whitelist file"
-msgstr "Използвай стриймрилей файл лист"
+msgid "Use the HD channel list provided by FastScan."
+msgstr "Използвайте списъка с HD канали, предоставен от БързоСканиране."
 
 msgid "Use the alternative screen"
 msgstr "Използвай алтернативния екран"
+
+msgid "Use the channel numbering provided by FastScan, including gaps. When disabled, channels are numbered consecutively without gaps."
+msgstr "Използвайте номерацията на каналите, предоставена от БързоСканиране, включително пропуските. Когато тази опция е изключена, каналите се номерират последователно, без пропуски."
 
 msgid "Use the network wizard to configure selected network adapter"
 msgstr "Използвайте помощника за настройка на мрежа за конфигурация на избрания мрежов адаптер"
@@ -10464,14 +10817,14 @@ msgstr "Използвайте помощника за настройка на �
 msgid "Use the network wizard to configure your network\n"
 msgstr "Използвайте помощника за настройка на мрежа за конфигурация на Вашата мрежа.\n"
 
+msgid "Use the up/down keys on your remote control to select an option. After that, press Blue or OK."
+msgstr "Използвайте бутоните нагоре/надолу на дистанционното управление, за да изберете опция. След това натиснете синия бутон или OK."
+
 msgid "Use the wizard to set up basic features"
 msgstr "Използвай помощника за настройка на основните параметри"
 
 msgid "Use these input device settings?"
 msgstr "Използване на тези настройки за входящо устройство?"
-
-msgid "Use these settings?"
-msgstr "Използване на тези настройки?"
 
 msgid "Use this video enhancement settings?"
 msgstr "Използване на тези настройки за подобряване на картината?"
@@ -10481,6 +10834,14 @@ msgstr "Използвай кошче в списъка с филми"
 
 msgid "Used service scan type"
 msgstr "Тип сканиране на канали"
+
+#, python-format
+msgid "User Band %d"
+msgstr "Потребителска лента %d"
+
+#, python-format
+msgid "User Band %d (%s)"
+msgstr "Потребителска лента %d (%s)"
 
 msgid "User ID"
 msgstr "Потребителско Име"
@@ -10500,12 +10861,17 @@ msgstr "Ръчно въвеждане на транспондер"
 msgid "User interface"
 msgstr "Потребителски интерфейс"
 
+#, python-format
 msgid "Using LNB %d"
 msgstr "Използва се LNB %d"
 
 msgid "Using fixed address"
 msgstr "Използва се фиксиран адрес"
 
+msgid "Using the 'Stop' button will cyclically switch displaying events starting: 'outside the interval', 'within the interval', and 'without filtering', instead of 'within the interval', 'outside the interval', and 'without filtering'."
+msgstr "Използването на бутона „Stop“ ще превключва циклично показването на събитията в следния ред: „извън интервала“, „в рамките на интервала“ и „без филтриране“ – вместо „в рамките на интервала“, „извън интервала“ и „без филтриране“."
+
+#, python-format
 msgid "Using tuner %s"
 msgstr "Използва се тунер %s"
 
@@ -10521,14 +10887,26 @@ msgstr "VCR скарт"
 msgid "VIDEO"
 msgstr "ВИДЕО"
 
+msgid "VKEY"
+msgstr ""
+
 msgid "VLAN connection"
 msgstr "VLAN връзка"
 
 msgid "VMGM (intro trailer)"
 msgstr "VMGM (трейлър)"
 
+msgid "VMODE"
+msgstr ""
+
 msgid "VOB file"
 msgstr "VOB файл"
+
+msgid "VOL+"
+msgstr "СИЛА НА ЗВУКА +"
+
+msgid "VOL-"
+msgstr "СИЛА НА ЗВУКА -"
 
 msgid "Valid ONID/TSID look at www.lyngsat.com..."
 msgstr "Валиден ONID/TSID погледнете в www.lyngsat.com..."
@@ -10582,10 +10960,6 @@ msgstr "Избор на видео режим."
 msgid "Video output"
 msgstr "Видео Изход"
 
-msgctxt "Video output mode"
-msgid "Mode"
-msgstr "Режим"
-
 msgid "Video settings"
 msgstr "Видео настройки"
 
@@ -10595,6 +10969,7 @@ msgstr "Видео настройка"
 msgid "Video wizard"
 msgstr "Видео Помощник"
 
+#, python-format
 msgid "Video: %s fps"
 msgstr "Видео: %s fps"
 
@@ -10610,48 +10985,6 @@ msgstr "Виетнам"
 msgid "View Rass interactive..."
 msgstr "Преглед на интерактивния Rass..."
 
-msgid "View details"
-msgstr "Виж детайли"
-
-msgid "View list of available %s extensions."
-msgstr "Списък с наличните %s разширения."
-
-msgid "View list of available CommonInterface extensions"
-msgstr "Списък с наличните Common Interface разширения"
-
-msgid "View list of available EPG extensions."
-msgstr "Списък с наличните EPG разширения."
-
-msgid "View list of available Satellite equipment extensions."
-msgstr "Списък с наличните разширения за сателитни настройки."
-
-msgid "View list of available communication extensions."
-msgstr "Списък с наличните разширения за връзка."
-
-msgid "View list of available default settings"
-msgstr "Списък с наличните настройки по подразбиране"
-
-msgid "View list of available display and userinterface extensions."
-msgstr "Списък с наличните разширения за настройка на екрана и интерфейса."
-
-msgid "View list of available multimedia extensions."
-msgstr "Списък с наличните разширения за мултимедия."
-
-msgid "View list of available networking extensions"
-msgstr "Списък с наличните мрежови разширения"
-
-msgid "View list of available recording extensions"
-msgstr "Списък с наличните разширения за запис"
-
-msgid "View list of available skins"
-msgstr "Списък с наличните скинове"
-
-msgid "View list of available software extensions"
-msgstr "Списък с наличните софтуерни разширения"
-
-msgid "View list of available system extensions"
-msgstr "Списък с наличните системни разширения"
-
 msgid "View photos..."
 msgstr "Преглед на снимки..."
 
@@ -10660,9 +10993,6 @@ msgstr "Преглед телетекст..."
 
 msgid "View video CD..."
 msgstr "Преглед на видео CD..."
-
-msgid "View, install and remove available or installed packages."
-msgstr "Преглед, инсталиране и премахване на налични или инсталирани пакети."
 
 msgid "Virgin Islands (British)"
 msgstr "Острови Вирджиния (Английски)"
@@ -10709,6 +11039,9 @@ msgstr "W"
 msgid "WAKEUP"
 msgstr "СЪБУЖДАНЕ"
 
+msgid "WIZTV"
+msgstr ""
+
 msgid "WLAN connection"
 msgstr "WLAN свързване"
 
@@ -10717,6 +11050,9 @@ msgstr "WMA Pro смесване"
 
 msgid "WSS on 4:3"
 msgstr "WSS на 4:3"
+
+msgid "WWW"
+msgstr ""
 
 msgid "Waiting"
 msgstr "Изчакване"
@@ -10775,8 +11111,14 @@ msgstr ""
 "Тази опция е за напреднали потребители.\n"
 "Наистина ли искате да изключите откриването на конфликти при таймерите?"
 
+msgid "Warning: FBC-C V1 tuner should be connected to the first slot to work correctly. Otherwise, only 2 out of 8 demodulators will be available when connected in the second slot. "
+msgstr "Внимание: За да работи правилно, тунерът FBC-C V1 трябва да бъде свързан към първия слот. В противен случай, ако бъде свързан към втория слот, ще бъдат достъпни само 2 от 8-те демодулатора."
+
 msgid "Warning: no LNB; using factory defaults."
 msgstr "Предупреждение: няма LNB; използване на заводските настройки."
+
+msgid "Warning: the second input of this dual tuner may not support SCR LNBs. "
+msgstr "Внимание: вторият вход на този двоен тунер може да не поддържа SCR LNB."
 
 msgid "Watch movies..."
 msgstr "Преглед на филми..."
@@ -10822,6 +11164,17 @@ msgstr ""
 "\n"
 "Натиснете ОК за стартиране на настройките за мрежа"
 
+msgid ""
+"Welcome.\n"
+"\n"
+"This start wizard will guide you through the basic setup of your receiver.\n"
+"Press the Blue or OK button on your remote control to move to the next step."
+msgstr ""
+"Добре дошли.\n"
+"\n"
+"Този съветник ще ви преведе през основните настройки на вашия приемник.\n"
+"Натиснете Синия бутон или бутон OK на дистанционното управление, за да преминете към следващата стъпка."
+
 msgid "Welcome..."
 msgstr "Добре дошли..."
 
@@ -10837,14 +11190,14 @@ msgstr "Западна Сахара"
 msgid "What type of service scan do you want?"
 msgstr "Какъв тип на търсене искате да изберете?"
 
-msgid "When enabled a simplified version from the second infobar is shown. This can also be toggled instantly by holding the OK button when the second infobar is visible. The infobar will shortly disappear and then shown in the other mode."
-msgstr "Ако е включено, ще се показва опростена версия на втората инфо лента. Това също може да се превключи мигновенно, като се задържи бутон ОК, когато втората инфо лента се вижда. Информационната лента скоро ще изчезне, и после ще се покаже в другия режим."
+msgid "When enabled a simplified version from the second infobar is shown. This can also be toggled instantly by holding the OK button when the second infobar is visible. When we have on the OK button the channellist that it will be long exit. The infobar will shortly disappear and then shown in the other mode."
+msgstr "Ако е включено, ще се показва опростена втора инфо-лента. Това също може да се превключи мигновенно, като се задържи бутон ОК, когато втората инфо-лента се вижда. Когато списъкът с канали се отваря чрез бутона OK, излизането от него ще отнема време. Инфо-лентата скоро ще изчезне, и после ще се покаже в другия режим."
 
 msgid "When enabled enigma2 will load unlinked userbouquets. This means that userbouquets that are available, but not included in the bouquets.tv or bouquets.radio files, will still be loaded. This allows you for example to keep your own user bouquet while installed settings are updated"
 msgstr "Ако е включено, при старт на енигма2 ще бъдат заредени достъпни букети, които на са включени в списъка bouquets.tv или bouquets.radio. Това Ви позволява например да запазите Вашите букети при актуализация на настройките"
 
-msgid "When enabled extra information is shown on the infobar. This can also be toggled instantly by holding the OK button when the inforbar is not visible."
-msgstr "Ако е включено, допълнителна информация ще се показва на инфо лентата. Това също може да се превключи мигновенно, като се задържи бутон ОК, когато инфо лентата не се вижда."
+msgid "When enabled extra information is shown on the infobar. This can also be toggled instantly by holding the OK button when the inforbar is not visible. When we have on the OK button the channellist that it will be long exit."
+msgstr "Ако е включено, допълнителна информация ще се показва на инфо-лентата. Това също може да се превключи мигновенно, като се задържи бутон ОК, когато инфо-лентата не се вижда. Когато списъкът с канали се отваря чрез бутона OK, излизането от него ще отнема време."
 
 msgid "When enabled the Picture in Picture window can be closed with 'exit' button."
 msgstr "Ако е включено, PiP може да се затвори с бутона изход."
@@ -10870,11 +11223,17 @@ msgstr "Ако е включено, таймерът от резервния т�
 msgid "When enabled then when you select a new channel in the channel selection the channel selection will not close. It will only close when you select the current playing service. This is a kind of preview mode"
 msgstr "Ако е включено, то при избор на нов канал, списъка за избор на канали няма да се затвори. Той ще се затвори с бутон ОК само при избор на текущия канал. Това е нещо като режим предварителен преглед"
 
+msgid "When enabled timers are created on the fallback received by default"
+msgstr "Ако е включено, таймери се създават върху резервния получен по подразбиране"
+
 msgid "When enabled you can control the volume with the arrow buttons instead of getting the channel selection list"
 msgstr "Ако е включено, можете да регулирате усилването на звука с бутони (ляво/дясно) около бутон OK, вместо да се показва списъка с избор на канали"
 
 msgid "When enabled you can customize the OpenWebIf settings for the fallback receiver"
 msgstr "Ако е включено, можете да персонализирате настройките на OpenWebIf за резервния тунер"
+
+msgid "When enabled you can instantly toggle with long OK or when the channellist appears with long OK it will be long exit list via the OK button, the infobar toggle is then transfered to exit button between two different second infobars and two different standard infobars when the skin does support this feature"
+msgstr "Ако е включено, можете незабавно да превключвате чрез продължително натискане на бутона OK, или ако списъкът с канали е отворен с продължителното натискане на OK, списъка ще се ще затваря също с дълго натискане на ОК. В такъв случай функцията за превключване на инфо-лентата се прехвърля към бутона EXIT."
 
 msgid "When enabled you can specify a timeframe to ignore the shutdown timer when the receiver is in standby mode"
 msgstr "Ако е включено, може да установите период от време за игнориране на действието за изключване на приемника в режим готовност"
@@ -11059,6 +11418,9 @@ msgstr "Когато е избрано, това позволява да се и
 msgid "When set to 'Yes', all locations where SNR is displayed in dB's will show an SNR percentage, and vice versa."
 msgstr "Когато е избрано 'Да', то на всички места, където SNR се показва в dB, ще показва SNR в проценти, и обратно."
 
+msgid "When switching the filter, the selected EPG sorting is preserved."
+msgstr "При смяна на филтъра избраното сортиране в EPG се запазва."
+
 msgid "When the content has an aspect ratio of 16:9, choose whether to scale/stretch the picture."
 msgstr "Когато изображението на канала има съотношение на страните 16:9, изберете дали да се мащабира/разтегне картината."
 
@@ -11125,6 +11487,7 @@ msgstr "Настройка на помощника"
 msgid "Wizard to arrange the overscan"
 msgstr "Помощник за настройка при свръхсканиране (overscan)"
 
+#, python-format
 msgid "Would you save the entered PIN %s persistent?"
 msgstr "Искате ли да съхраните въведения PIN-код %s като постоянен?"
 
@@ -11173,6 +11536,9 @@ msgstr "Да, за всички"
 msgid "Yes, I do want to install plugins"
 msgstr "Да, искам да инсталирам плъгини"
 
+msgid "Yes, after cold start only"
+msgstr "Да, само след студен старт"
+
 msgid "Yes, always"
 msgstr "Да, винаги"
 
@@ -11188,6 +11554,9 @@ msgstr "Да, само от изключен"
 msgid "Yes, only from standby"
 msgstr "Да, само от режим готовност"
 
+msgid "Yes, only wake-up timers"
+msgstr "Да, само за таймер за включване"
+
 msgid "Yes, returning to movie list"
 msgstr "Да, върни към списъка с филми"
 
@@ -11200,6 +11569,7 @@ msgstr "Да, без бакъп"
 msgid "Yesterday"
 msgstr "Вчера"
 
+#, python-format
 msgid ""
 "You already have a channel list installed,\n"
 "would you like to remove\n"
@@ -11209,32 +11579,24 @@ msgstr ""
 "искате ли да премахнете\n"
 "\"%s\"?"
 
-msgid "You can cancel the installation."
-msgstr "Можете да отмените инсталацията."
-
-msgid "You can cancel the removal."
-msgstr "Можете да отмените премахването."
-
 msgid "You can continue watching TV etc. while this is running."
 msgstr "Можете да продължите да гледате ТВ и т.н., докато тече процеса."
 
 msgid "You can enable if will be displayed extended EPG description for item."
 msgstr "Можете да активирате дали ще бъде показано разширено описание на EPG за елемент."
 
-msgid "You can install this plugin."
-msgstr "Можете да инсталирате този плъгин."
-
 msgid "You can only burn receiver recordings!"
 msgstr "Можете да записвате(на диск) само записи от приемника!"
-
-msgid "You can remove this plugin."
-msgstr "Можете да премахнете този плъгин."
 
 msgid "You can set selected directory as 'root' directory for movie player."
 msgstr "Можете да зададете избраната директория като „root“ директория за филмовия плейър."
 
 msgid "You can set sorting type for items in movielist."
 msgstr "Можете да зададете типа за сортиране на елементи от филмовия списък."
+
+#, python-format
+msgid "You can't update the software because %s can not be reached."
+msgstr "Не може да се ъпдейтнете софтуера, тъй като %s не може да се достигне."
 
 msgid "You cannot delete this!"
 msgstr "Не може да го изтриете!"
@@ -11277,8 +11639,16 @@ msgstr ""
 msgid "You didn't select a channel to record from."
 msgstr "Не сте избрали канал за запис."
 
+#, python-format
+msgid "You have to wait %(min)d minutes, %(sec)d seconds!"
+msgstr ""
+
+#, python-format
 msgid "You must switch to the service %s (%s - '%s')!\n"
 msgstr "Трябва да превключите на канал %s (%s - '%s')!\n"
+
+msgid "You seem to be in timeshift!"
+msgstr ""
 
 msgid "Your PIN code is 0000. This is the default PIN code and it disables parental control!\n"
 msgstr "Вашия PIN-код сега е 0000. Това е кода по подразбиране и спира родителския контрол!\n"
@@ -11305,6 +11675,7 @@ msgstr ""
 "Вашата интернет връзка не работи!\n"
 "Изберете следваща стъпка."
 
+#, python-format
 msgid "Your internet connection is working (IP address: %s)"
 msgstr "Вашата интернет връзка работи (IP: %s)"
 
@@ -11372,6 +11743,9 @@ msgstr ""
 "\n"
 "Изберете следваща стъпка."
 
+msgid "ZOOM"
+msgstr "УВЕЛИЧЕН"
+
 msgid "Zambia"
 msgstr "Замбия"
 
@@ -11405,6 +11779,9 @@ msgstr "Режим на екрана при смяна на канали"
 msgid "Zap to"
 msgstr "Превключи към"
 
+msgid "Zap to channel number"
+msgstr "Превключи към канал с номер"
+
 msgid "Zap to selected channel"
 msgstr "Превключване към избрания канал"
 
@@ -11417,9 +11794,11 @@ msgstr "Превключване към избрания канал, или по
 msgid "Zap up"
 msgstr "Превключване канал нагоре"
 
+#, python-format
 msgid "Zapped to timer service %s as Picture in Picture!"
 msgstr "Таймер - превключих на канал %s като PiP!"
 
+#, python-format
 msgid "Zapped to timer service %s!"
 msgstr "Таймер - превключих на канал %s!"
 
@@ -11537,12 +11916,14 @@ msgstr "назад"
 msgid "background image"
 msgstr "фоново изображение"
 
-msgid "backup EPG cache"
-msgstr "запазване на EPG кеша"
-
 msgid "ballet"
 msgstr "балет"
 
+#, python-format
+msgid "bc%d"
+msgstr ""
+
+#, python-format
 msgid "bc%s"
 msgstr "bc%s"
 
@@ -11563,14 +11944,6 @@ msgstr "долу"
 
 msgid "broadcasting/press"
 msgstr "предаване/преса"
-
-msgctxt "button label, 'next screen'"
-msgid "Next"
-msgstr "Следващ"
-
-msgctxt "button label, 'previous screen'"
-msgid "Prev"
-msgstr "Предишен"
 
 msgid "by date"
 msgstr "по дата"
@@ -11677,6 +12050,9 @@ msgstr "изток"
 msgid "economics/social advisory"
 msgstr "економика/социална консултация"
 
+msgid "educational/science/factual topics (general)"
+msgstr "образователни/научни/фактологични теми (общи)"
+
 msgid "embedded"
 msgstr "вградени"
 
@@ -11749,6 +12125,9 @@ msgstr "филм/кино"
 msgid "fine arts"
 msgstr "изобразително изкуство"
 
+msgid "fitness and health"
+msgstr ""
+
 msgid "flat alphabetic"
 msgstr "сортиране по азбучен ред"
 
@@ -11816,13 +12195,13 @@ msgid "horizontal"
 msgstr "хоризонтална"
 
 msgid "in menu and plugins"
-msgstr "менюто и плъгините"
+msgstr "в менюто и плъгините"
 
 msgid "in menu only"
-msgstr "само менюто"
+msgstr "само в менюто"
 
 msgid "in plugins only"
-msgstr "само плъгините"
+msgstr "само в плъгините"
 
 msgid "information/education/school program"
 msgstr "информация/образование/училищна програма"
@@ -12037,14 +12416,6 @@ msgstr "нищо"
 msgid "nothing connected"
 msgstr "нищо не е свързано"
 
-msgctxt "now/next: 'next' event label"
-msgid "Next"
-msgstr "Следва"
-
-msgctxt "now/next: 'now' event label"
-msgid "Now"
-msgstr "Сега"
-
 msgid "of a DUAL layer medium used."
 msgstr "от двуслоен диск е използвано."
 
@@ -12111,9 +12482,6 @@ msgstr "съхрани отметките в изрезки"
 msgid "priority"
 msgstr "приоритет"
 
-msgid "receiver software because updates are available."
-msgstr "достъпна е актуализация за вашия приемник."
-
 msgid "record"
 msgstr "запис"
 
@@ -12131,6 +12499,9 @@ msgstr "забележителни хора"
 
 msgid "remove after this position"
 msgstr "премахни след тази позиция"
+
+msgid "remove all cuts and marks"
+msgstr "премахни всички изрезки и отметкаи"
 
 msgid "remove before this position"
 msgstr "премахни преди тази позиция"
@@ -12204,12 +12575,6 @@ msgstr "покажи всички етикети"
 msgid "show event details"
 msgstr "детайли на предаването"
 
-msgid "show softwaremanager in setup menu"
-msgstr "покажи софтуер мениджъра в менюто с настройки"
-
-msgid "show softwaremanager on blue button"
-msgstr "покажи софтуер мениджъра в менюто на синия бутон"
-
 msgid "show/game show (general)"
 msgstr "шоу/игри (общо)"
 
@@ -12228,38 +12593,54 @@ msgstr "прескочи назад"
 msgid "skip forward"
 msgstr "прескочи напред"
 
+#, python-format
 msgid "slot%s - %s"
 msgstr "слот%s - %s"
 
+#, python-format
 msgid "slot%s - %s (current image)"
 msgstr "слот%s - %s (текущ имидж)"
 
+#, python-format
 msgid "slot%s - %s (current image) with, backup"
 msgstr "слот%s - %s (текущ имидж), с бакъп"
 
+#, python-format
 msgid "slot%s - %s (current image), without backup"
 msgstr "слот%s - %s (текущ имидж), без бакъп"
 
+#, python-format
 msgid "slot%s - %s mode 1"
 msgstr "слот%s - %s режим 1"
 
+#, python-format
 msgid "slot%s - %s mode 1 (current image)"
 msgstr "слот%s - %s режим 1 (текущ имидж)"
 
+#, python-format
 msgid "slot%s - %s mode 12"
 msgstr "слот%s - %s режим 12"
 
+#, python-format
 msgid "slot%s - %s mode 12 (current image)"
 msgstr "слот%s - %s режим 12 (текущ имидж)"
 
+#, python-format
 msgid "slot%s - %s, with backup"
 msgstr "слот%s - %s, с бакъп"
 
+#, python-format
 msgid "slot%s - %s, without backup"
 msgstr "слот%s - %s, без бакъп"
 
+msgid "soap/melodrama/folkloric"
+msgstr "сапунена опера/мелодрама/фолклорен"
+
 msgid "social/political issues/economics (general)"
 msgstr "социални/политически въпроси/економика (общо)"
+
+msgid "social/spiritual sciences"
+msgstr "социални/духовни науки"
 
 msgid "space"
 msgstr "интервал"
@@ -12312,6 +12693,9 @@ msgstr "шоу беседа"
 msgid "team sports/excluding football"
 msgstr "отборни спортове/без футбол"
 
+msgid "technology/natural sciences"
+msgstr "технологии/природни науки"
+
 msgid "template file"
 msgstr "примерен файл"
 
@@ -12329,6 +12713,10 @@ msgstr "прикрепи време, глава, аудио, субтитри и
 
 msgid "top"
 msgstr "горе"
+
+#, python-format
+msgid "total conflict (%d)"
+msgstr "общ конфликт (%d)"
 
 msgid "tourism/travel"
 msgstr "туризъм/пътешествия"
@@ -12362,6 +12750,9 @@ msgstr "непроверено"
 
 msgid "until standby/restart"
 msgstr "до режим готовност/рестарт"
+
+msgid "use HDMI cacenter"
+msgstr "използвайте HDMI"
 
 msgid "use best / controlled by HDMI"
 msgstr "най-добре / контролиран от HDMI"
@@ -12423,6 +12814,7 @@ msgstr "зимни спортове"
 msgid "wireless network interface"
 msgstr "интерфейс на безжичната мрежа"
 
+#, python-format
 msgid "with %d error"
 msgid_plural "with %d errors"
 msgstr[0] "с %d грешка"

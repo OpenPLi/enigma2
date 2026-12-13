@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: enigma2\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-11 07:29+0100\n"
+"POT-Creation-Date: 2026-12-13 20:44+0100\n"
 "PO-Revision-Date: 2021-11-03 15:10+0100\n"
 "Last-Translator: mcfly82\n"
 "Language-Team: mcfly82 & wysless\n"
@@ -25,13 +25,6 @@ msgid ""
 msgstr ""
 "\n"
 "Az OK gomb lenyomása után kérem, várjon!"
-
-msgid ""
-"\n"
-"Press OK on your remote control to continue."
-msgstr ""
-"\n"
-"Nyomja le az OK gombot a távírányítón a folytatáshoz."
 
 msgid ""
 "\n"
@@ -243,12 +236,6 @@ msgstr "%d perc"
 #, python-format
 msgid "%d ms"
 msgstr "%d ms"
-
-#, python-format
-msgid "%d package selected."
-msgid_plural "%d packages selected."
-msgstr[0] "%d  szoftvercsomag kiválasztva."
-msgstr[1] "%d  szoftvercsomag kiválasztva."
 
 #, python-format
 msgid "%d pixel wide"
@@ -617,9 +604,6 @@ msgstr "Ismétlődő felvétel megy. Mit csináljak?"
 msgid "A required tool (%s) was not found."
 msgstr "A keresett eszköz (%s) nem található."
 
-msgid "A search for available updates is currently in progress."
-msgstr "Az elérhető frissítések keresése folyamatban van."
-
 msgid ""
 "A second configured interface has been found.\n"
 "\n"
@@ -634,9 +618,6 @@ msgstr "Az elalvásidőzítő le akarja kapcsolni a készüléket készenléti m
 
 msgid "A sleep timer is about to shut down your receiver. Would you like to proceed?"
 msgstr "Az elalvásidőzítő ki akarja kapcsolni a készüléket. Engedélyezi?"
-
-msgid "A small overview of the available icon states and actions."
-msgstr "Egy gyors áttekintés az elérhető ikonokról és állapotokról."
 
 msgid ""
 "A timer failed to record!\n"
@@ -816,6 +797,10 @@ msgstr "Hozzáadás/eltávolítás változtatása a jelenlegi eseménynél"
 msgid "Additional cable of motorized LNB"
 msgstr "Forgatómotoros fej második kábele"
 
+#, fuzzy
+msgid "Additional information on infobar"
+msgstr "Kódolási információ megjelenítése az információs sávon"
+
 msgid "Additional motor options allow you to enter details from your motor's spec sheet so enigma can work out how long it will take to move the dish from one satellite to another satellite."
 msgstr "A további motorbeállítások lehetővé teszik az adott motor technikai részleteinek megadását, így az enigma ki tudja számítani a motor mozgásának idejét műholdváltás esetén."
 
@@ -836,18 +821,6 @@ msgstr "Haladó"
 
 msgid "Advanced options"
 msgstr "Haladó beállítások"
-
-msgid "Advanced options and settings."
-msgstr "Haladó beállítási lehetőségek."
-
-msgid "Advanced restore"
-msgstr "Haladó visszaállítás"
-
-msgid "Advanced software"
-msgstr "Haladó szoftver"
-
-msgid "Advanced software plugin"
-msgstr "Haladó szoftver bővítmények"
 
 msgid "Advanced video enhancement setup"
 msgstr "Haladó képjavító beállítása"
@@ -925,6 +898,9 @@ msgstr "10bit engedélyezése"
 msgid "Allow 12bit"
 msgstr "12bit engedélyezése"
 
+msgid "Allow instantly toggle alternative infobars"
+msgstr ""
+
 msgid "Allow quitting movie player with exit"
 msgstr "Médialejátszó bezárása kilépés gombbal"
 
@@ -972,9 +948,6 @@ msgstr "Alternatív számozás"
 
 msgid "Alternative services tuner priority"
 msgstr "Alternatív csatornák tuner prioritása"
-
-msgid "Always ask"
-msgstr "Mindig rákérdez"
 
 msgid "Always hide infobar"
 msgstr "Mindig rejtse el az infobart"
@@ -1024,6 +997,10 @@ msgstr "Bármilyen aktivitás"
 msgid "Arabic"
 msgstr "Arab"
 
+#, fuzzy
+msgid "Are you sure to delete all cuts and marks?"
+msgstr "Biztos benne, hogy visszaállítja az összes törölt image-t?"
+
 msgid "Are you sure to delete image:"
 msgstr "Biztos benne, hogy törli ezt az image-t?"
 
@@ -1057,13 +1034,6 @@ msgstr ""
 "Biztos benne, hogy aktiválni kívánja ezt a hálózati konfigurációt?\n"
 "\n"
 
-msgid ""
-"Are you sure you want to delete\n"
-"the following backup:\n"
-msgstr ""
-"Biztos benne, hogy törölni kívánja\n"
-"ezt a mentést:\n"
-
 msgid "Are you sure you want to exit this wizard?"
 msgstr "Biztos benne, hogy kilép a Varázslóból?"
 
@@ -1073,25 +1043,6 @@ msgid ""
 msgstr ""
 "Biztos hogy újra akarja indítani a hálózati interfészt?\n"
 "\n"
-
-#, python-format
-msgid ""
-"Are you sure you want to restore\n"
-"the following backup:\n"
-"%s\n"
-"Your receiver will restart after the backup has been restored!"
-msgstr ""
-"Biztos benne, hogy vissza szeretné állítani \n"
-"az alábbi mentést?\n"
-"%s\n"
-"A készülék újra fog indulni a visszaállítás után!"
-
-msgid ""
-"Are you sure you want to restore the backup?\n"
-"Your receiver will restart after the backup has been restored!"
-msgstr ""
-"Biztos benne, hogy vissza szeretné állítani a mentést?\n"
-"A készülék újra fog indulni a visszaállítás után!"
 
 msgid "Argentina"
 msgstr "Argentína"
@@ -1203,9 +1154,6 @@ msgstr "Ausztrál"
 msgid "Austria"
 msgstr "Ausztria"
 
-msgid "Author: "
-msgstr "Szerző: "
-
 msgid "Authoring mode"
 msgstr "Authoring mód"
 
@@ -1254,10 +1202,6 @@ msgid "Autoinstalling please wait for packages being updated"
 msgstr "Automatikus telepítés. Kérjük, várjon, amíg a csomagok frissítése megtörténik"
 
 #, fuzzy
-msgid "Automatic"
-msgstr "automatikus"
-
-#, fuzzy
 msgid "Automatic Language"
 msgstr "Automatikus keresés"
 
@@ -1275,6 +1219,9 @@ msgstr ""
 
 msgid "Automatically put the TV in standby whenever the receiver goes into standby or deep standby."
 msgstr "Automatikusan készenléti módba helyezi a TV-készüléket, amikor a beltéri egységet készenlétbe vagy mély-készenlétbe kapcsolja."
+
+msgid "Automatically run FastScan 90 seconds after each entry into standby and every 24 hours while remaining in standby. If a recording is in progress, retry after one hour. Select 'multi' to scan multiple providers."
+msgstr ""
 
 msgid "Automatically start timeshift after"
 msgstr "Időcsúszatás automatikus bekapcsolása ennyi idő múlva"
@@ -1335,23 +1282,8 @@ msgstr "Törlés sebessége"
 msgid "Backing up to: %s"
 msgstr "Mentés ide: %s"
 
-msgid "Backup completed."
-msgstr "Mentés sikertelen."
-
-msgid "Backup failed."
-msgstr "Mentés sikertelen."
-
-msgid "Backup is running..."
-msgstr "Mentés folyamatban..."
-
 msgid "Backup settings"
 msgstr "Beállítások mentése"
-
-msgid "Backup system settings"
-msgstr "Rendszerbeállítások mentése"
-
-msgid "Backup your receiver settings."
-msgstr "A készülék beállításainak mentése."
 
 msgid "Bahamas"
 msgstr "Bahamák"
@@ -1488,6 +1420,10 @@ msgstr "Betöltési idő"
 
 msgid "Bosnia and Herzegovina"
 msgstr "Bosznia-Hercegovina"
+
+#, fuzzy
+msgid "Both panels"
+msgstr "Csatornák"
 
 msgid "Botswana"
 msgstr "Botswana"
@@ -1938,9 +1874,6 @@ msgstr ""
 msgid "Choose whether to scan for free services only or whether to include paid/encrypted services too."
 msgstr ""
 
-msgid "Choose whether to use the streamrelay_whitelist file. The whitelist file should be disabled if you are using softcsa."
-msgstr ""
-
 msgid "Choose which tuner to configure."
 msgstr "Válassza ki a beállítandó tunert."
 
@@ -2057,9 +1990,6 @@ msgstr "CI modulfogadó"
 
 msgid "Common Interface assignment"
 msgstr "CI hozzárendelés"
-
-msgid "Communication"
-msgstr "Kommunikáció"
 
 msgid "Comoros"
 msgstr "Comore-szigetek"
@@ -2380,6 +2310,9 @@ msgstr "A csatornaváltás módja."
 msgid "Configure this tuner using simple or advanced options, or loop it through to another tuner, or copy a configuration from another tuner, or disable it."
 msgstr "Beállíthatja ezt a tunert egyszerű vagy haladó beállításokkal, vagy felfűzheti egy másik tuneren keresztül, vagy átmásolhatja egy meglévő tuner beállításait, vagy letilthatja."
 
+msgid "Configure when the set-top box should enter standby after startup or restart."
+msgstr ""
+
 msgid "Configure where completed timers show up in the timer list."
 msgstr "A lejárt időzítések megjelenítésének módja a listában."
 
@@ -2477,9 +2410,6 @@ msgstr "A tartalom nem fér fel a DVD-re!"
 msgid "Context Menu"
 msgstr "Csatornalista menü"
 
-msgid "Continue"
-msgstr "Folytatás"
-
 msgid "Continue playback"
 msgstr "Lejátszás folytatása"
 
@@ -2545,6 +2475,9 @@ msgstr "A kép tetején lévő villogó csík eltakarása ezen csatornánál"
 
 msgid "Create DVD-ISO"
 msgstr "DVD képfájl készítés"
+
+msgid "Create a separate bouquet for radio services. When disabled, radio services are included in the TV bouquet."
+msgstr ""
 
 msgid "Create directory"
 msgstr "Mappa létrehozása"
@@ -2776,16 +2709,6 @@ msgstr ""
 msgid "Debug to file"
 msgstr "Hibakeresés fájlba"
 
-msgid "Decoder release strategy"
-msgstr ""
-
-msgid "Decoder start delay"
-msgstr ""
-
-#, fuzzy
-msgid "Decoder start timeout"
-msgstr "Kerek kezdési idő"
-
 msgid "Deep Standby LED"
 msgstr "Mély készenléti LED"
 
@@ -2804,9 +2727,6 @@ msgstr ""
 
 msgid "Default movie location"
 msgstr "Felvételek tárhelye"
-
-msgid "Default settings"
-msgstr "Alapértelmezett beállítások"
 
 msgid "Default timer type"
 msgstr "Alapértelmezett időzítő típusa"
@@ -2969,9 +2889,6 @@ msgstr "Fogadott HTTP stream dekódolása"
 msgid "Description"
 msgstr "Leírás"
 
-msgid "Deselect"
-msgstr "Kijelölés törlése"
-
 msgid "Destination of fallback remote receiver"
 msgstr "Tartalék távoli vevő cél"
 
@@ -2983,9 +2900,6 @@ msgstr "Tartalék távoli vevő célja DVB-C vételhez"
 
 msgid "Destination of fallback remote receiver for DVB-T"
 msgstr "Tartalék távoli vevő célja DVB-T vételhez"
-
-msgid "Details for plugin: "
-msgstr "Bővítmény részletei: "
 
 #, fuzzy, python-format
 msgid "Detect box%s via network"
@@ -3118,9 +3032,6 @@ msgstr "Az aktuális csatorna EPG-jének megjelenítése"
 
 msgid "Display Skin"
 msgstr "Kijelző kinézet"
-
-msgid "Display and userinterface"
-msgstr "Képernyő és felhasználói felület"
 
 msgid "Display message before playing next movie"
 msgstr "A következő fájl lejátszása előtt üzenet megjelenítése"
@@ -3273,8 +3184,9 @@ msgstr "Szeretné folytatni ezt a lejátszást?"
 msgid "Do you want to select a different skin?"
 msgstr "Szeretne másik kinézetet választani?"
 
+#, fuzzy
 msgid "Do you want to update the package:\n"
-msgstr "Biztos benne, hogy frissíteni szeretné ezt a csomagot:\n"
+msgstr "Biztos benne, hogy eltávolítja ezt a csomagot:\n"
 
 #, python-format
 msgid "Do you want to update your receiver to %s?"
@@ -3342,8 +3254,9 @@ msgstr "Letöltés"
 msgid "Downloading Image"
 msgstr "Image letöltése"
 
+#, fuzzy
 msgid "Downloading a new packet list. Please wait..."
-msgstr "Az új csomaglitsa letöltése folyamatban. Kérem, várjon..."
+msgstr "Bővítmények betöltése folyamatban. Kérem, várjon..."
 
 msgid "Downloading plugin information. Please wait..."
 msgstr "Bővítmények betöltése folyamatban. Kérem, várjon..."
@@ -3409,6 +3322,10 @@ msgid "EPG:"
 msgstr "EPG:"
 
 #, fuzzy
+msgid "EPGCatch Up Actions"
+msgstr "Művelet kiválasztása"
+
+#, fuzzy
 msgid "EPGFilter Actions"
 msgstr "Művelet kiválasztása"
 
@@ -3455,17 +3372,11 @@ msgstr "A készülék névszerver beállításainak módosítása.\n"
 msgid "Edit the network configuration of your receiver.\n"
 msgstr "A készülék hálózati beállításainak módosítása.\n"
 
-msgid "Edit the update source address."
-msgstr "A szoftver-frissítési forrás címének módosítása."
-
 msgid "Edit timer"
 msgstr "Időzítő módosítása"
 
 msgid "Edit title"
 msgstr "Cím módosítása"
-
-msgid "Edit update source url"
-msgstr "A frissítési forrás URL-jének szerkesztése"
 
 msgid "Egypt"
 msgstr "Egyiptom"
@@ -3581,6 +3492,9 @@ msgid "Enable remote enigma2 receiver to be tried to tune into services that can
 msgstr "Lehetővé teszi, hogy egy távoli enigma2 készülékről próbálja meg a csatorna megjelenítését, ha a helyi tuner erre nem képes (pl. a tuner foglalt, mert egy másik csatornán felvétel van folyamatban). Adja meg a tljes URL-t, beleértve a 'http://' részt és a port számát is. Pl: http://second_box:8001."
 
 msgid "Enable setting a time interval for filtering events in SingleEPG using the 'Stop' button."
+msgstr ""
+
+msgid "Enable sorting by rating under the yellow button in SingleEPG."
 msgstr ""
 
 msgid "Enable teletext caching"
@@ -3906,12 +3820,6 @@ msgstr "Kiterjesztett"
 msgid "Extended PID info"
 msgstr "Részletes PID info"
 
-msgid "Extended Software"
-msgstr "Bővített Szoftver"
-
-msgid "Extended Software Plugin"
-msgstr "Bővített Szoftver Bővítmény"
-
 #, fuzzy
 msgid "Extended info"
 msgstr "Részletes PID info"
@@ -3924,9 +3832,6 @@ msgstr "Bővített beállítások..."
 
 msgid "Extensions"
 msgstr "Bővítmények"
-
-msgid "Extensions management"
-msgstr "Bővítmények kezelése"
 
 msgid "Extensions menu"
 msgstr "Bővítmények menü"
@@ -4134,6 +4039,9 @@ msgstr "Előretekerési sebességek"
 msgid "FastScan"
 msgstr "Gyorskeresés"
 
+msgid "FastScan may rename existing services and prevent them from being updated by a regular scan. FastScan updates still work. Disabling this option will not restore the original names or regular scan updates. To restore them, scan the services again with 'Clear before scan' set to 'Yes'."
+msgstr ""
+
 msgid "Fastscan"
 msgstr "Gyorskeresés"
 
@@ -4222,10 +4130,10 @@ msgstr ""
 msgid "Flat by position on remote"
 msgstr "Végleges pozíció"
 
-msgid "Following tasks will be done after you press OK!"
-msgstr "A műveletek az OK gomb lenyomása után lesznek végrehajtva!"
-
 msgid "For this box, the network connection can also be used for detection."
+msgstr ""
+
+msgid "For universal LNBs, leave set to 'yes'. Select 'no' only for special setups requiring a fixed 14V supply without the 22kHz tone."
 msgstr ""
 
 msgid "Force legacy signal stats"
@@ -4732,9 +4640,6 @@ msgstr "Hány percet szeretne felvenni?"
 msgid "How many minutes do you want to record?"
 msgstr "Hány percet szeretne felvenni?"
 
-msgid "How to release the hardware decoder when switching to software descrambling. 'Quick' releases immediately (faster zapping). 'Normal' performs clean shutdown first (more stable on some boxes)."
-msgstr ""
-
 msgid "Http(s) stream start delay"
 msgstr ""
 
@@ -4863,6 +4768,9 @@ msgstr "DVB-T alhálózati azonosító figyelmen kívül hagyása"
 
 msgid "Ignore conflict"
 msgstr "Hagyja figyelmen kívül az ütközést"
+
+msgid "Ignore services on satellites that are not configured in the tuner settings."
+msgstr ""
 
 msgid "Image View On"
 msgstr "Image View On"
@@ -5118,9 +5026,6 @@ msgstr "Köv. csatorna az előzményekben"
 msgid "Install extensions"
 msgstr "Bővítmények telepítése"
 
-msgid "Install local extension"
-msgstr "Helyi bővítmények telepítése"
-
 #, fuzzy
 msgid "Install picons on"
 msgstr "Telepítés"
@@ -5128,12 +5033,6 @@ msgstr "Telepítés"
 #, fuzzy
 msgid "Install plugin"
 msgstr "Telepítés"
-
-msgid "Installation has completed."
-msgstr "Telepítés kész."
-
-msgid "Installation or removal has completed."
-msgstr "A telepítés vagy eltávolítás befejeződött."
 
 msgid "Installing"
 msgstr "Telepítés"
@@ -5422,9 +5321,6 @@ msgstr "Lett"
 msgid "Leave DVD player?"
 msgstr "Kilépés a DVD lejátszóból?"
 
-msgid "Leave this set to 'yes' unless you fully understand why you are adjusting it."
-msgstr "Ha nem biztos az alábbi beállításban, hagyja \"igen\"-en."
-
 msgid "Lebanon"
 msgstr "Libanon"
 
@@ -5571,6 +5467,9 @@ msgstr "Hosszú fájlnevek"
 msgid "Long key press"
 msgstr "Hosszú gombnyomás"
 
+msgid "Long press delay threshold"
+msgstr ""
+
 #, fuzzy
 msgid "Long press: "
 msgstr "Hosszú gombnyomás"
@@ -5660,14 +5559,8 @@ msgstr "Mali"
 msgid "Malta"
 msgstr "Málta"
 
-msgid "Manage extensions"
-msgstr "Bővítmények kezelése"
-
-msgid "Manage extensions or plugins for your receiver."
-msgstr "Kiegészítők és bővítmények kezelése."
-
-msgid "Manage your receiver's software"
-msgstr "A készülék szoftverének kezelése"
+msgid "Manage optional software packages"
+msgstr ""
 
 msgid "Manual"
 msgstr "Kézi"
@@ -5733,9 +5626,6 @@ msgstr "Maximális memória pozíció"
 
 msgid "Max. bitrate: "
 msgstr "Max. bitráta: "
-
-msgid "Maximum time to wait for the first descrambling key (CW) before starting the decoder. 'Disabled' starts the decoder immediately without waiting."
-msgstr ""
 
 msgid "Maybe the reason that recording is currently running. Please stop the recording before trying to configure the positioner."
 msgstr "Talán egy felvétel folyamatban van. Állítsa le a felvételt, mielőtt újra megpróbálja beállítani a forgatómotort."
@@ -6036,9 +5926,6 @@ msgstr "Multiboot image választó"
 msgid "Multichannel PCM"
 msgstr "Többcsatornás PCM"
 
-msgid "Multimedia"
-msgstr "Multimédia"
-
 msgid "Multiple service support"
 msgstr "Több csatorna támogatása"
 
@@ -6246,9 +6133,6 @@ msgstr "Még nincs fogadott adat"
 msgid "No delay"
 msgstr "Nincs késleltetés"
 
-msgid "No description available."
-msgstr "Nincs elérhető leírás."
-
 msgid "No displayable files on this medium found!"
 msgstr "A hordozón nem található lejátszható fájl!"
 
@@ -6270,9 +6154,6 @@ msgstr "Nincs szabad tuner!"
 
 msgid "No images found"
 msgstr "Nem található image"
-
-msgid "No network connection available."
-msgstr "Nincs elérhető hálózati kapcsolat."
 
 msgid "No networks found"
 msgstr "Nem észlelhető hálózat"
@@ -6359,12 +6240,6 @@ msgstr "Nem, de indítsa elölröl"
 msgid "No, do not flash image"
 msgstr "Nem, ne flasheljen image-t"
 
-msgid "No, except Wakeup timer"
-msgstr "Nem, kivéve Felébresztés időzítő"
-
-msgid "No, never"
-msgstr "Nem, soha"
-
 msgid "No, only download"
 msgstr ""
 
@@ -6422,7 +6297,8 @@ msgstr "Nincs elég tárhely. Kérem, szabadítson fel némi helyet és próbál
 msgid "Not tested:"
 msgstr "Nincs tesztelve:"
 
-msgid "Note: when enabled, and you do want standby mode after wake up, set option 'Startup to Standby' as 'No, except Wakeup timer'."
+#, fuzzy
+msgid "Note: when enabled, and you do want standby mode after wake up, set option 'Startup to Standby' as 'Yes, only wake-up timers'."
 msgstr "Megjegyzés: ha engedélyezi, és a felébresztés után készenléti módot szeretne, állítsa az 'Indításkor készenléti módba\" lehetőséget erre: 'Nem, kivéve Felébresztés időzítő'."
 
 msgid ""
@@ -6552,14 +6428,8 @@ msgstr "Érvényes ONID-k esetén a frekvencia alhálózat-rész figyelmen kív�
 msgid "One"
 msgstr "Egy"
 
-msgid "Online update of your receiver software."
-msgstr "A készülék szoftverének online frissítése."
-
 msgid "Only change this setting if you are using a SCR device that has been reprogrammed with a custom programmer. For further information check with the person that reprogrammed the device."
 msgstr "Csak akkor változtassa meg ez a beállítást, ha olyan Unicable eszközt használ, amely egy egyedi programozóval újra lett programozva. További információkért keresse fel az újraprogramozást végző személyt."
-
-msgid "Only extensions."
-msgstr "Csak bővítmények."
 
 msgid "Only free scan"
 msgstr "Csak FTA keresés"
@@ -6640,9 +6510,6 @@ msgstr "Eredeti"
 msgid "Original language"
 msgstr "Eredeti nyelv"
 
-msgid "Oscam Streamrelay"
-msgstr ""
-
 msgid "Other"
 msgstr "Egyéb"
 
@@ -6664,12 +6531,6 @@ msgstr "Összes folyamat:"
 
 msgid "Overscan wizard"
 msgstr "Képernyőbeállító"
-
-msgid "Overwrite configuration files during software update?"
-msgstr "Konfigurációs fájlok felülírása szoftverfrissítése alkalmával?"
-
-msgid "Overwrite configuration files?"
-msgstr "Konfigurációs fájlok felülírása?"
 
 msgid "PAGEDOWN"
 msgstr ""
@@ -6750,14 +6611,12 @@ msgstr "OVR"
 msgid "Package list update"
 msgstr "Csomaglista frissítés"
 
-msgid "Packages to update"
+#, fuzzy
+msgid "Package manager"
 msgstr "Frissítésre váró csomagok"
 
-msgid "Packet management"
-msgstr "Szoftvercsomag-kezelő"
-
-msgid "Packet manager"
-msgstr "Szoftvercsomag-kezelő"
+msgid "Packages to update"
+msgstr "Frissítésre váró csomagok"
 
 #, fuzzy
 msgid "Page down"
@@ -6905,6 +6764,9 @@ msgstr "DVD lejátszás"
 msgid "Play DVDs"
 msgstr "DVD lejátszása"
 
+msgid "Play archive"
+msgstr ""
+
 msgid "Play as Picture in Picture"
 msgstr "Megjelenítés Kép-a-Képben"
 
@@ -7042,9 +6904,6 @@ msgstr "Válasszon egy alcsatornát..."
 msgid "Please select medium to be scanned"
 msgstr "Kérem, válassza ki a keresendő hordozót"
 
-msgid "Please select medium to use as backup location"
-msgstr "Kérem, jelölje ki a biztonsági mentés helyét"
-
 msgid "Please select tag to filter..."
 msgstr "Válassza ki, milyen metaadatok legyenek szűrve..."
 
@@ -7170,12 +7029,6 @@ msgstr "Telepített bővítmények"
 
 msgid "Plugin browser"
 msgstr "Telepített bővítmények"
-
-msgid "Plugin manager activity information"
-msgstr "Bővítménykezelő - végrehajtási információk"
-
-msgid "Plugin manager help"
-msgstr "Bővítménykezelő - súgó"
 
 msgid "Plugins"
 msgstr "Bővítmények"
@@ -7348,12 +7201,6 @@ msgid ""
 "Restoring eMMC slots can take from 1 -> 5 minutes per slot."
 msgstr ""
 
-msgid "Press INFO on your remote control for additional information."
-msgstr "Nyomja le az INFO gombot a távírányítón a részletekért."
-
-msgid "Press MENU on your remote control for additional options."
-msgstr "Nyomja le a MENÜ gombot a távírányítón további opciókért."
-
 msgid "Press OK on your remote control to continue."
 msgstr "Nyomja le az OK gombot a távirányítón a folytatáshoz."
 
@@ -7445,9 +7292,6 @@ msgstr "Főműsoridő"
 
 msgid "Priority"
 msgstr "Prioritás"
-
-msgid "Process"
-msgstr "Futtatás"
 
 msgid "Progress"
 msgstr "Folyamat"
@@ -7592,6 +7436,10 @@ msgstr "Rass interaktív szolgáltatás használata..."
 msgid "Rating defined by broadcaster - %d"
 msgstr "Adás besorolása - %d"
 
+#, fuzzy
+msgid "Rating sort in SingleEPG"
+msgstr "Virgin EPG engedélyezése"
+
 msgid "Rating undefined"
 msgstr "Nincs besorolás"
 
@@ -7684,9 +7532,6 @@ msgstr "Felvétel típusa"
 msgid "Recording(s) are in progress or coming up in few seconds!"
 msgstr "Felvétel folyamatban, vagy hamarosan indulni fog!"
 
-msgid "Recordings"
-msgstr "Felvételek"
-
 msgid "Recordings always have priority"
 msgstr "A felvételnek mindig elsőbbsége van"
 
@@ -7727,7 +7572,7 @@ msgid "Relative"
 msgstr "Relatív"
 
 msgid "Reload"
-msgstr "Újratöltés"
+msgstr ""
 
 msgid "Reload blacklists"
 msgstr "Feketelista újratöltése"
@@ -7754,8 +7599,9 @@ msgstr "Távirányító típusa"
 msgid "Remote control type setup"
 msgstr "Távirányító típusának módosítása"
 
+#, fuzzy
 msgid "Removal has completed."
-msgstr "Az eltávolítás sikertelen."
+msgstr "A telepítés vagy eltávolítás befejeződött."
 
 msgid "Remove"
 msgstr "Eltávolítás"
@@ -7950,12 +7796,6 @@ msgstr "Teszt újraindítása"
 msgid "Restart your network connection and interfaces.\n"
 msgstr "Hálózati kapcsolatok és interfészek újraindítása.\n"
 
-msgid "Restore"
-msgstr "Visszaállítás"
-
-msgid "Restore backups"
-msgstr "Mentések visszaállítása"
-
 msgid "Restore defaults"
 msgstr "Alapértelmezett visszaállítás"
 
@@ -7964,18 +7804,6 @@ msgstr "Törölt image-k visszaállítása"
 
 msgid "Restore deleted user bouquets"
 msgstr "Törölt felhasználói listák visszaállítása"
-
-msgid "Restore system settings"
-msgstr "Rendszerbeállítás visszaállítása"
-
-msgid "Restore your backups by date."
-msgstr "Visszaállítás dátum szerint."
-
-msgid "Restore your receiver settings."
-msgstr "A készülék beállításainak visszaállítása."
-
-msgid "Restoring..."
-msgstr "Visszaállítás..."
 
 msgid "Restricted 18+"
 msgstr ""
@@ -8169,9 +7997,6 @@ msgstr "Műhold"
 msgid "Satellite dish setup"
 msgstr "Műholdvevö antenna beállítása"
 
-msgid "Satellite equipment"
-msgstr "Műholdvevő eszköz"
-
 msgid "Satellite equipment setup"
 msgstr "Műholdvevö eszköz beállítása"
 
@@ -8288,9 +8113,6 @@ msgstr "A keresés sikertelen!"
 msgid "Scan files..."
 msgstr "Fájlok keresése..."
 
-msgid "Scan for local extensions and install them."
-msgstr "Helyileg bemásolt bővítmények keresése, telepítése."
-
 msgid "Scan options"
 msgstr "Keresési beállítások"
 
@@ -8353,12 +8175,6 @@ msgstr "Keresés"
 
 msgid "Searching east..."
 msgstr "Keresés keletre..."
-
-msgid "Searching for available updates. Please wait..."
-msgstr "Elérhető frissítések keresése. Kérem, várjon..."
-
-msgid "Searching for new installed or removed packages. Please wait..."
-msgstr "Újonnan telepített, vagy eltávolított szoftvercsomagok keresése. Kérem, várjon..."
 
 msgid "Searching west..."
 msgstr "Keresés nyugatra..."
@@ -8499,12 +8315,6 @@ msgstr "Image kiválasztása"
 msgid "Select audio track"
 msgstr "Hangsáv kiválasztása"
 
-msgid "Select backup files"
-msgstr "Válasszon mentés-fájlokat"
-
-msgid "Select backup location"
-msgstr "Válasszon mentés-helyet"
-
 msgid "Select channel"
 msgstr "Válasszon csatornát"
 
@@ -8523,12 +8333,6 @@ msgstr "Cél kiválasztása ehhez:"
 msgid "Select directory for logfile"
 msgstr "Mappa választása naplófájloknak"
 
-msgid "Select files for backup."
-msgstr "Biztonsági mentésbe helyezendő fájlok."
-
-msgid "Select files/folders to backup"
-msgstr "Válasszon fájlokat/mappákat a biztonsági mentéshez"
-
 msgid "Select function"
 msgstr "Művelet kiválasztása"
 
@@ -8540,9 +8344,6 @@ msgstr "Válasszon függőleges felbontást:"
 
 msgid "Select how quickly the dish should move between satellites."
 msgstr "Adja meg, hogy a forgatómotor milyen gyorsan mozogjon a műholdak között."
-
-msgid "Select how the descrambled data stream is processed. 'Automatic' uses asynchronous writes (lower CPU usage) with automatic fallback to synchronous if kernel AIO is not supported. 'Synchronous' forces blocking writes (stable, most compatible)."
-msgstr ""
 
 msgid "Select how the satellite dish is set up. i.e. fixed dish, single LNB, DiSEqC switch, positioner, etc."
 msgstr "Adja meg, hogy a parabolaantenna hogyan van beállítva, pl. fix antenna, egy fej, DiSEqC kapcsoló, forgatómotor, stb."
@@ -8615,6 +8416,10 @@ msgstr "Tuner kiválasztása"
 msgid "Select target folder"
 msgstr "Válassza ki a célmappát"
 
+#, fuzzy
+msgid "Select the FastScan provider."
+msgstr "Válassza ki az ATSC szolgáltatóját."
+
 msgid "Select the User Band channel to be assigned to this tuner. This is an index into the table of frequencies the SCR switch or SCR LNB uses to pass the requested transponder to the tuner."
 msgstr "Válassza ki a tunerhez rendelt felhasználói sáv csatornáját. Ez egy olyan index a frekvenciatáblázatban, amelyet az Unicable switch vagy az Unicable LNB használ a tuner és a kívánt transzponder között."
 
@@ -8626,9 +8431,6 @@ msgstr "Válassza ki a tunerhez rendelt felhasználói sávot. Ez egy olyan inde
 
 msgid "Select the character or action under the keyboard cursor"
 msgstr "Váltás karakter vagy művelet mód között a virtuális billentyűzeten"
-
-msgid "Select the delay to buffer descrambled data before starting playback. This can reduce AC3 audio dropouts by ensuring enough data is available when the decoder starts. Higher values are more stable but increase channel switch time."
-msgstr ""
 
 msgid "Select the locale from a menu"
 msgstr "A hely kiválasztása a menüből"
@@ -8689,6 +8491,10 @@ msgstr "Válassza ki azt a tunert, amely vezérli a forgatómotort."
 msgid "Select the tuner that this loopthrough depends on."
 msgstr "Válassza ki a tunert, amely fel van fűzve."
 
+#, fuzzy
+msgid "Select the tuner to use for FastScan."
+msgstr "Válasszon hozzáadandó szolgáltatót..."
+
 msgid "Select the tuner to which the signal cable of the SCR device is connected."
 msgstr "Válassza ki a tunert, amelyhez az Unicable eszköz jelkábele csatlakozik."
 
@@ -8697,12 +8503,6 @@ msgstr "Válassza ki a használt fej/készülék típusát (alapesetben 'Univerz
 
 msgid "Select the type of Single Cable Reception device you are using."
 msgstr "Válassza ki a használt Unicable eszköz típusát."
-
-msgid "Select update source"
-msgstr "Válasszon szerkesztendő frissítési forrást"
-
-msgid "Select update source to edit"
-msgstr "Válasszon szerkesztendő frissítési forrást"
 
 msgid "Select video input with up/down buttons"
 msgstr "Válasszon videó bemenetet a FEL/LE gombokkal"
@@ -8729,13 +8529,6 @@ msgstr "Válasszon vezeték nélküli hálózatot"
 
 msgid "Select your ATSC provider."
 msgstr "Válassza ki az ATSC szolgáltatóját."
-
-msgid ""
-"Select your backup device.\n"
-"Current device: "
-msgstr ""
-"Válasszon célt, a mentéshez.\n"
-"Aktuális eszköz: "
 
 msgid "Select your country. If not available select 'all'."
 msgstr "Válassza ki az országát. Amennyiben nem elérhető, válassza a 'mind'-et."
@@ -9383,6 +9176,10 @@ msgstr "Ismétlések, hasonló adások:"
 msgid "Simple"
 msgstr "Egyszerű"
 
+#, fuzzy
+msgid "Simple second infobar"
+msgstr "Második információs sáv megjelenítése"
+
 msgid "Simple titleset (compatibility for legacy players)"
 msgstr "Egyszerű tétellista (kompatibilis régebbi lejátszókal)"
 
@@ -9423,9 +9220,6 @@ msgstr "Kinézet választás műveletek"
 
 msgid "SkinSelector: Restart GUI"
 msgstr "Kinézet választó: Kezelőfelület újraindítása"
-
-msgid "Skins"
-msgstr "Kinézetek"
 
 msgid "Skip empty services"
 msgstr "Üres csatornák átugrása"
@@ -9503,10 +9297,6 @@ msgstr "Lágy"
 msgid "SocketMMI"
 msgstr "SocketMMI"
 
-#, fuzzy
-msgid "SoftCSA Settings"
-msgstr "Beállítások"
-
 msgid "SoftCam / CI"
 msgstr "SoftCam/CI"
 
@@ -9516,23 +9306,8 @@ msgstr "Softcam beállítások"
 msgid "Softcam setup"
 msgstr "Softcam beállítások"
 
-msgid "Software"
-msgstr "Szoftver"
-
-msgid "Software descrambling: "
-msgstr ""
-
-msgid "Software management"
-msgstr "Szoftverkezelés"
-
-msgid "Software manager setup"
-msgstr "Szoftverkezelés"
-
 msgid "Software update"
 msgstr "Szoftverfrissítés"
-
-msgid "Softwaremanager information"
-msgstr "Szoftverkezeló információ"
 
 msgid "Solomon Islands"
 msgstr "Salamon-szigetek"
@@ -9546,33 +9321,15 @@ msgstr "Néhány TV-készülék nem ébred fel készenléti módból, ha 'Image 
 msgid "Some plugins are not available:\n"
 msgstr "Egyes bővítmények nem elérhetőek:\n"
 
-#, python-format
-msgid "Sorry, %s has not been installed!"
-msgstr "Sajnálom, a %s nincs feltelepítve!"
-
 msgid "Sorry, deleting directories can (for now) only be done through the trash can."
 msgstr "Mappák törlése csak a kukába helyezéssel lehetséges."
-
-msgid "Sorry, no backups found!"
-msgstr "Nincs rendszerbeállítás mentés!"
-
-msgid "Sorry, no details available!"
-msgstr "Nincs elérhető információ."
 
 msgid "Sorry, this tuner is in use."
 msgstr "Ez a tuner már használatban van."
 
-msgid ""
-"Sorry, your backup destination is not writeable.\n"
-"Please select a different one."
-msgstr ""
-"A biztonsági mentés helyén nincs írási jogosultság.\n"
-"Kérem, válasszon új mappát."
-
 msgid "Sort"
 msgstr "Rendezés"
 
-#. TRANSLATORS: This must fit into the header button in the EPG-List
 msgid "Sort A-Z"
 msgstr "Rendezés A-Z"
 
@@ -9598,7 +9355,10 @@ msgstr "Beállítási bejegyzések rendezése"
 msgid "Sort plugins list to default?"
 msgstr "Bővítménylista rendezése alapértelmezetten?"
 
-#. TRANSLATORS: This must fit into the header button in the EPG-List
+#, fuzzy
+msgid "Sort rating"
+msgstr "Rendez: Idő"
+
 msgid "Sort time"
 msgstr "Rendez: Idő"
 
@@ -9775,9 +9535,6 @@ msgstr "Indítás lista-nézettel"
 
 msgid "Starting on"
 msgstr "Mely dátumtól?"
-
-msgid "Startup the set top box in standby"
-msgstr "A vevőkészülék indítása készenléti módban"
 
 msgid "Startup to Standby"
 msgstr "Indításkor készenléti módba"
@@ -10140,13 +9897,6 @@ msgstr "Szimbólumsebesség:"
 msgid "Sync failure moving back to origin !"
 msgstr "Szinkronhiba 0-hoz visszatérésk!"
 
-#, fuzzy
-msgid "Sync mode"
-msgstr "Skálázási mód"
-
-msgid "Synchronous"
-msgstr ""
-
 msgid "Syrian Arab Republic"
 msgstr "Szíriai Arab Köztársaság"
 
@@ -10460,21 +10210,11 @@ msgstr ""
 "A vezeték nélküli bővítmény nincs telepítve!\n"
 "Kérem, telepítse."
 
-#, python-format
-msgid "There are at least %d updates available."
-msgstr "Legalább %d frissítés elérhető."
-
-msgid "There are currently no outstanding actions."
-msgstr "Semmilyen kiemelkedő esemény nem következik."
-
 msgid "There are no saved playlists to delete!"
 msgstr "Nincs törölhető elmentett lejátszási lista!"
 
 msgid "There are no saved playlists to load!"
 msgstr "Nincs betölthető elmentett lejátszási lista!"
-
-msgid "There are no updates available."
-msgstr "Nincs elérhető frissítés."
 
 msgid "There is no signal to lock on !"
 msgstr "Nincs jel!"
@@ -10639,18 +10379,6 @@ msgstr "Ezzel beállítja a hibás digitális körvonalak elfojtását."
 msgid "This option sets up the picture sharpness, used when the picture is being upscaled."
 msgstr "Ezzel beállítja a képernyő élességét. Általában felskálázásnál szükséges."
 
-msgid "This plugin is installed."
-msgstr "A bővítmény telepítve van."
-
-msgid "This plugin is not installed."
-msgstr "A bővítmény nincs telepítve."
-
-msgid "This plugin will be installed."
-msgstr "A bővítmény telepítve lesz."
-
-msgid "This plugin will be removed."
-msgstr "A bővítmény el lesz távolítva."
-
 #, python-format
 msgid "This receiver cannot decode %s streams!"
 msgstr "Ez a készülék nem képes %s folyamokat dekódolni!"
@@ -10660,6 +10388,9 @@ msgstr "Ez a csatorna gyermekzárral védett"
 
 msgid "This setting allows the tuner configuration to be a duplication of how another tuner is already configured."
 msgstr "Ezzel átmásolhatja egy már beállított tuner beállításait."
+
+msgid "This setting allows you to increase or decrease the number of key repeats required to trigger a long press on the remote control or keyboard."
+msgstr ""
 
 msgid "This setting depends on your cable provider and location. If you don't know the correct setting refer to the menu in the official cable receiver, or get it from your cable provider, or seek help via internet forum."
 msgstr "Ez a beállítás az ön földrajzi helyétől és kábelszolgáltatójától függ. Ha nem tudja a helyes beállításokat, nézze meg a szolgáltató által adott set-top-boxban, vagy kérjen segítséget szolgáltatójától."
@@ -11156,12 +10887,6 @@ msgstr "A kép tetején lévő villogó csík eltakarásának megszüntetése"
 msgid "Undefined"
 msgstr "Nem meghatározott"
 
-msgid "Undo install"
-msgstr "Telepítés visszavonása"
-
-msgid "Undo uninstall"
-msgstr "Eltávolítás visszavonása"
-
 msgid "Unencrypted"
 msgstr "Kódolatlan"
 
@@ -11183,9 +10908,6 @@ msgstr "Unicable késleltetés a feszültség bekapcsolás után a kapcsoló par
 
 msgid "Unicable delay after last diseqc command"
 msgstr "Unicable késleltetés az utolsó DiSEqC parancs után"
-
-msgid "Uninstall"
-msgstr "Eltávolítás"
 
 msgid "United Arab Emirates"
 msgstr "Egyesült Arab Emírségek"
@@ -11258,17 +10980,12 @@ msgstr "Frissítés sikeres. Újraindítja most a készüléket?"
 msgid "Update failed. Your receiver does not have a working internet connection."
 msgstr "A frissítés nem sikerült. A készüléknek nincs egy működőképes kapcsolata az internettel."
 
-msgid "Update feed not available."
-msgstr "Frissítő szerver nem elérhető."
-
+#, fuzzy
 msgid "Update has completed."
-msgstr "A frissítés elkészült."
+msgstr "Telepítés kész."
 
 msgid "Updating"
 msgstr "Frissítés"
-
-msgid "Updating software catalog"
-msgstr "Szoftver-katalógus frissítése"
 
 msgid "Upper case"
 msgstr "Nagybetű"
@@ -11369,12 +11086,15 @@ msgstr "Teljesítmény-felvétel mérése"
 msgid "Use skin default"
 msgstr "Alapértelmezett"
 
-msgid "Use streamrelay whitelist file"
+msgid "Use the HD channel list provided by FastScan."
 msgstr ""
 
 #, fuzzy
 msgid "Use the alternative screen"
 msgstr "Alternatívák módosítása"
+
+msgid "Use the channel numbering provided by FastScan, including gaps. When disabled, channels are numbered consecutively without gaps."
+msgstr ""
 
 msgid "Use the network wizard to configure selected network adapter"
 msgstr "A hálózati Varázsló használata a kijelölt hálózati interfész konfigurálásához"
@@ -11391,9 +11111,6 @@ msgstr "Használja a varázslót az alapbeállításokhoz"
 
 msgid "Use these input device settings?"
 msgstr "Használhatók ezek a beviteli eszköz beállítások?"
-
-msgid "Use these settings?"
-msgstr "Ezen beállítások használata?"
 
 msgid "Use this video enhancement settings?"
 msgstr "Alkalmazhatók a Videó-beállítások?"
@@ -11554,49 +11271,6 @@ msgstr "Vietnám"
 msgid "View Rass interactive..."
 msgstr "Rass interaktív szolgáltatás használata..."
 
-msgid "View details"
-msgstr "Részletek megtekintése"
-
-#, python-format
-msgid "View list of available %s extensions."
-msgstr "Az elérhető %s bővítmény listázása."
-
-msgid "View list of available CommonInterface extensions"
-msgstr "Az elérhető CI-Bővítmények listázása"
-
-msgid "View list of available EPG extensions."
-msgstr "Az elérhető EPG-bővítmények listázása."
-
-msgid "View list of available Satellite equipment extensions."
-msgstr "Az elérhető műholdvevő-berendezés bővítmények listázása."
-
-msgid "View list of available communication extensions."
-msgstr "Az elérhető kommunikációs bővítmények listázása."
-
-msgid "View list of available default settings"
-msgstr "Az elérhető csatornalisták listázása"
-
-msgid "View list of available display and userinterface extensions."
-msgstr "Az elérhető képernyő- és felhasználói felület bővítmények listázása."
-
-msgid "View list of available multimedia extensions."
-msgstr "Az elérhető multimédia bővítmények listázása."
-
-msgid "View list of available networking extensions"
-msgstr "Az elérhető hálózati bővítmények listázása"
-
-msgid "View list of available recording extensions"
-msgstr "Az elérhető felvételi bővítmények listázása"
-
-msgid "View list of available skins"
-msgstr "Az elérhető kinézetek listázása"
-
-msgid "View list of available software extensions"
-msgstr "Az elérhető szoftveres bővítmények listázása"
-
-msgid "View list of available system extensions"
-msgstr "Az elérhető rendszer-Bővítmények listázása"
-
 msgid "View photos..."
 msgstr "Képnézés..."
 
@@ -11605,9 +11279,6 @@ msgstr "Teletext megtekintése..."
 
 msgid "View video CD..."
 msgstr "Videó-CD nézés..."
-
-msgid "View, install and remove available or installed packages."
-msgstr "Szoftvercsomagok megtekintése, telepítése vagy eltávolítása."
 
 msgid "Virgin Islands (British)"
 msgstr "Virgin-szigetek (Angol)"
@@ -11806,13 +11477,13 @@ msgstr "Nyugat-Szahara"
 msgid "What type of service scan do you want?"
 msgstr "Milyen típusú szolgáltatást szeretne keresni?"
 
-msgid "When enabled a simplified version from the second infobar is shown. This can also be toggled instantly by holding the OK button when the second infobar is visible. The infobar will shortly disappear and then shown in the other mode."
+msgid "When enabled a simplified version from the second infobar is shown. This can also be toggled instantly by holding the OK button when the second infobar is visible. When we have on the OK button the channellist that it will be long exit. The infobar will shortly disappear and then shown in the other mode."
 msgstr ""
 
 msgid "When enabled enigma2 will load unlinked userbouquets. This means that userbouquets that are available, but not included in the bouquets.tv or bouquets.radio files, will still be loaded. This allows you for example to keep your own user bouquet while installed settings are updated"
 msgstr "Ha engedélyezi, a leválasztott listák is betöltődnek. Ez azt jelenti, hogy az olyan felhasználói listák is betöltődnek, amelyek léteznek, de nincsnek benne a bouquets.tv vagy bouquets.radio fájlban. Ez lehetőséget ad arra, hogy a saját listáit megtartsa, ha a csatornák frissülnek."
 
-msgid "When enabled extra information is shown on the infobar. This can also be toggled instantly by holding the OK button when the inforbar is not visible."
+msgid "When enabled extra information is shown on the infobar. This can also be toggled instantly by holding the OK button when the inforbar is not visible. When we have on the OK button the channellist that it will be long exit."
 msgstr ""
 
 msgid "When enabled the Picture in Picture window can be closed with 'exit' button."
@@ -11848,6 +11519,9 @@ msgstr "Ha engedélyezi, a nyíl gombok a hangerőt fogják változtatni, és ne
 
 msgid "When enabled you can customize the OpenWebIf settings for the fallback receiver"
 msgstr "Ha engedélyezi, testreszabhatja az OpenWebIf beállításait a tartalék tunerhez."
+
+msgid "When enabled you can instantly toggle with long OK or when the channellist appears with long OK it will be long exit list via the OK button, the infobar toggle is then transfered to exit button between two different second infobars and two different standard infobars when the skin does support this feature"
+msgstr ""
 
 msgid "When enabled you can specify a timeframe to ignore the shutdown timer when the receiver is in standby mode"
 msgstr "Ha engedélyezi, megadhat egy időszakot, amikor az időzített kikapcsolás készenléti állapotból figyelmen kívül lesz hagyva"
@@ -12156,6 +11830,9 @@ msgstr "Mindenre IGEN"
 msgid "Yes, I do want to install plugins"
 msgstr "Igen, telepíteni szeretném a bővítményeket"
 
+msgid "Yes, after cold start only"
+msgstr ""
+
 msgid "Yes, always"
 msgstr "Igen, mindig"
 
@@ -12170,6 +11847,10 @@ msgstr "Igen, csak kikapcsolt állapotból"
 
 msgid "Yes, only from standby"
 msgstr "Igen, csak készenléti állapotból"
+
+#, fuzzy
+msgid "Yes, only wake-up timers"
+msgstr "Felébresztés időzítő engedélyezése"
 
 msgid "Yes, returning to movie list"
 msgstr "Igen, térjen vissza a filmlistához"
@@ -12193,12 +11874,6 @@ msgstr ""
 "biztos benne, hogy el szeretné távolítani\n"
 "\"%s\"-t?"
 
-msgid "You can cancel the installation."
-msgstr "A telepítés folyamata leállítható."
-
-msgid "You can cancel the removal."
-msgstr "Az eltávolítás folyamata leállítható."
-
 msgid "You can continue watching TV etc. while this is running."
 msgstr "A készülék használatát folytathatja a megszokott módon."
 
@@ -12206,14 +11881,8 @@ msgstr "A készülék használatát folytathatja a megszokott módon."
 msgid "You can enable if will be displayed extended EPG description for item."
 msgstr "Ha engedélyezi, az adott műsorhoz részletes EPG leírást fog látni."
 
-msgid "You can install this plugin."
-msgstr "A bővítmény telepíthető."
-
 msgid "You can only burn receiver recordings!"
 msgstr "Csak ezzel a készüléktípussal felvett anyagokat lehet kiírni!"
-
-msgid "You can remove this plugin."
-msgstr "A bővítmény eltávolítható."
 
 #
 msgid "You can set selected directory as 'root' directory for movie player."
@@ -12549,9 +12218,6 @@ msgstr "vissza"
 
 msgid "background image"
 msgstr "háttérkép"
-
-msgid "backup EPG cache"
-msgstr "EPG cache biztonsági mentése"
 
 msgid "ballet"
 msgstr "balett"
@@ -13131,9 +12797,6 @@ msgstr ""
 msgid "priority"
 msgstr "Prioritás"
 
-msgid "receiver software because updates are available."
-msgstr "készülék szoftvere, mert frissítések elérhetők."
-
 msgid "record"
 msgstr "felvétel"
 
@@ -13151,6 +12814,10 @@ msgstr "nevezetes emberek"
 
 msgid "remove after this position"
 msgstr "e pont után mindent töröljön"
+
+#, fuzzy
+msgid "remove all cuts and marks"
+msgstr "e jelzö eltávolítása"
 
 msgid "remove before this position"
 msgstr "e pont elött mindent töröljön"
@@ -13225,12 +12892,6 @@ msgstr "minden metaadat megjelenítése"
 
 msgid "show event details"
 msgstr "részletes adatok megjelenítése"
-
-msgid "show softwaremanager in setup menu"
-msgstr "Szoftverkezelő megjelenítése a beállítások menüben"
-
-msgid "show softwaremanager on blue button"
-msgstr "Szoftverkezelő megjelenítése a kék-gombos menüben"
 
 msgid "show/game show (general)"
 msgstr "show/háték (általános)"
