@@ -269,7 +269,7 @@ class ChannelContextMenu(Screen):
 							bouquetCnt = 0
 						else:
 							bouquetCnt = len(bouquets)
-						if not self.inBouquet or bouquetCnt > 1:
+						if not csel.movemode and (not self.inBouquet or bouquetCnt > 1):
 							append_when_current_valid(current, menu, (_("Add service to bouquet"), self.addServiceToBouquetSelected), level=0, key="5")
 							self.addFunction = self.addServiceToBouquetSelected
 						if not self.inBouquet:
@@ -347,12 +347,12 @@ class ChannelContextMenu(Screen):
 							append_when_current_valid(current, menu, (_("Enable bouquet edit"), self.bouquetMarkStart), level=0)
 						else:
 							append_when_current_valid(current, menu, (_("Enable favourites edit"), self.bouquetMarkStart), level=0)
-					if current_sel_flags & eServiceReference.isGroup:
-						append_when_current_valid(current, menu, (_("Edit alternatives"), self.editAlternativeServices), level=2)
-						append_when_current_valid(current, menu, (_("Show alternatives"), self.showAlternativeServices), level=2)
-						append_when_current_valid(current, menu, (_("Remove all alternatives"), self.removeAlternativeServices), level=2)
-					elif not current_sel_flags & eServiceReference.isMarker:
-						append_when_current_valid(current, menu, (_("Add alternatives"), self.addAlternativeServices), level=2)
+						if current_sel_flags & eServiceReference.isGroup:
+							append_when_current_valid(current, menu, (_("Edit alternatives"), self.editAlternativeServices), level=2)
+							append_when_current_valid(current, menu, (_("Show alternatives"), self.showAlternativeServices), level=2)
+							append_when_current_valid(current, menu, (_("Remove all alternatives"), self.removeAlternativeServices), level=2)
+						elif not current_sel_flags & eServiceReference.isMarker:
+							append_when_current_valid(current, menu, (_("Add alternatives"), self.addAlternativeServices), level=2)
 			else:
 				if csel.bouquet_mark_edit == EDIT_BOUQUET:
 					if haveBouquets:
@@ -373,6 +373,8 @@ class ChannelContextMenu(Screen):
 		self["menu"] = ChoiceList(menu)
 
 	def insertEntry(self):
+		if self.csel.bouquet_mark_edit != OFF or self.csel.entry_marked:
+			return 0
 		if self.inBouquetRootList:
 			self.showBouquetInputBox()
 		else:
@@ -693,7 +695,7 @@ class ChannelContextMenu(Screen):
 			return 0
 
 	def toggleMoveModeSelect(self):
-		if self.inBouquet and self.csel.servicelist.getCurrent() and self.csel.servicelist.getCurrent().valid():
+		if self.inBouquet and self.csel.bouquet_mark_edit == OFF and self.csel.servicelist.getCurrent() and self.csel.servicelist.getCurrent().valid():
 			self.csel.toggleMoveMode(True)
 			self.close()
 		else:
