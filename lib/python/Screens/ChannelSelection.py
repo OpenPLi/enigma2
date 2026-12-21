@@ -704,7 +704,7 @@ class ChannelContextMenu(Screen):
 			return 0
 
 	def toggleMoveModeSelect(self):
-		if self.inBouquet and self.csel.servicelist.getCurrent() and self.csel.servicelist.getCurrent().valid():
+		if self.inBouquet and self.csel.bouquet_mark_edit == OFF and self.csel.servicelist.getCurrent() and self.csel.servicelist.getCurrent().valid():
 			self.csel.toggleMoveMode(True)
 			self.close()
 		else:
