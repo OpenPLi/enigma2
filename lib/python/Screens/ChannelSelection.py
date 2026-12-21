@@ -379,6 +379,8 @@ class ChannelContextMenu(Screen):
 		self["menu"] = ChoiceList(menu)
 
 	def insertEntry(self):
+		if self.csel.bouquet_mark_edit != OFF or self.csel.entry_marked:
+			return 0
 		if self.inBouquetRootList:
 			self.showBouquetInputBox()
 		else:
