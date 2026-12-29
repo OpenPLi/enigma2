@@ -138,8 +138,6 @@ public:
 	void sendEventNoPatEntry();
 	void getHBBTVUrl(std::string &ret) const { ret = m_HBBTVUrl; }
 	void setCaDisable(bool disable) { m_ca_disabled = disable; }
-	bool isCiConnected();
-	void allocatePVRChannel();
 
 	enum serviceType
 	{
@@ -153,9 +151,7 @@ public:
 		streamserver = 7,
 		scrambled_streamserver = 8,
 		streamclient = 9,
-		offline = 10,
-		pvrDescramble = 11,
-		scrambled_livetv = 12
+		offline = 10
 	};
 
 	/* deprecated interface */

@@ -14,7 +14,7 @@ import NavigationInstance
 from ServiceReference import ServiceReference, isPlayableForCur
 from Screens.InfoBar import InfoBar
 from Components.Sources.StreamService import StreamServiceList
-from Screens.InfoBarGenerics import streamrelay, softcsa
+from Screens.InfoBarGenerics import streamrelay
 
 # TODO: remove pNavgation, eNavigation and rewrite this stuff in python.
 
@@ -134,7 +134,7 @@ class Navigation:
 				startPlayingServiceOrGroup = adjust[2]
 			adjust = adjust[0]
 		current_service_source = None
-		is_async_play = False
+		is_handled = False
 		if InfoBarInstance:
 			current_service_source = InfoBarInstance.session.screen["CurrentService"]
 
@@ -201,21 +201,13 @@ class Navigation:
 					self.skipServiceReferenceReset = True
 
 				self.currentlyPlayingServiceReference = playref
-				softcsa.softCSAChecker(playref)
 				playref, is_stream_relay = streamrelay.streamrelayChecker(playref)
 
 				if BoxInfo.getItem("FCCactive") and "%3a//" in ref.toString() and not is_stream_relay:
 					self.pnav.stopService()
 
-				playref_str_orig = playref.toString()
 				for f in Navigation.playServiceExtensions:
-					ret = f(self, playref, event, InfoBarInstance)
-					if isinstance(ret, (ServiceReference, eServiceReference)):
-						playref = ret
-					else:
-						playref, is_async_play = ret
-					if is_async_play or playref.toString() != playref_str_orig:
-						break
+					playref, is_handled = f(self, playref, event, InfoBarInstance)
 
 				self.currentlyPlayingServiceOrGroup = ref
 				self.originalPlayingServiceReference = ref
@@ -259,7 +251,7 @@ class Navigation:
 					self.retryServicePlayTimer = eTimer()
 					self.retryServicePlayTimer.callback.append(boundFunction(self.playService, ref, checkParentalControl, forceRestart, adjust))
 					self.retryServicePlayTimer.start(config.misc.softcam_streamrelay_delay.value, True)
-				elif not is_async_play and self.pnav.playService(playref):
+				elif not is_handled and self.pnav.playService(playref):
 						self.currentlyPlayingServiceReference = None
 						self.originalPlayingServiceReference = None
 						self.currentlyPlayingServiceOrGroup = None
@@ -273,7 +265,7 @@ class Navigation:
 					setPreferredTuner(int(config.usage.frontend_priority.value))
 				if self.currentlyPlayingServiceReference and self.currentlyPlayingServiceReference.toString() in streamrelay.data:
 					self.currentServiceIsStreamRelay = True
-				if InfoBarInstance and "%3a//" in playref.toString() and not is_async_play:
+				if InfoBarInstance and "%3a//" in playref.toString() and not is_handled:
 					self.originalPlayingServiceReference = None
 					InfoBarInstance.serviceStarted()
 				return 0

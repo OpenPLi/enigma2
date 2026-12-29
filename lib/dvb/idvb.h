@@ -281,20 +281,16 @@ public:
 	{
 		cVPID, cMPEGAPID, cTPID, cPCRPID, cAC3PID,
 		cVTYPE, cACHANNEL, cAC3DELAY, cPCMDELAY,
-		cSUBTITLE, cAACHEAPID=12, cDDPPID, cDTSPID, cAACAPID,
-		cLPCMPID, cDTSHDPID,
+		cSUBTITLE, cAACHEAPID=12, cDDPPID, cAACAPID,
 		cDATAPID, cPMTPID, cDRAAPID, cAC4PID, cacheMax
 	};
 
-	static const cacheID audioCacheTags[];
-	static const int nAudioCacheTags;
 	std::string m_reference_str;
 	int getCacheEntry(cacheID);
 	void setCacheEntry(cacheID, int);
 	void setServiceRef(std::string sref) { m_reference_str = sref; }
 
 	bool cacheEmpty();
-	bool cacheAudioEmpty();
 
 	eDVBService();
 		/* m_service_name_sort is uppercase, with special chars removed, to increase sort performance. */
@@ -699,7 +695,7 @@ class iDVBDemux: public iObject
 public:
 	virtual RESULT createSectionReader(eMainloop *context, ePtr<iDVBSectionReader> &reader)=0;
 	virtual RESULT createPESReader(eMainloop *context, ePtr<iDVBPESReader> &reader)=0;
-	virtual RESULT createTSRecorder(ePtr<iDVBTSRecorder> &recorder, int packetsize = 188, bool streaming=false, bool sync_mode=false, bool is_streaming_output=false)=0;
+	virtual RESULT createTSRecorder(ePtr<iDVBTSRecorder> &recorder, int packetsize = 188, bool streaming=false)=0;
 	virtual RESULT getMPEGDecoder(ePtr<iTSMPEGDecoder> &reader, int index = 0)=0;
 	virtual RESULT getSTC(pts_t &pts, int num=0)=0;
 	virtual RESULT getCADemuxID(uint8_t &id)=0;
@@ -770,10 +766,6 @@ public:
 	virtual RESULT showSinglePic(const char *filename) = 0;
 
 	virtual RESULT setRadioPic(const std::string &filename) = 0;
-
-	/** Release demux filters by closing fds (no DMX_STOP ioctl).
-	 *  Prevents deadlock/crash on mipsel PVR-sourced demuxes. */
-	virtual void freeDecoder() { /* default no-op; mipsel decoder overrides */ }
 
 	struct videoEvent
 	{

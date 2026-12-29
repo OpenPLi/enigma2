@@ -9,23 +9,18 @@
 
 #include <lib/service/servicedvb.h>
 
-// Forward declaration
-class eDVBCSASession;
-
 class eDVBServiceStream: public eDVBServiceBase, public sigc::trackable
 {
 	DECLARE_REF(eDVBServiceStream);
 public:
 	eDVBServiceStream();
-	~eDVBServiceStream();
 	int start(const char *serviceref, int fd);
 	int stop();
-	RESULT frontendInfo(ePtr<iFrontendInformation>& ptr);
 
-protected:
+private:
 	enum { stateIdle, statePrepared, stateRecording };
 	int m_state, m_want_record;
-	bool m_stream_ecm, m_stream_eit, m_stream_ait, m_stream_sdtbat;
+	bool m_stream_ecm, m_stream_eit, m_stream_ait;
 
 	eDVBServiceEITHandler m_event_handler;
 
@@ -53,18 +48,9 @@ protected:
 
 	virtual void streamStopped() {}
 	virtual void tuneFailed() {}
-	virtual void eventUpdate(int event){}
-	int m_record_no_pids = 0;
+
 	void recordPids(std::set<int> pids_to_record, int timing_pid, int timing_stream_type, iDVBTSRecorder::timing_pid_type timing_pid_type);
 	bool recordCachedPids();
-
-	// Speculative software descrambler - always attached for encrypted channels
-	// Does nothing unless algo=3 is received
-	ePtr<eDVBCSASession> m_csa_session;
-	void setupSpeculativeDescrambler();
-	void cleanupCSASession();
-	bool csa_is_auto() { return eConfigManager::getConfigIntValue("config.misc.softcam_softcsa", 0) == 2; }
-	bool csa_from_whitelist() { return eConfigManager::getConfigBoolValue("config.misc.softcam_use_softcsa", false) == true; }
 };
 
 #endif

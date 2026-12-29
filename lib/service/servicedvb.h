@@ -13,10 +13,6 @@
 class eStaticServiceDVBInformation;
 class eStaticServiceDVBBouquetInformation;
 
-// Forward declarations for software descrambling
-class eDVBCSASession;
-class eDVBSoftDecoder;
-
 class eServiceFactoryDVB: public iServiceHandler
 {
 	DECLARE_REF(eServiceFactoryDVB);
@@ -213,12 +209,6 @@ protected:
 	ePtr<eDVBService> m_dvb_service;
 
 	ePtr<iTSMPEGDecoder> m_decoder;
-
-	// Software descrambling
-	ePtr<eDVBCSASession> m_csa_session;
-	ePtr<eConnection> m_csa_activated_conn;
-	ePtr<eDVBSoftDecoder> m_soft_decoder;
-
 	int m_is_primary;
 	int m_decoder_index;
 	int m_have_video_pid;
@@ -229,7 +219,6 @@ protected:
 	eDVBServicePMTHandler m_service_handler_timeshift;
 	eDVBServiceEITHandler m_event_handler;
 	int m_current_audio_pid;
-	int m_current_video_pid_type;
 
 	eDVBServicePlay(const eServiceReference &ref, eDVBService *service, bool connect_event=true);
 
@@ -257,7 +246,6 @@ protected:
 
 		/* timeshift */
 	ePtr<iDVBTSRecorder> m_record;
-	ePtr<eDVBCSASession> m_timeshift_csa_session;
 	std::set<int> m_pids_active;
 
 	void updateTimeshiftPids();
@@ -322,7 +310,6 @@ protected:
 	void checkSubtitleTiming();
 
 	ePtr<eTimer> m_nownext_timer;
-	bool m_soft_decoder_video_info_valid;  // Track if video info is available from SoftDecoder
 	void updateEpgCacheNowNext();
 
 		/* radiotext */
@@ -334,22 +321,6 @@ protected:
 	void video_event(struct iTSMPEGDecoder::videoEvent);
 
 	virtual ePtr<iTsSource> createTsSource(eServiceReferenceDVB &ref, int packetsize = 188);
-
-	// Software descrambling
-	virtual void setupSpeculativeDescrambling();
-	void onSessionActivated(bool active);
-	void onSoftDecoderReady();
-	void onSoftDecoderAudioPidSelected(int pid);
-	void cleanupSoftwareDescrambling();
-
-	// Aggressive mode: force release of the HW-descrambler slot at service
-	// stop. Workaround for drivers (dm900) that ignore CA_SET_PID(pid, -1).
-	void resetHwDescramblerSlot();
-
-	// Audio cache helper
-	void updateAudioCache(int apid, int apidtype);
-	bool csa_is_auto() { return eConfigManager::getConfigIntValue("config.misc.softcam_softcsa", 0) == 2; }
-	bool csa_from_whitelist() { return eConfigManager::getConfigIntValue("config.misc.softcam_softcsa", 0) == 1 && eConfigManager::getConfigBoolValue("config.misc.softcam_use_softcsa", false); };
 };
 
 class eStaticServiceDVBBouquetInformation: public iStaticServiceInformation

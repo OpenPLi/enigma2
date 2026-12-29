@@ -73,13 +73,6 @@ void eStreamClient::notifier(int what)
 	{
 		rsn->stop();
 		stop();
-		// Free encoder on disconnect
-		if (encoderFd >= 0)
-		{
-			eDebug("[eStreamClient] connection lost: freeing encoder fd=%d", encoderFd);
-			if (eEncoder::getInstance()) eEncoder::getInstance()->freeEncoder(encoderFd);
-			encoderFd = -1;
-		}
 		parent->connectionLost(this);
 		return;
 	}
@@ -295,16 +288,8 @@ void eStreamClient::notifier(int what)
 
 void eStreamClient::stopStream()
 {
-	rsn->stop();
-	// Free encoder BEFORE connectionLost removes us from the list
-	// This ensures the encoder is released even if the destructor is delayed
-	if (encoderFd >= 0)
-	{
-		eDebug("[eStreamClient] stopStream: freeing encoder fd=%d", encoderFd);
-		if (eEncoder::getInstance()) eEncoder::getInstance()->freeEncoder(encoderFd);
-		encoderFd = -1;
-	}
 	ePtr<eStreamClient> ref = this;
+	rsn->stop();
 	parent->connectionLost(this);
 }
 
