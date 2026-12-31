@@ -61,9 +61,13 @@ class SoftcamSetup(Setup):
 
 	def key_blue(self):
 		ppanelFileName = '/etc/ppanels/' + self.softcams.value + '.xml'
-		if "oscam" in self.softcams.value.lower() and os.path.isfile(resolveFilename(SCOPE_PLUGINS, 'Extensions/OscamStatus/plugin.pyc')):
-			from Plugins.Extensions.OscamStatus.plugin import OscamStatus
-			self.session.open(OscamStatus)
+		if "oscam" in self.softcams.value.lower():
+			if os.path.isfile(resolveFilename(SCOPE_PLUGINS, 'Extensions/OscamManager/plugin.pyc')):
+				from Plugins.Extensions.OscamManager.plugin import OscamManager
+				self.session.open(OscamManager)
+			elif os.path.isfile(resolveFilename(SCOPE_PLUGINS, 'Extensions/OscamStatus/plugin.pyc')):
+				from Plugins.Extensions.OscamStatus.plugin import OscamStatus
+				self.session.open(OscamStatus)
 		elif "cccam" in self.softcams.value.lower() and os.path.isfile(resolveFilename(SCOPE_PLUGINS, 'Extensions/CCcamInfo/plugin.pyc')):
 			from Plugins.Extensions.CCcamInfo.plugin import CCcamInfoMain
 			self.session.open(CCcamInfoMain)
