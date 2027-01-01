@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: enigma2\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-21 09:49+0100\n"
-"PO-Revision-Date: 2027-01-01 14:15+0100\n"
+"PO-Revision-Date: 2027-01-01 17:42+0100\n"
 "Last-Translator: Andrej Tobola <andrej.tobola@gmail.com>\n"
 "Language-Team: \n"
 "Language: sk\n"
@@ -52,7 +52,7 @@ msgstr ""
 "Časovač '%s' vypnutý!"
 
 msgid " (+5 volt terrestrial)"
-msgstr " (+5 volt terestriál)"
+msgstr " (+5 V pre terestriálny príjem)"
 
 msgid " (0 - all networks)"
 msgstr " (0 - všetky siete)"
@@ -75,7 +75,7 @@ msgid " (TV)"
 msgstr " (TV)"
 
 msgid " (auto detection)"
-msgstr " (auto detekcia)"
+msgstr " (automatická detekcia)"
 
 msgid " (circular LNB)"
 msgstr " (kruhový LNB)"
@@ -93,7 +93,7 @@ msgid " (lower than any auto)"
 msgstr " (nižšia než akákoľvek autom.)"
 
 msgid " - Unicable/JESS LNBs not found"
-msgstr " - Unicable/JESS LNB nenájdené"
+msgstr " - Zariadenia Unicable/JESS LNB nenájdené"
 
 msgid " - information"
 msgstr " - informácia"
@@ -248,9 +248,9 @@ msgstr "%d ms"
 #, python-format
 msgid "%d pixel wide"
 msgid_plural "%d pixels wide"
-msgstr[0] "%d pixel široké"
-msgstr[1] "%d pixely široké"
-msgstr[2] "%d pixelov široké"
+msgstr[0] "%d pixel na šírku"
+msgstr[1] "%d pixely na šírku"
+msgstr[2] "%d pixelov na šírku"
 
 #, python-format
 msgid "%d sec"
@@ -447,7 +447,7 @@ msgid "100 MB/s"
 msgstr "100 MB/s"
 
 msgid "12V output"
-msgstr "12 V výstup"
+msgstr "Výstup 12 V"
 
 msgid "13 V"
 msgstr "13 V"
@@ -675,10 +675,10 @@ msgid "ARROWRIGHT"
 msgstr "ŠÍPKA VPRAVO"
 
 msgid "ASS file"
-msgstr "ASS súbor"
+msgstr "Súbor ASS"
 
 msgid "ATSC provider"
-msgstr "ATSC poskytovateľ"
+msgstr "Poskytovateľ ATSC"
 
 msgid "AUDIO"
 msgstr "ZVUK"
@@ -747,7 +747,7 @@ msgid "Add bouquet"
 msgstr "Pridať prehľad"
 
 msgid "Add bouquet to parental protection"
-msgstr "Pridať zoznam staníc do rodičovskej kontroly"
+msgstr "Pridať prehľad staníc do rodičovskej ochrany"
 
 msgid "Add directory to playlist"
 msgstr "Pridať zložku do zoznamu skladieb"
@@ -786,7 +786,7 @@ msgid "Add service to favourites"
 msgstr "Pridať stanicu do obľúbených"
 
 msgid "Add services to this bouquet?"
-msgstr "Pridať stanicu do tohto prehľadu?"
+msgstr "Pridať stanice do tohto prehľadu?"
 
 msgid "Add timer"
 msgstr "Pridať časovač"
@@ -825,7 +825,7 @@ msgid "Adjust the color settings so that all the color shades are distinguishabl
 msgstr "Upravte nastavenia farieb tak, aby boli všetky farebné odtiene rozlíšiteľné, ale aby vyzerali čo najsýtejšie. Ak ste s výsledkom spokojní, stlačením tlačidla OK ukončite jemné doladenie videa alebo pomocou číselných tlačidiel vyberte ďalšie testovacie obrazovky."
 
 msgid "Adult Audience, Strong Violence 15+"
-msgstr "Dospelé publikum, silné násilie 15+"
+msgstr "Pre dospelých, výrazné násilie, od 15 rokov"
 
 msgid "Advanced"
 msgstr "Pokročilý"
@@ -903,7 +903,7 @@ msgid "Allocate a number to the physical LNB you are configuring. You will be ab
 msgstr "Prideľte číslo fyzickému LNB, ktorý konfigurujete. Tento LNB budete môcť vybrať znova pre iné družice (napr. motorizované antény), aby ste nemuseli ten istý LNB nastavovať viackrát."
 
 msgid "Allocate unused memory index"
-msgstr "Prideliť nepoužívanú pamäť"
+msgstr "Prideliť nepoužitý index pamäte"
 
 msgid "Allow 10bit"
 msgstr "Povoliť 10bit"
@@ -936,7 +936,7 @@ msgid "Alphabetical under headings"
 msgstr "Abecedne podľa nadpisov"
 
 msgid "Also import at reboot/restart enigma2"
-msgstr "Tiež importovať pri reštarte prijímača / OS"
+msgstr "Importovať aj pri reštarte OS Enigma2"
 
 msgid "Also import from the extension menu"
 msgstr "Importovať aj z ponuky rozšírenia"
@@ -951,7 +951,7 @@ msgid "Alternative"
 msgstr "Alternatívne"
 
 msgid "Alternative URL for images listed on FlashImage"
-msgstr "Alternatívna URL adresa pre softvér zobrazený vo FlashImage"
+msgstr "Alternatívna URL adresa pre obrazy uvedené vo FlashImage"
 
 msgid "Alternative URLs for DVB-T/C or ATSC"
 msgstr "Alternatívne URL pre DVB-T/C alebo ATSC"
@@ -969,7 +969,7 @@ msgid "Always include ECM in recordings"
 msgstr "Vždy zahrnúť ECM do nahrávok"
 
 msgid "Always include ECM messages in recordings. This overrides the individual timer settings globally. It allows recordings to be always decrypted afterwards (sometimes called offline decoding), if supported by your receiver. Default: off."
-msgstr "Do nahrávok vždy zahrnie ECM správy. Toto nastavenie je globálne nadradené individuálnym nastaveniam časovača. Umožňuje, aby sa nahrávky vždy následne dešifrovali (niekedy sa to nazýva offline dekódovanie), ak to prijímač podporuje."
+msgstr "Vždy zahrnúť správy ECM do nahrávok. Toto nastavenie globálne preváži nad individuálnymi nastaveniami časovačov. Ak to prijímač podporuje, umožní nahrávky neskôr dešifrovať (tzv. offline dekódovanie). Predvolené nastavenie: vypnuté."
 
 msgid "American Samoa"
 msgstr "Americká Samoa"
@@ -1093,8 +1093,8 @@ msgid ""
 "Attention - forced loading recovery image!\n"
 "Create an empty STARTUP_RECOVERY file at the root of your HDD/USB drive and hold the Power button for more than 12 seconds for reboot receiver!"
 msgstr ""
-"Pozor – vynútené načítanie obnovy obrazu systému!\n"
-"Vytvorte prázdny súbor STARTUP_RECOVERY v koreňovej zložke disku HDD/USB a podržte tlačidlo napájania dlhšie ako 12 sekúnd pre reštartovanie prijímača!"
+"Pozor – vynútené načítanie obnovovacieho obrazu!\n"
+"V koreňovom priečinku HDD/USB disku vytvorte prázdny súbor STARTUP_RECOVERY a podržte tlačidlo napájania viac ako 12 sekúnd, aby sa prijímač reštartoval!"
 
 msgid "Attention, this is repeated timer!\n"
 msgstr "Pozor, toto je opakovaný časovač!\n"
@@ -1110,14 +1110,14 @@ msgid "Audio"
 msgstr "Zvuk"
 
 msgid "Audio / Video"
-msgstr "Audio / Video"
+msgstr "Zvuk / Obraz"
 
 msgid "Audio PID"
 msgstr "Zvukový PID"
 
 #, python-format
 msgid "Audio PID%s, codec & lang"
-msgstr "Audio PID%s, kodek a jazyk"
+msgstr "Zvukový PID%s, kodek a jazyk"
 
 msgid "Audio Selection Actions"
 msgstr "Akcie pre výber zvuku"
@@ -1144,7 +1144,7 @@ msgid "Audio options..."
 msgstr "Voľby zvuku..."
 
 msgid "Audio plugins"
-msgstr "Audio pluginy"
+msgstr "Zvukové doplnky"
 
 #, python-format
 msgid "Audio track (%s) format"
@@ -1167,7 +1167,7 @@ msgid "Austria"
 msgstr "Rakúsko"
 
 msgid "Authoring mode"
-msgstr "Režim autorizácie"
+msgstr "Režim tvorby DVD"
 
 #. TRANSLATORS: (aspect ratio policy: automatically select the best aspect ratio mode)
 msgid "Auto"
@@ -1177,7 +1177,7 @@ msgid "Auto DiSEqC"
 msgstr "Auto DiSEqC"
 
 msgid "Auto EXIF Orientation rotation/flipping"
-msgstr "Automatická EXIF rotácia orientácie /preklopenie"
+msgstr "Automaticky otočiť alebo preklopiť obraz podľa orientácie EXIF"
 
 msgid "Auto chapter split every ? minutes (0=never)"
 msgstr "Automaticky rozdeľovať kapitoly každých ? minút (0 = nikdy)"
@@ -1211,7 +1211,7 @@ msgid "Autoinstalling Completed"
 msgstr "Autoinštalácia dokončená"
 
 msgid "Autoinstalling please wait for packages being updated"
-msgstr "Automatická inštalácia, prosím čakajte, balíčky sa aktualizujú"
+msgstr "Prebieha automatická inštalácia. Počas aktualizácie balíkov čakajte."
 
 msgid "Automatic"
 msgstr "Automaticky"
@@ -1327,7 +1327,7 @@ msgid "Basic info"
 msgstr "Základné informácie"
 
 msgid "Basque"
-msgstr "Baskicky"
+msgstr "Baskičtina"
 
 msgid "Before sending the command to switch the TV to standby, the receiver can test if a device connected to the TV responds to a network 'ping'. If it does, instead of the 'standby' command the 'sourceinactive' command will be sent to the TV."
 msgstr "Pred odoslaním príkazu na prepnutie televízora do pohotovostného režimu môže prijímač otestovať, či zariadenie pripojené k televízoru reaguje na sieťový príkaz „ping“. Ak áno, namiesto príkazu „standby“ sa do televízora odošle príkaz „sourceinactive“."
@@ -1454,7 +1454,7 @@ msgid "Brazil"
 msgstr "Brazília"
 
 msgid "Brief help information for buttons in your current context."
-msgstr "Stručné informácie o nápovede pre tlačidlá v aktuálnom kontexte."
+msgstr "Stručná nápoveda k tlačidlám v aktuálnom kontexte."
 
 msgid "Brightness"
 msgstr "Jas"
@@ -1470,7 +1470,7 @@ msgid "Buffering %d%%"
 msgstr "Vyrovnávacia pamäť %d%%"
 
 msgid "Build date: "
-msgstr "Dátum buildu: "
+msgstr "Dátum zostavenia: "
 
 msgid "Bulgaria"
 msgstr "Bulharsko"
@@ -1545,11 +1545,11 @@ msgid "Cable"
 msgstr "Kábel"
 
 msgid "Cable Scan"
-msgstr "Prehľadať káblový rozvod"
+msgstr "Vyhľadávanie káblových staníc"
 
 #, python-format
 msgid "Cable scan executable utility not found '%s'!"
-msgstr "Spustiteľný nástroj na vyhľadávanie káblovej TV sa nenašiel '%s'!"
+msgstr "Nenašiel sa spustiteľný nástroj na vyhľadávanie káblových staníc '%s'!"
 
 msgid "Cabo Verde"
 msgstr "Kapverdy"
@@ -1595,9 +1595,9 @@ msgid ""
 "Screens change with left/right buttons or use red, green, blue to toggle.\n"
 "Yellow for returning back to this intro"
 msgstr ""
-"Môže sa použiť na testovanie chybných pixelov na televíznej obrazovke.\n"
+"Túto funkciu možno použiť na testovanie chybných pixelov na obrazovke televízora.\n"
 "\n"
-"Dostupné farebné testovacie obrazovky:\n"
+"Dostupné testovacie obrazovky:\n"
 "\n"
 "červená\n"
 "zelená\n"
@@ -1608,8 +1608,8 @@ msgstr ""
 "purpurová\n"
 "žltá\n"
 "\n"
-"Obrazovky sa prepínajú pomocou tlačidiel vľavo/vpravo alebo pomocou červenej, zelenej a modrej farby.\n"
-"Žltá pre návrat späť do tohto úvodu"
+"Medzi obrazovkami sa prepínate tlačidlami VĽAVO/VPRAVO alebo priamo tlačidlami ČERVENÁ, ZELENÁ a MODRÁ.\n"
+"Stlačením ŽLTÉHO tlačidla sa vrátite na túto úvodnú obrazovku."
 
 msgid "Can only find a network drive to store the backup this means after the flash the autorestore will not work. Alternativaly you can mount the network drive after the flash and perform a manufacurer reset to autorestore"
 msgstr "Na uloženie zálohy sa našiel iba sieťový disk, čo znamená, že automatické obnovenie po aktualizácii systému nebude fungovať. Prípadne môžete sieťový disk pripojiť po aktualizácii a vykonať obnovenie výrobných nastavení na spustenie automatického obnovenia."
@@ -1633,13 +1633,13 @@ msgid "Cancel any changes to the currently active skin and exit all menus"
 msgstr "Zrušiť všetky zmeny aktívneho vzhľadu a ukončiť všetky ponuky"
 
 msgid "Cancel any text changes and exit"
-msgstr "Zrušiť všetky textové zmeny a odísť"
+msgstr "Zrušiť všetky zmeny textu a ukončiť"
 
 msgid "Cancel execution?"
 msgstr "Zrušiť vykonávanie?"
 
 msgid "Cancelled upon user request"
-msgstr "Zrušené na žiadosť užívateľa"
+msgstr "Zrušené na žiadosť používateľa"
 
 msgid "Cannot delete downloaded image"
 msgstr "Nie je možné zmazať stiahnutú verziu systému"
@@ -1651,7 +1651,7 @@ msgid "Cannot find any signal ..., aborting !"
 msgstr "Nemožno nájsť žiadny signál ..., prerušujem!"
 
 msgid "Cannot find images - please try later or select an alternate image"
-msgstr "Nie je možné nájsť verziu systému – skúste to neskôr alebo vyberte alternatívny obraz"
+msgstr "Nepodarilo sa nájsť obrazy systému. Skúste to neskôr alebo vyberte iný obraz."
 
 msgid "Cannot move files on a different disk or system to the trash can"
 msgstr "Nie je možné presunúť súbory na inom disku alebo v inom systéme do koša"
@@ -1672,7 +1672,7 @@ msgid "Cascade PiP"
 msgstr "Kaskádové PiP"
 
 msgid "Cayman Islands"
-msgstr "Kaymanské ostrovy"
+msgstr "Kajmanské ostrovy"
 
 msgid "Center DVB subtitles"
 msgstr "Centrovať DVB titulky"
@@ -1848,7 +1848,7 @@ msgid "Choose whether AC3 sound tracks should be transcoded."
 msgstr "Vyberte, či sa majú prekódovať zvukové stopy AC3."
 
 msgid "Choose whether WMA Pro sound tracks should be downmixed."
-msgstr "Vyberte, či sa majú zmixovať zvukové stopy WMA Pro."
+msgstr "Vyberte, či sa majú zvukové stopy WMA Pro zmiešať do menšieho počtu kanálov."
 
 msgid "Choose whether multi channel DTS-HD(HR/MA) sound tracks should be downmixed or transcoded."
 msgstr "Vyberte, či sa majú viackanálové zvukové stopy DTS-HD (HR/MA) zmixovať alebo prekódovať."
@@ -1902,7 +1902,7 @@ msgid "Clear playlist"
 msgstr "Vymazať zoznam prehrávania"
 
 msgid "Client is streaming from this box!"
-msgstr "Z tohoto prijímača streamuje klient!"
+msgstr "Klient streamuje z tohto prijímača!"
 
 msgid "Clone TV screen to LCD"
 msgstr "Klonovanie TV obrazovky na LCD"
@@ -1923,13 +1923,13 @@ msgid "Cocos (Keeling) Islands"
 msgstr "Kokosové ostrovy"
 
 msgid "Code R. LP-HP & Guard Int."
-msgstr "Rýchlosť R. LP-HP a Guard Int."
+msgstr "Kódový pomer LP/HP a ochranný interval"
 
 msgid "Code rate HP"
-msgstr "Rýchlosť HP"
+msgstr "Kódový pomer HP"
 
 msgid "Code rate LP"
-msgstr "Rýchlosť LP"
+msgstr "Kódový pomer LP"
 
 #, python-format
 msgid "Codec & lang%s"
@@ -1969,10 +1969,10 @@ msgid "Command order"
 msgstr "Poradie príkazov"
 
 msgid "Command the TV to switch to the correct HDMI input when zap timers activate."
-msgstr "Prikázať TV prepnúť na správny HDMI vstup, pokiaľ sa aktivuje časovač zapnutia."
+msgstr "Pri aktivácii časovača prepnutia stanice prikážte televízoru prepnúť na správny HDMI vstup."
 
 msgid "Commit info"
-msgstr "Vykonané info"
+msgstr "Informácie o commite"
 
 msgid "Common Interface"
 msgstr "Common Interface modul"
@@ -1990,7 +1990,7 @@ msgid "Complete"
 msgstr "Kompletné"
 
 msgid "Complex (allows mixing audio tracks and aspects)"
-msgstr "Komplexné (umožňuje miešanie rôznych zvukových a obrazových formátov)"
+msgstr "Komplexný (umožňuje kombinovať zvukové stopy a pomery strán)"
 
 msgid "Composition of the recording filenames"
 msgstr "Zloženie názvu súborov nahrávok"
@@ -2039,7 +2039,7 @@ msgid "Configure for how long the infobar will remain visible after activation."
 msgstr "Nastavte, ako dlho bude infobar viditeľný po aktivácii."
 
 msgid "Configure how long finished events should remain visible in the EPG. Useful when you need information about an event which has just finished, or has been delayed (or for plugins that support catchup)."
-msgstr "Nastavte, ako dlho majú byť dokončené udalosti viditeľné v EPG. Je to užitočné, ak potrebujete informácie o udalosti, ktorá práve skončila alebo bola odložená (alebo pre doplnky, ktoré podporujú dobiehanie)."
+msgstr "Nastavte, ako dlho majú v EPG zostať viditeľné už skončené relácie. Hodí sa to, keď potrebujete informácie o relácii, ktorá sa práve skončila alebo bola oneskorená, prípadne pre doplnky podporujúce spätné prehrávanie."
 
 msgid "Configure how many channels are shown in the selection list."
 msgstr "Konfigurácia počtu kanálov zobrazených v zozname staníc."
@@ -2057,7 +2057,7 @@ msgid "Configure if and how long the latest service in Picture in Picture mode w
 msgstr "Nastavenie, či a ako dlho sa bude pamätať posledná stanica v režime Obraz v obraze (PiP)."
 
 msgid "Configure if and how service type icons will be shown in the channel selection list (left alignment only available in single line mode)."
-msgstr "Konfigurácia, či a ako sa budú zobrazovať ikony typu služby v zozname výberu kanálov (zarovnanie vľavo je k dispozícii len v režime jedného riadku)."
+msgstr "Nastavte, či a ako sa majú v zozname staníc zobrazovať ikony typu stanice (zarovnanie vľavo je dostupné iba v jednoriadkovom režime)."
 
 msgid "Configure if and how the record indicator will be shown in the channel selection list (left alignment only available in single line mode)."
 msgstr "Konfigurácia, či a ako sa bude zobrazovať indikátor nahrávania v zozname výberu kanálov (zarovnanie doľava je k dispozícii len v režime jedného riadku)."
@@ -2069,7 +2069,7 @@ msgid "Configure if behind the subtitles a background is shown."
 msgstr "Nastaviť, či sa má za titulkami zobraziť pozadie."
 
 msgid "Configure if service picons will be shown in display (when supported by the skin)."
-msgstr "Nastavenie zobrazovania servisných piconov na obrazovke (ak je podporované vzhľadom)."
+msgstr "Nastavte, či sa majú na displeji zobrazovať picony staníc (ak to vzhľad podporuje)."
 
 msgid "Configure if service picons will be shown in the channel selection list."
 msgstr "Nastaviť, či sa majú zobrazovať picony v zozname staníc."
@@ -2078,7 +2078,7 @@ msgid "Configure if the HDMI EDID checking should be bypassed as this might solv
 msgstr "Nastavenie vynechania kontroly HDMI EDID, ktorá môže vyriešiť problémy s niektorými TV."
 
 msgid "Configure if the subtitle should switch between normal, italic, bold and bolditalic"
-msgstr "Nastaviť, či sa majú titulky automaticky prepínať medzi normálnym fontom, kurzívou a tučnou kurzívou"
+msgstr "Nastavte, či sa má štýl titulkov prepínať medzi normálnym písmom, kurzívou, tučným písmom a tučnou kurzívou."
 
 msgid "Configure interface"
 msgstr "Konfigurácia rozhrania"
@@ -2144,13 +2144,13 @@ msgid "Configure the duration in minutes for the sleeptimer. Select this entry a
 msgstr "Konfigurácia dĺžky trvania časovača spánku v minútach. Vyberte túto položku a stlačením modrého tlačidla spustite/obnovte časovač spánku alebo žltým tlačidlom zastavte aktívny časovač spánku."
 
 msgid "Configure the duration when the receiver should go to shut down in case the receiver is in standby mode."
-msgstr "Konfigurovať interval po akom sa ma prijímač vypnúť, v prípade, že sa nachádza v standby režime."
+msgstr "Nastavte, po akom čase sa má prijímač vypnúť, ak je v pohotovostnom režime."
 
 msgid "Configure the first audio language (highest priority)."
-msgstr "Nastavenie primárnej jazykovej audio stopy (najvyššia priorita)."
+msgstr "Nastavte prvý jazyk zvuku (najvyššia priorita)."
 
 msgid "Configure the first subtitle language (highest priority)."
-msgstr "Nastavenie primárnej jazykovej stopy titulkov (najvyššia priorita)."
+msgstr "Nastavte prvý jazyk titulkov (najvyššia priorita)."
 
 msgid "Configure the font size of the subtitles."
 msgstr "Nastavenie veľkosti titulkov."
@@ -2180,7 +2180,7 @@ msgid "Configure the hard disk drive to go to standby after the specified idle t
 msgstr "Doba nečinnosti, po ktorej sa prepne jednotka pevného disku do úsporného režimu."
 
 msgid "Configure the horizontal alignment of the subtitles."
-msgstr "Nastavenie horizontálnej pozície titulkov."
+msgstr "Nastavte vodorovné zarovnanie titulkov."
 
 msgid "Configure the initial fast forward speed. When you press the fast forward button, winding will start at this speed."
 msgstr "Nastaviť počiatočnú rýchlosť prevíjania vpred. Keď stlačíte tlačidlo prevíjania, prevíjanie začne touto rýchlosťou."
@@ -2195,7 +2195,7 @@ msgid "Configure the longitude of your location."
 msgstr "Konfigurácia zemepisnej dĺžky vašej polohy."
 
 msgid "Configure the minimum amount of disk space to be available for recordings. When the amount of space drops below this value, deleted items will be removed from the trash can."
-msgstr "Nastaviť minimálne množstvo miesta na disku k dispozícii pre nahrávky. Ak množstvo miesta klesne pod túto hodnotu, odstránené položky budú odstránené z koša."
+msgstr "Nastavte minimálne voľné miesto na disku vyhradené pre nahrávky. Keď voľné miesto klesne pod túto hodnotu, položky v koši sa odstránia."
 
 msgid "Configure the nameserver (DNS)."
 msgstr "Nastavte DNS server."
@@ -2252,7 +2252,7 @@ msgid "Configure the slow motion speeds."
 msgstr "Nastaviť rýchlosť spomalene."
 
 msgid "Configure the source of the frontend data as shown on the infobars. 'Settings' is as stored on the settings. 'Tuner' is as reported by the tuner."
-msgstr "Konfigurovať zdroj údajov frontendu, ako sú zobrazované na informačných paneloch. \"Nastavenie\" - ako uložená v nastaveniach. \"Tuner\" - podľa údajov z tunera."
+msgstr "Nastavte zdroj údajov frontendu zobrazovaných v informačných lištách. Možnosť „Nastavenia“ používa údaje uložené v konfigurácii; možnosť „Tuner“ používa údaje hlásené tunerom."
 
 msgid "Configure the speed of the background deletion process. Lower speed will consume less hard disk drive performance."
 msgstr "Nastaviť rýchlosť procesu mazania na pozadí. Nižšia rýchlosť zaberie menej z výkonu pevného disku."
@@ -2288,7 +2288,7 @@ msgid "Configure the video output mode (or resolution)."
 msgstr "Nastavenie režimu video výstupu (alebo rozlíšenie)."
 
 msgid "Configure the way in which the receiver changes channels."
-msgstr "Definícia režimu prepínania kanálov."
+msgstr "Nastavte spôsob prepínania staníc na prijímači."
 
 msgid "Configure this tuner using simple or advanced options, or loop it through to another tuner, or copy a configuration from another tuner, or disable it."
 msgstr "Tento tuner môžete nastaviť pomocou jednoduchých alebo rozšírených možností, zapojiť ho do slučky s iným tunerom, skopírovať konfiguráciu z iného tunera alebo ho vypnúť."
@@ -2372,13 +2372,13 @@ msgid "Connected to"
 msgstr "Pripojené k"
 
 msgid "Connected transcoding, limit - no PiP!"
-msgstr "Pripojený transcoding, limit - bez PiP!"
+msgstr "Prebieha transkódovanie streamu; dosiahnutý limit, PiP nie je dostupné!"
 
 msgid "Console"
 msgstr "Konzola"
 
 msgid "Constellation & FFT mode"
-msgstr "Zoskupenie a FFT mód"
+msgstr "Konštelácia a režim FFT"
 
 msgid "Consult your SCR device spec sheet for this information."
 msgstr "Pre informácie o SCR zariadení si preštudujte jeho špecifikáciu."
@@ -2399,7 +2399,7 @@ msgid "Continue playing"
 msgstr "Pokračovať v prehrávaní"
 
 msgid "Continuous play (loop)"
-msgstr "Časová slučka (loop)"
+msgstr "Nepretržité prehrávanie (slučka)"
 
 msgid "Contrast"
 msgstr "Kontrast"
@@ -2417,19 +2417,19 @@ msgid "Correct invalid EPG data"
 msgstr "Opraviť neplatné údaje EPG"
 
 msgid "Costa Rica"
-msgstr "Costa Rica"
+msgstr "Kostarika"
 
 msgid "Cote d'Ivoire"
 msgstr "Pobrežie slonoviny"
 
 msgid "Could not find installed channel list."
-msgstr "Zoznam staníc nenájdený."
+msgstr "Nainštalovaný zoznam staníc sa nenašiel."
 
 msgid "Could not find suitable media - Please remove some downloaded images or insert a media (e.g. USB stick) with sufficiant free space and try again!"
-msgstr "Nebolo možné nájsť vhodné médium - odstráňte prosím stiahnuté obrazy systému, alebo vložte disk (napr. USB kľúč) s dostatkom voľného miesta a skúste to znovu!"
+msgstr "Nenašlo sa vhodné médium. Odstráňte niektoré stiahnuté obrazy systému alebo vložte médium (napríklad USB kľúč) s dostatkom voľného miesta a skúste to znova."
 
 msgid "Could not load medium! No disc inserted?"
-msgstr "Nemôžem použiť médium. Je vložený disk?"
+msgstr "Médium sa nepodarilo načítať. Nie je vložený disk?"
 
 msgid "Could not open Picture in Picture"
 msgstr "Nedá sa otvoriť Obraz v obraze"
@@ -2530,7 +2530,7 @@ msgid "Current value: "
 msgstr "Aktuálna hodnota: "
 
 msgid "Currently the commit log cannot be retrieved - please try later again."
-msgstr "V súčasnosti nie je možné načítať zoznam zmien - skúste to prosím neskôr."
+msgstr "Momentálne sa nedá načítať záznam zmien. Skúste to znova neskôr."
 
 msgid "Custom skip time for '1'/'3' buttons"
 msgstr "Vlastný časový interval skoku pre tlačidlá '1'/'3'"
@@ -2545,7 +2545,7 @@ msgid "Customize"
 msgstr "Prispôsobenie"
 
 msgid "Customize OpenWebIF settings for fallback receiver"
-msgstr "Prispôsobiť OpenWebIF nastavenia pre záložný prijímač"
+msgstr "Upraviť nastavenia OpenWebIF pre záložný prijímač"
 
 msgid "Customize channel list cursor behavior"
 msgstr "Prispôsobenie správania kurzoru v zozname staníc"
@@ -2557,7 +2557,7 @@ msgid "Cut List Editor Actions"
 msgstr "Akcie editora zoznamu strihov"
 
 msgid "Cutlist Seek Actions"
-msgstr "Akcie vyhľadávania v zozname strihov"
+msgstr "Akcie posunu v zozname strihov"
 
 msgid "Cutlist editor"
 msgstr "Editor strihov"
@@ -2680,10 +2680,10 @@ msgid "Deactivate iCAM descrambling"
 msgstr "Deaktivovať iCAM dekódovanie"
 
 msgid "Debug"
-msgstr "Ladiť"
+msgstr "Ladenie"
 
 msgid "Debug to file"
-msgstr "Ladiť do súboru"
+msgstr "Zapisovať ladiace informácie do súboru"
 
 msgid "Decoder release strategy"
 msgstr "Spôsob uvoľnenia dekodéra"
@@ -2698,13 +2698,13 @@ msgid "Deep Standby LED"
 msgstr "LED pri vypnutom prijímači"
 
 msgid "Deep standby"
-msgstr "Vypnúť"
+msgstr "Úplné vypnutie"
 
 msgid "Default"
 msgstr "Predvolené"
 
 msgid "Default Services Scanner"
-msgstr "Vyhľadávanie predvolených služieb"
+msgstr "Vyhľadávanie predvolených staníc"
 
 #, python-format
 msgid "Default duration: %d mins"
@@ -2724,13 +2724,13 @@ msgid "Default: '%s'."
 msgstr "Predvolené '%s'."
 
 msgid "Define additional delay in milliseconds before start of http(s) streams, e.g. to connect a remote tuner, you use a complex system of DiSEqC."
-msgstr "Definovať dodatočné oneskorenie v milisekundách pred spustením http(s) streamov, napr. na pripojenie vzdialeného tunera používate komplexný systém DiSEqC."
+msgstr "Určite dodatočné oneskorenie v milisekundách pred spustením streamov HTTP(S). Môže sa hodiť napríklad pri pripájaní vzdialeného tunera cez zložitý DiSEqC systém."
 
 msgid "Define the location of the EPG Cache file."
-msgstr "Definícia umiestnenia dočasného súboru EPG."
+msgstr "Nastavte umiestnenie súboru vyrovnávacej pamäte EPG."
 
 msgid "Delay after change voltage before switch command"
-msgstr "Oneskorenie po zmene napätia pred príkazom prepnúť"
+msgstr "Oneskorenie po zmene napätia pred príkazom na prepnutie"
 
 msgid "Delay after continuous tone disable before diseqc"
 msgstr "Oneskorenie po vypnutí neprerušovaného tónu pred diseqc"
@@ -2742,10 +2742,10 @@ msgid "Delay after diseqc reset command"
 msgstr "Oneskorenie po diseqc príkaze reset"
 
 msgid "Delay after enable voltage before motor command"
-msgstr "Oneskorenie po povolení napájania pred príkazom motor"
+msgstr "Oneskorenie po zapnutí napájania pred príkazom na pohyb motora"
 
 msgid "Delay after enable voltage before switch command"
-msgstr "Oneskorenie po povolení napájania pred príkazom prepnúť"
+msgstr "Oneskorenie po zapnutí napájania pred príkazom na prepnutie"
 
 msgid "Delay after final continuous tone change"
 msgstr "Oneskorenie po zmene neprerušovaného tónu"
@@ -2769,13 +2769,13 @@ msgid "Delay after voltage change before motor command"
 msgstr "Oneskorenie po zmene napätia pred príkazom motor"
 
 msgid "Delay before key repeat starts:"
-msgstr "Oneskorenie pred opakovaním sekvencie stlačeného tlačidla:"
+msgstr "Oneskorenie pred začiatkom opakovania stlačeného tlačidla:"
 
 msgid "Delay before sequence repeat"
 msgstr "Oneskorenie pred opakovaním sekvencie"
 
 msgid "Delay between CEC commands when sending a series of commands. Some devices require this delay for correct functioning, usually between 50-150ms."
-msgstr "Oneskorenie medzi jednotlivými CEC príkazmi v prípade poslania viacerých príkazov po sebe."
+msgstr "Oneskorenie medzi CEC príkazmi pri odosielaní viacerých príkazov za sebou. Niektoré zariadenia ho potrebujú na správne fungovanie; zvyčajne stačí 50 až 150 ms."
 
 msgid "Delay between diseqc commands"
 msgstr "Oneskorenie medzi príkazmi DiSEqC"
@@ -2884,7 +2884,7 @@ msgstr "Cieľ záložného vzdialeného prijímača pre DVB-T"
 
 #, python-format
 msgid "Detect box%s via network"
-msgstr "Zistiť box%s prostredníctvom siete"
+msgstr "Nájsť prijímač%s v sieti"
 
 msgid "Detect other boxes before standby"
 msgstr "Zistiť iné prijímače pred pohotovostným režimom"
@@ -2893,7 +2893,7 @@ msgid "Detected NIMs:"
 msgstr "Zistené tunery:"
 
 msgid "Detected storage devices:"
-msgstr "Zistený pevný disk:"
+msgstr "Zistené úložné zariadenia:"
 
 msgid "Device name:"
 msgstr "Názov zariadenia:"
@@ -2956,7 +2956,7 @@ msgid "Directory contains %(file)s and %(subdir)s."
 msgstr "Zložka obsahuje %(file)s a %(subdir)s."
 
 msgid "Disable"
-msgstr "Vypnuté"
+msgstr "Zakázať"
 
 msgid "Disable FCC during recordings"
 msgstr "Počas nahrávania vypnúť FCC"
@@ -2974,7 +2974,7 @@ msgid "Disable iCAM descrambling(Off), enable iCAM decryption by whitelist(White
 msgstr "Zakázať iCAM dekódovanie (Vypnúť), povoliť iCAM dekódovanie podľa zoznamu povolených (Whitelist) alebo použiť automatickú detekciu iCAM dekódovania (Auto)."
 
 msgid "Disable move mode"
-msgstr "Zrušiť presun"
+msgstr "Ukončiť režim presúvania"
 
 msgid "Disable operator profiles"
 msgstr "Zakázať profily operátorov"
@@ -3052,7 +3052,7 @@ msgid "Do not record"
 msgstr "Nenahrávať"
 
 msgid "Do not show file extensions for registered multimedia files."
-msgstr "Nezobraziť prípony súboru známych multimediálnych súborov."
+msgstr "Nezobrazovať prípony súborov priradených multimediálnych typov."
 
 msgid "Do nothing"
 msgstr "Žiadna akcia"
@@ -3312,7 +3312,7 @@ msgid "EXIT"
 msgstr "EXIT"
 
 msgid "East"
-msgstr "Východne"
+msgstr "Východ"
 
 msgid "East limit set"
 msgstr "Východný limit nastavený"
@@ -3372,10 +3372,10 @@ msgid "Enable"
 msgstr "Zapnúť"
 
 msgid "Enable 'neutrino' style channel select controlling"
-msgstr "Povolenie výberu stanice v štýle „neutríno\""
+msgstr "Povoliť výber staníc v štýle Neutrino"
 
 msgid "Enable 'neutrino' style zap controlling"
-msgstr "Povolenie ovládania v štýle „neutrino\""
+msgstr "Povoliť prepínanie staníc v štýle Neutrino"
 
 msgid "Enable 5V for active antenna"
 msgstr "Zapnúť 5 V pre aktívnu anténu"
@@ -3457,7 +3457,7 @@ msgid "Enable power off timer"
 msgstr "Povoliť časovač vypnutia"
 
 msgid "Enable remote enigma2 receiver to be tried to tune into services that cannot be tuned into locally (e.g. tuner is occupied or service type is unavailable on the local tuner. Specify complete URL including http:// and port number (normally ...:8001), e.g. http://second_box:8001."
-msgstr "Povolenie vzdialenému Enigma2 prijímaču pokúsiť sa naladiť stanice, ktoré nie je možné naladiť lokálne (napr. tuner je zaneprázdnený alebo typ stanice nie je k dispozícii). Zadajte úplnú adresu URL, vrátane http:// a číslo portu (obvykle ...: 8001 ), napríklad http://druhy_box: 8001."
+msgstr "Povoliť vzdialenému prijímaču Enigma2 pokúsiť sa naladiť stanice, ktoré nemožno naladiť lokálne (napr. keď je tuner obsadený alebo daný typ stanice nie je podporovaný lokálnym tunerom). Zadajte úplnú URL adresu vrátane http:// a čísla portu (zvyčajne ...:8001), napr. http://druhy_box:8001."
 
 msgid "Enable setting a time interval for filtering events in SingleEPG using the 'Stop' button."
 msgstr "Povoliť nastavenie časového intervalu pre filtrovanie udalostí v SingleEPG pomocou tlačidla „Stop“."
@@ -3484,7 +3484,7 @@ msgid "Enable wakeup timer"
 msgstr "Povoliť časovač prebudenia prijímača"
 
 msgid "Enable zapping with CH+/-, B+/-, P+/-"
-msgstr "Povoliť prepínanie pomcou tlačidiel CH+/-, B+/-, P+/-"
+msgstr "Povoliť prepínanie staníc tlačidlami CH+/-, B+/-, P+/-"
 
 msgid "Enabled"
 msgstr "Povolené"
@@ -3582,7 +3582,7 @@ msgid "Enter the frequency step size for the tuner to use when searching for cab
 msgstr "Zadajte veľkosť frekvenčného kroku, ktorú má tuner používať pri vyhľadávaní káblových multiplexov. Ďalšie informácie nájdete v dokumentácii svojho káblového operátora."
 
 msgid "Enter the number stored in the positioner that corresponds to this satellite."
-msgstr "Vložte číslo uložené v pozicionéri, ktoré korešponduje s týmto satelitom."
+msgstr "Zadajte číslo uložené v pozicionéri, ktoré zodpovedá tomuto satelitu."
 
 msgid "Enter the service PIN"
 msgstr "Zadajte PIN stanice"
@@ -3591,16 +3591,16 @@ msgid "Enter valid ONID/TSID"
 msgstr "Vložte platné ONID/TSID"
 
 msgid "Enter your current latitude. This is the number of degrees you are from the equator as a decimal."
-msgstr "Vložte aktuálnu zemepisnú šírku (latitude). Je to počet stupňov (desatinné číslo), ktoré ste od rovníka."
+msgstr "Zadajte svoju aktuálnu zemepisnú šírku. Ide o počet stupňov od rovníka vyjadrený desatinným číslom."
 
 msgid "Enter your current longitude. This is the number of degrees you are from zero meridian as a decimal."
 msgstr "Vložte aktuálnu zemepisnú dĺžku (longitude). Je to počet stupňov (desatinné číslo), ktoré ste od nultého poludníka."
 
 msgid "Enter your high band local oscillator frequency. For more information consult the spec sheet of your LNB."
-msgstr "Vložte miestnu frekvenciu oscilátora vysokého pásma (high band). Pre viac informácií si preštudujte špecifikáciu LNB."
+msgstr "Zadajte frekvenciu lokálneho oscilátora pre vysoké pásmo. Ďalšie informácie nájdete v technickom liste LNB."
 
 msgid "Enter your low band local oscillator frequency. For more information consult the spec sheet of your LNB."
-msgstr "Vložte miestnu frekvenciu oscilátora nízkeho pásma (low band). Pre viac informácií si preštudujte špecifikáciu LNB."
+msgstr "Zadajte frekvenciu lokálneho oscilátora pre nízke pásmo. Ďalšie informácie nájdete v technickom liste LNB."
 
 msgid "Equal to"
 msgstr "Rovná sa"
@@ -3696,7 +3696,7 @@ msgid "Event View EPG Actions"
 msgstr "Akcie zobrazenia EPG udalosti"
 
 msgid "Event font size (relative to skin size)"
-msgstr "Veľkosť písma programu (v pomere k veľkosti vzhľadu)"
+msgstr "Veľkosť písma udalosti (v pomere k veľkosti vzhľadu)"
 
 msgid "Event name first"
 msgstr "Názov udalosti na začiatku"
@@ -3903,9 +3903,9 @@ msgid ""
 "\n"
 "Do you really want to proceed?"
 msgstr ""
-"Továrenské nastavenia obnovia prijímač do predvolenej konfigurácie. Všetky používateľské údaje vrátane nastavení systému, konfigurácie tunera, prehľady staníc, služby a doplnky budú VYMAZANÉ. Nahrávky a ostatné súbory uložené na pevnom disku a USB médiách zostanú nedotknuté. Po dokončení sa systém automaticky reštartuje!\n"
+"Továrenské nastavenia obnovia predvolenú konfiguráciu prijímača. Všetky používateľské údaje vrátane systémových nastavení, konfigurácie tunera, prehľadov, staníc a doplnkov sa VYMAŽÚ. Nahrávky a ostatné súbory uložené na pevnom disku a USB médiách zostanú zachované. Po dokončení sa systém automaticky reštartuje!\n"
 "\n"
-"Ste si istý, že chcete pokračovať?"
+"Naozaj chcete pokračovať?"
 
 msgid "Failed"
 msgstr "Zlyhalo"
@@ -3947,7 +3947,7 @@ msgid "Fallback remote receiver for DVB-T"
 msgstr "Záložný vzdialený prijímač pre DVB-T"
 
 msgid "Fallback remote receiver setup"
-msgstr "Záložný vzdialený prijímač"
+msgstr "Nastavenie záložného vzdialeného prijímača"
 
 msgid "Fallback tuner setup"
 msgstr "Nastavenie záložného tunera"
@@ -4102,7 +4102,7 @@ msgid "Force power off (even when not in standby)"
 msgstr "Vynútiť vypnutie (aj keď nie je v pohotovostnom režime)"
 
 msgid "Force zap to recording service in standby"
-msgstr "Vynútiť zapnutie pre nahrávanie v pohotovostnom režime"
+msgstr "Vynútiť prepnutie na nahrávanú stanicu v pohotovostnom režime"
 
 msgid "Forces deep standby, even when not in standby mode. Scheduled recordings remain unaffected."
 msgstr "Vynúti vypnutie prijímača, aj keď nie je v pohotovostnom režime. Naplánované nahrávania zostávajú nedotknuté."
@@ -4176,7 +4176,7 @@ msgid "Full screen"
 msgstr "Na celú obrazovku"
 
 msgid "Full transparency"
-msgstr "Priehľadné"
+msgstr "Úplná priehľadnosť"
 
 msgid "Full view resolution"
 msgstr "Celoobrazovkové rozlíšenie"
@@ -4203,7 +4203,7 @@ msgid "GB"
 msgstr "GB"
 
 msgid "GMEPG Select Actions"
-msgstr "Vybrané akcie GMEPG"
+msgstr "Akcie výberu GMEPG"
 
 msgid "GREEN"
 msgstr "ZELENÉ"
@@ -4273,7 +4273,7 @@ msgid "Go to first movie or last item"
 msgstr "Prejsť na prvý film alebo na poslednú položku"
 
 msgid "Go to first movie or top of list"
-msgstr "Prejsť na prvý film alebo na prvú položku"
+msgstr "Prejsť na prvú stanicu alebo na začiatok zoznamu"
 
 msgid "Go to first service"
 msgstr "Prejsť na prvú stanicu"
@@ -4312,7 +4312,7 @@ msgid "Goto down service"
 msgstr "Prejsť na nižšiu stanicu"
 
 msgid "Goto index position"
-msgstr "Prejsť na východziu pozíciu"
+msgstr "Prejsť na východiskovú pozíciu"
 
 msgid "Goto next day of events"
 msgstr "Prejsť na ďalší deň udalostí"
@@ -4330,7 +4330,7 @@ msgid "Goto previous page of events"
 msgstr "Ísť na predchádzajúcu stranu udalostí"
 
 msgid "Goto primetime / now"
-msgstr "Prejsť na hlavný vysielací čas"
+msgstr "Prejsť na hlavný vysielací čas / teraz"
 
 msgid "Goto specific date/time"
 msgstr "Prejsť na konkrétny dátum/čas"
@@ -4342,7 +4342,7 @@ msgid "Goto:"
 msgstr "Prejsť na:"
 
 msgid "GotoX calibration"
-msgstr "Kalibrácia Otočiť na X"
+msgstr "Kalibrácia GotoX"
 
 msgid "GraphMultiEpg Settings"
 msgstr "Nastavenie grafického multi EPG"
@@ -4492,7 +4492,7 @@ msgid "Help Screen"
 msgstr "Obrazovka nápovedy"
 
 msgid "Helps setting up your antenna"
-msgstr "Pomáha nastaviť Vašu parabolu"
+msgstr "Pomáha nastaviť vašu anténu"
 
 msgid "Hidden network"
 msgstr "Skrytá sieť"
@@ -4645,10 +4645,10 @@ msgid "If disabled, underline characters in file and directory names are not sho
 msgstr "Ak je zakázané, podčiarknuté znaky v zozname súborov a zložiek nie sú zobrazené a sú nahradené medzerami."
 
 msgid "If enabled, a log will be kept of CEC protocol traffic ('hdmicec.log')"
-msgstr "Ak je povolené, log výpis bude súčasťou CEC protokolu ('hdmicec.log')"
+msgstr "Ak je táto možnosť povolená, komunikácia CEC protokolu sa bude zaznamenávať do súboru 'hdmicec.log'."
 
 msgid "If enabled, bookmarks will be updated with the new location when you move or copy a recording."
-msgstr "Ak je povolené, záložky budú aktualizované v novom umiestnení keď presuniete alebo skopírujete nahrávku."
+msgstr "Ak je táto možnosť povolená, po presunutí alebo skopírovaní nahrávky sa záložky aktualizujú na nové umiestnenie."
 
 msgid "If enabled, display shows 12 chars instead 8, but in latin-1/translit only."
 msgstr "Ak je povolené, displej zobrazí 12 znakov namiesto 8, ale iba v režime latin-1/translit."
@@ -4660,28 +4660,28 @@ msgid "If is enabled and movie playback is finished, then after return to moviel
 msgstr "Ak je povolené a film skončí, po návrate do zoznamu filmov sa automaticky nespustí posledná zvolená stanica."
 
 msgid "If set as 'Yes', then audiofiles are played in 'list mode' only, instead in full screen player."
-msgstr "Ak je nastavené na 'Áno', zvukové súbory budú prehrávané iba vo 'Formáte zobrazenia zoznamu' namiesto režimu celej obrazovky."
+msgstr "Ak je nastavené 'Áno', zvukové súbory sa budú prehrávať iba v režime zoznamu, nie v prehrávači na celú obrazovku."
 
 msgid "If set to 'yes' signal values (SNR, etc) will be calculated from API V3. This is an old API version that has now been superseded."
 msgstr "Ak je nastavené na 'áno', hodnoty signálu (SNR, atď) budú vypočítané z API v3. Toto je stará API verzia, ktorá je už nahradená novšou."
 
 msgid "If set to 'yes' the same commands will be sent to the TV for deep standby events, as are sent during regular standby events."
-msgstr "Ak je nastavené na 'Áno', rovnaké príkazy budú odoslané do TV aj v režime udalostí vypnutého prijímača, ako sú odosielané aj počas bežných udalostí pohotovostného režimu."
+msgstr "Ak je nastavené 'Áno', pri prechode do režimu vypnutia sa televízoru odošlú rovnaké príkazy ako pri bežnom pohotovostnom režime."
 
 msgid "If set to 'yes', allows you to use timeshift with alternative audio plugins."
 msgstr "Ak je nastavené na „áno“, umožňuje vám použiť časový posun s alternatívnymi zvukovými doplnkami."
 
 msgid "If the box is supposed to enter deep standby e.g. monday night at 1 AM, it actually is already tuesday. To enable this anyway, differing next day start time can be specified here."
-msgstr "Ak má prijímač prejsť do vypnutého režimu, napr. v pondelok v noci o 01:00, v skutočnosti je už utorok. Aby ste to predsa len povolili, môžete tu zadať iný čas začiatku nasledujúceho dňa."
+msgstr "Ak má prijímač prejsť do režimu vypnutia, napr. v pondelok v noci o 01:00, v skutočnosti je už utorok. Aby ste to predsa len povolili, môžete tu zadať iný čas začiatku nasledujúceho dňa."
 
 msgid "If using multiple uncommitted switches the DiSEqC commands must be sent multiple times. Set to the number of uncommitted switches in the chain minus one."
 msgstr "Ak používate viacero uncommitted prepínačov, DiSEqC príkazy musia byť poslané niekoľko krát. Nastavte preto počet zreťazených uncommitted prepínačov mínus jedna."
 
 msgid "If you are using a Circular polarised LNB select 'yes', otherwise select 'no'."
-msgstr "Ak používate Kruhovú polarizáciu LNB nastavte 'áno', inak nastavte 'nie'."
+msgstr "Ak používate LNB s kruhovou polarizáciou, nastavte 'Áno'; inak nastavte 'Nie'."
 
 msgid "If you are using a DiSEqC committed switch enter the port letter required to access the LNB used for this satellite."
-msgstr "Ak používate štandardný DiSEqC committed prepínač, zadajte číslo portu potrebného k prístupu na LNB, ktorý je použitý pre tento satelit."
+msgstr "Ak používate prepínač DiSEqC committed, zadajte písmeno portu potrebné na prístup k LNB použitému pre tento satelit."
 
 msgid "If you are using a DiSEqC uncommitted switch enter the port number required to access the LNB used for this satellite."
 msgstr "Ak používate DiSEqC uncommitted prepínač, zadajte číslo portu potrebného k prístupu na LNB, ktorý je použitý pre tento satelit."
@@ -4690,8 +4690,8 @@ msgid ""
 "If you see this, something is wrong with\n"
 "your scart connection. Press OK to return."
 msgstr ""
-"Ak vidíte toto, niečo nie je v poriadku\n"
-"s pripojením scart. Vráťte sa stlačením tlačidla OK."
+"Ak sa zobrazuje táto správa, niečo nie je v poriadku\n"
+"s pripojením SCART. Stlačením tlačidla OK sa vrátite."
 
 msgid ""
 "If your TV has a brightness or contrast enhancement, disable it. If there is something called \"dynamic\", set it to standard. Adjust the backlight level to a value suiting your taste. Turn down contrast on your TV as much as possible.\n"
@@ -4737,10 +4737,10 @@ msgid "Import channels and/or EPG from remote receiver URL also when the receive
 msgstr "Importovať stanice a/alebo EPG z URL adresy vzdialeného prijímača aj vtedy, keď sa prijímač prebudí z pohotovostného režimu"
 
 msgid "Import channels and/or EPG from remote receiver URL when receiver is booted"
-msgstr "Importovať kanály a/alebo EPG zo URL vzdialeného prijímača počas štartu prijímača"
+msgstr "Importovať stanice a/alebo EPG z URL vzdialeného prijímača pri spustení prijímača"
 
 msgid "Import channels and/or EPG from remote receiver URL when receiver or enigma2 is restarted"
-msgstr "Importovať kanály a/alebo EPG zo URL vzdialeného prijímača počas štartu prijímača alebo enigmy2"
+msgstr "Importovať stanice a/alebo EPG z URL vzdialeného prijímača pri reštarte prijímača alebo OS Enigma2"
 
 #, python-format
 msgid "Import from fallback tuner failed, %s"
@@ -4777,7 +4777,7 @@ msgid "Include EIT in http streams"
 msgstr "Zahrnúť EIT (EPG) do http streamov"
 
 msgid "Incorrect service type for Picture in Picture!"
-msgstr "Nesprávny typ služby pre PiP!"
+msgstr "Nesprávny typ stanice pre PiP!"
 
 msgid "Increased voltage"
 msgstr "Zvýšené napätie"
@@ -4819,7 +4819,7 @@ msgid "Infobar Cue Sheet Actions"
 msgstr "Akcie Cue súboru na informačnej lište"
 
 msgid "Infobar EPG Actions"
-msgstr "Informačná lišta EPG akcií"
+msgstr "Akcie EPG na informačnej lište"
 
 msgid "Infobar Extensions"
 msgstr "Rozšírenia na informačnej lište"
@@ -4846,7 +4846,7 @@ msgid "Infobar Seek Actions"
 msgstr "Akcie vyhľadávania na informačnej lište"
 
 msgid "Infobar Show Hide Actions"
-msgstr "Akcie Zobraziť Skryť na informačnej lište"
+msgstr "Akcie zobrazenia a skrytia informačnej lišty"
 
 msgid "Infobar Subservice Quickzap Actions"
 msgstr "Akcie rýchleho prepnutia podkanálu na informačnej lište"
@@ -4885,7 +4885,7 @@ msgid "Initial fast forward speed"
 msgstr "Počiatočná rýchlosť prevíjania vpred"
 
 msgid "Initial location in new timers"
-msgstr "Úvodné umiestnenie nových časových nahrávok"
+msgstr "Predvolené umiestnenie nových časovačov"
 
 msgid "Initial lock ratio"
 msgstr "Počiatočné uzamknutie pomeru strán"
@@ -4993,7 +4993,7 @@ msgid "Internet (ntp)"
 msgstr "Internet (ntp)"
 
 msgid "Interval between keys when repeating:"
-msgstr "Interval medzi začatím opakovania stlačeného tlačidla:"
+msgstr "Interval medzi opakovaniami stlačeného tlačidla:"
 
 #, python-format
 msgid "Invalid directory selected: %s"
@@ -5139,11 +5139,11 @@ msgid ""
 msgstr ""
 "Prebieha inicializácia Kexec MultiBoot!\n"
 "\n"
-"Reštartuje sa po obnovení všetkých slotov eMMC.\n"
-"To môže trvať 1 -> 5 minút na jeden slot."
+"Po obnovení všetkých eMMC slotov sa prijímač reštartuje.\n"
+"Obnovenie každého slotu môže trvať 1 až 5 minút."
 
 msgid "Kexec MultiBoot Manager"
-msgstr "Kexec MultiBoot Manažér"
+msgstr "Správca Kexec MultiBoot"
 
 msgid "Key Events"
 msgstr "Udalosti tlačidiel"
@@ -5155,7 +5155,7 @@ msgid "Keyboard Input Actions"
 msgstr "Akcie zadávania z klávesnice"
 
 msgid "Keyboard data entry"
-msgstr "Vstupné údaje klávesnice"
+msgstr "Zadávanie textu pomocou klávesnice"
 
 msgid "Keyboard map"
 msgstr "Rozloženie kláves"
@@ -5276,7 +5276,7 @@ msgid "Limit east"
 msgstr "Východný limit"
 
 msgid "Limit the characters that can be used in recording filenames to (7 bit) ascii. This ensures compatibility with operating systems or file systems with limited character sets."
-msgstr "Obmedziť znaky, ktoré môžu byť použité v názve súborov nahrávok na (7 bitov) ascii. Zabezpečí sa kompatibilita s operačnými alebo súborovými systémami s obmedzenou znakovou sadou."
+msgstr "Obmedziť znaky používané v názvoch súborov nahrávok na 7-bitové ASCII. Zabezpečí sa tak kompatibilita s operačnými systémami alebo súborovými systémami s obmedzenou znakovou sadou."
 
 msgid "Limit west"
 msgstr "Západný limit"
@@ -5317,9 +5317,9 @@ msgstr "Typ zoznamu"
 #, python-format
 msgid "List version %(ver)d, found %(num)d channel"
 msgid_plural "List version %(ver)d, found %(num)d channels"
-msgstr[0] "Nájdený zoznam verzia %(ver)d, nájdená %(num)d stanica"
-msgstr[1] "Nájdený zoznam verzia %(ver)d, nájdené %(num)d stanice"
-msgstr[2] "Nájdený zoznam verzia %(ver)d, nájdených %(num)d staníc"
+msgstr[0] "Verzia zoznamu %(ver)d: nájdená %(num)d stanica"
+msgstr[1] "Verzia zoznamu %(ver)d: nájdené %(num)d stanice"
+msgstr[2] "Verzia zoznamu %(ver)d: nájdených %(num)d staníc"
 
 msgid "Listbox Actions"
 msgstr "Akcie zoznamu"
@@ -5451,7 +5451,7 @@ msgid "Maintain old EPG data for"
 msgstr "Ponechať staré EPG údaje na dobu (v min.)"
 
 msgid "Make it possible to manually initiate the channels import and/or EPG via the extension menu"
-msgstr "Umožniť manuálny import kanálov a/alebo EPG pomocou rozšíreného menu"
+msgstr "Umožniť manuálny import staníc a/alebo EPG cez ponuku rozšírení"
 
 msgid "Make this mark an 'in' point"
 msgstr "Urobiť z tejto značky vstupný bod („in“)"
@@ -5493,7 +5493,7 @@ msgid "Manual scan"
 msgstr "Ručné vyhľadávanie"
 
 msgid "Manual transponder"
-msgstr "Transpondér ručne"
+msgstr "Ručne zadaný transpondér"
 
 msgid "Manually import from fallback tuner"
 msgstr "Manuálny import zo záložného tunera"
@@ -5527,7 +5527,7 @@ msgid "Mature Adult Audience 15+"
 msgstr "Dospelé publikum 15+"
 
 msgid "Mature Audience 15+"
-msgstr "Staršie publikum 15+"
+msgstr "Dospelé publikum od 15 rokov"
 
 msgid "Mauritania"
 msgstr "Mauretánia"
@@ -5557,7 +5557,7 @@ msgid "Media Player Actions"
 msgstr "Akcie prehrávača médií"
 
 msgid "Media Player Cue Sheet Actions"
-msgstr "Akcie prehrávača médií Cue súboru"
+msgstr "Akcie značiek prehrávača médií"
 
 msgid "Media Player Seek Actions"
 msgstr "Akcie vyhľadávania prehrávača médií"
@@ -5590,7 +5590,7 @@ msgid "Menu Actions"
 msgstr "Akcie menu"
 
 msgid "Menu button function"
-msgstr "Funkcie tlačidla Menu"
+msgstr "Funkcia tlačidla Menu"
 
 #, python-format
 msgid "Menusort (%s)"
@@ -5684,7 +5684,7 @@ msgid "Motor command retries"
 msgstr "Počet opakovaní príkazov pre motor"
 
 msgid "Motor running timeout"
-msgstr "Čas pre beh motora vypršal"
+msgstr "Časový limit chodu motora"
 
 msgid "Mount"
 msgstr "Prípojný bod"
@@ -5708,7 +5708,7 @@ msgid "Move down a screen"
 msgstr "Presun po obrazovke nadol"
 
 msgid "Move down in bouquet list"
-msgstr "Presunúť sa nižšie v zozname prehľadov"
+msgstr "Posunúť sa v zozname prehľadov nadol"
 
 msgid "Move east"
 msgstr "Pootočiť východne"
@@ -5765,7 +5765,7 @@ msgid "Move up a screen"
 msgstr "Presun o obrazovku vyššie"
 
 msgid "Move up in bouquet list"
-msgstr "Presunúť sa vyššie v zozname prehľadov"
+msgstr "Posunúť sa v zozname prehľadov nahor"
 
 msgid "Move west"
 msgstr "Pootočiť západne"
@@ -5774,7 +5774,7 @@ msgid "Moved to position 0"
 msgstr "Otočené na pozíciu 0"
 
 msgid "Moved to position at index"
-msgstr "Otočené na východziu pozíciu"
+msgstr "Otočené na východiskovú pozíciu"
 
 msgid "Movement"
 msgstr "Otáčanie motora"
@@ -5834,7 +5834,7 @@ msgid "Multichannel PCM"
 msgstr "Multikanál PCM"
 
 msgid "Multiple service support"
-msgstr "Dekóduje viac staníc"
+msgstr "Podpora viacerých staníc"
 
 msgid "Multisat"
 msgstr "Viac satelitov"
@@ -6002,7 +6002,7 @@ msgid "No"
 msgstr "Nie"
 
 msgid "No (supported) DVDROM found!"
-msgstr "Nenájdený (podporovaný) DVDROM!"
+msgstr "Nenašla sa žiadna podporovaná jednotka DVD-ROM!"
 
 msgid "No Connection"
 msgstr "Nie je spojenie"
@@ -6014,7 +6014,7 @@ msgid "No HDD found or HDD not initialized!"
 msgstr "Pevný disk nebol nájdený alebo nebol inicializovaný!"
 
 msgid "No active subservices available."
-msgstr "Žiadne aktívne podslužby nie sú dostupné."
+msgstr "Nie sú dostupné žiadne aktívne podstanice."
 
 msgid "No age block"
 msgstr "Bez obmedzenia veku"
@@ -6060,7 +6060,7 @@ msgid "No networks found"
 msgstr "Nenájdená žiadna sieť"
 
 msgid "No new plugins found"
-msgstr "Neboli nájdené žiadne nové pluginy"
+msgstr "Nenašli sa žiadne nové doplnky"
 
 msgid "No priority"
 msgstr "Žiadna priorita"
@@ -6109,28 +6109,28 @@ msgid "No updates available. Please try again later."
 msgstr "Žiadne dostupné aktualizácie. Skúste to neskôr."
 
 msgid "No wireless networks found! Searching..."
-msgstr "Nenájdená bezdrôtová sieť. Hľadám..."
+msgstr "Nenašli sa žiadne bezdrôtové siete. Hľadám..."
 
 msgid ""
 "No working local network adapter found.\n"
 "Please verify that you have attached a network cable and your network is configured correctly."
 msgstr ""
-"Nenájdený funkčný miestny sieťový adaptér.\n"
-"Skontrolujte, či máte pripojený sieťový kábel a či máte sieť správne nastavenú."
+"Nenašiel sa žiadny funkčný adaptér miestnej siete.\n"
+"Skontrolujte, či je pripojený sieťový kábel a či je sieť správne nakonfigurovaná."
 
 msgid ""
 "No working wireless network adapter found.\n"
 "Please verify that you have attached a compatible WLAN device and your network is configured correctly."
 msgstr ""
-"Nenájdený funkčný bezdrôtový sieťový adaptér.\n"
-"Skontrolujte, či máte pripojené kompatibilné zariadenie WLAN a či máte sieť správne nastavenú."
+"Nenašiel sa žiadny funkčný bezdrôtový sieťový adaptér.\n"
+"Skontrolujte, či je pripojené kompatibilné WLAN zariadenie a či je sieť správne nakonfigurovaná."
 
 msgid ""
 "No working wireless network interface found.\n"
 " Please verify that you have attached a compatible WLAN device or enable your local network interface."
 msgstr ""
-"Nenájdené funkčné bezdrôtové sieťové rozhranie.\n"
-"Skontrolujte, či máte pripojené kompatibilné zariadenie WLAN alebo zapnite miestne sieťové rozhranie."
+"Nenašlo sa žiadne funkčné bezdrôtové sieťové rozhranie.\n"
+"Skontrolujte, či je pripojené kompatibilné WLAN zariadenie, alebo povoľte miestne sieťové rozhranie."
 
 msgid "No, I do not want to install plugins"
 msgstr "Nie, nechcem inštalovať doplnky"
@@ -6164,13 +6164,13 @@ msgid "Normal mode"
 msgstr "Normálny mód"
 
 msgid "North"
-msgstr "Severne"
+msgstr "Sever"
 
 msgid "North Macedonia (The Republic of)"
 msgstr "Severné Macedónsko (Republika)"
 
 msgid "Northern Mariana Islands"
-msgstr "Severná Mariana ostrovy"
+msgstr "Severné Mariánske ostrovy"
 
 msgid "Norway"
 msgstr "Nórsko"
@@ -6221,7 +6221,7 @@ msgid "Now playing"
 msgstr "Beží prehrávanie"
 
 msgid "Now, use the contrast setting to turn up the brightness of the background as much as possible, but make sure that you can still see the difference between the two brightest levels of shades.If you have done that, press OK."
-msgstr "Teraz kontrastom zvýšte jas pozadia čo najviac, ale tak, aby ste stále rozlíšili dva najjasnejšie prúžky sivej. Keď skončíte, stlačte tlačidlo OK."
+msgstr "Teraz pomocou nastavenia kontrastu čo najviac zosvetlite pozadie, ale zachovajte viditeľný rozdiel medzi dvoma najsvetlejšími odtieňmi sivej. Potom stlačte tlačidlo OK."
 
 msgid "Number Actions"
 msgstr "Číselné akcie"
@@ -6230,19 +6230,19 @@ msgid "Number of channels shown in channel selection list"
 msgstr "Počet staníc zobrazených v zozname staníc"
 
 msgid "Number of repeating text on display."
-msgstr "Počet opakovania textu na displeji."
+msgstr "Počet opakovaní textu na displeji."
 
 msgid "Number or SMS style data entry"
-msgstr "Vstupné údaje číslo alebo štýl SMS"
+msgstr "Zadávanie číslic alebo textu v štýle SMS"
 
 msgid "Numberbuttons Seek"
-msgstr "Číselné tlačidlá Hľadať"
+msgstr "Vyhľadávanie číselnými tlačidlami"
 
 msgid "Numberbuttons Zap"
-msgstr "Číselné tlačidlá Zap"
+msgstr "Prepínanie staníc číselnými tlačidlami"
 
 msgid "Numberzap"
-msgstr "Číslozap"
+msgstr "Prepnutie na stanicu zadaním čísla"
 
 msgid "Numberzap or seek backward big step"
 msgstr "Číslozap alebo veľký krok späť"
@@ -6299,7 +6299,7 @@ msgid "Offline decode delay (ms)"
 msgstr "Oneskorenie offline dekódovania (ms)"
 
 msgid "Ok Cancel Actions"
-msgstr "Akcie OK Zrušiť"
+msgstr "Akcie tlačidiel OK a Zrušiť"
 
 msgid "Oman"
 msgstr "Omán"
@@ -6320,7 +6320,7 @@ msgid "One"
 msgstr "Jeden"
 
 msgid "Only change this setting if you are using a SCR device that has been reprogrammed with a custom programmer. For further information check with the person that reprogrammed the device."
-msgstr "Toto nastavenie zmeňte iba v prípade, že používate SCR zariadenie, ktoré bolo preprogramované špeciálnym programátorom. Pre ďalšie informácie konzultujte s osobou, ktorá preprogramovala zariadenie."
+msgstr "Toto nastavenie zmeňte iba vtedy, ak používate SCR zariadenie preprogramované vlastným programátorom. Ďalšie informácie vám poskytne osoba, ktorá zariadenie preprogramovala."
 
 msgid "Only free scan"
 msgstr "Vyhľadať iba nekódované (FTA)"
@@ -6338,7 +6338,7 @@ msgid "Only power off"
 msgstr "Iba vypnúť"
 
 msgid "Only select 'yes' if you are using a multiswich that requires a DiSEqC Port-A command signal. For all other setups select 'no'."
-msgstr "Vyberte 'áno' iba v prípade, ak používate multiprepínač ktorý vyžaduje signálny príkaz pre DiSEqC Port-A. Pre všetky ostatné nastavenia vyberte 'nie'."
+msgstr "Voľbu 'Áno' vyberte iba vtedy, ak používate multiprepínač, ktorý vyžaduje príkaz DiSEqC Port-A. Vo všetkých ostatných konfiguráciách vyberte 'Nie'."
 
 msgid "Open select location"
 msgstr "Otvoriť voľbu umiestnenia"
@@ -6359,7 +6359,7 @@ msgid "OpenWebif is used for detection on box with this IP address."
 msgstr "OpenWebif sa používa na detekciu v zariadení s touto IP adresou."
 
 msgid "Operating LED status in deep standby mode"
-msgstr "Stav LED v režime hlbokého spánku"
+msgstr "Stav LED v režime vypnutia"
 
 msgid "Operating LED status in standby mode"
 msgstr "Stav LED v pohotovostnom režime"
@@ -6374,7 +6374,7 @@ msgid "Optional local NTP server"
 msgstr "Voliteľný lokálny NTP server"
 
 msgid "Options disable timer"
-msgstr "Možnosti zakázať časovač"
+msgstr "Možnosti vypnutia časovača"
 
 msgid "Orbital position"
 msgstr "Orbitálna pozícia"
@@ -6392,7 +6392,7 @@ msgid "Original"
 msgstr "Originál"
 
 msgid "Original audio"
-msgstr "Originál zvuk"
+msgstr "Pôvodný zvuk"
 
 msgid "Original language"
 msgstr "Pôvodný jazyk"
@@ -6503,13 +6503,13 @@ msgid "Package manager"
 msgstr "Správca balíčkov"
 
 msgid "Packages to update"
-msgstr "Aktualizované balíčky"
+msgstr "Balíky na aktualizáciu"
 
 msgid "Page down"
-msgstr "Stránka dole"
+msgstr "Strana nadol"
 
 msgid "Page up"
-msgstr "Stránka hore"
+msgstr "Strana nahor"
 
 msgid "Pakistan"
 msgstr "Pakistan"
@@ -6546,7 +6546,7 @@ msgid "Parental control"
 msgstr "Rodičovská kontrola"
 
 msgid "Parental control services editor"
-msgstr "Editor staníc rodičovskej zámky"
+msgstr "Editor staníc chránených rodičovským zámkom"
 
 msgid "Parental control setup"
 msgstr "Nastavenie rodičovskej kontroly"
@@ -6570,7 +6570,7 @@ msgid "Pause movie at end"
 msgstr "Na konci filmu pozastaviť"
 
 msgid "Pause playback"
-msgstr "Pauza/prehrávanie"
+msgstr "Pozastaviť prehrávanie"
 
 msgid "Pause/Continue playback"
 msgstr "Pozastaviť/Pokračovať prehrávanie"
@@ -6628,7 +6628,7 @@ msgid "Pin Userbouquet"
 msgstr "Pripnúť prehľad"
 
 msgid "Ping device before standby"
-msgstr "Ping zariadenia pred pohotovostným režimom"
+msgstr "Overiť dostupnosť zariadenia pred prechodom do pohotovostného režimu"
 
 msgid "Pitcairn"
 msgstr "Pitcairn"
@@ -6643,7 +6643,7 @@ msgid "Play DVD"
 msgstr "Prehrať DVD"
 
 msgid "Play DVDs"
-msgstr "Prehrať DVDčka"
+msgstr "Prehrať DVD disky "
 
 msgid "Play archive"
 msgstr "Prehrať archív"
@@ -6655,7 +6655,7 @@ msgid "Play audio-CD..."
 msgstr "Prehrať audio-CD..."
 
 msgid "Play audiofiles in list mode"
-msgstr "Prehrať zvukové súbory vo formáte zobrazenia zoznamu"
+msgstr "Prehrávať zvukové súbory v režime zoznamu"
 
 msgid "Play back media files"
 msgstr "Prehrávanie mediálnych súborov"
@@ -6700,7 +6700,7 @@ msgid "Please add titles to the compilation."
 msgstr "Prosím, pridajte tituly do kompilácie."
 
 msgid "Please change recording endtime"
-msgstr "Prosím, zmeňte koniec nahrávania"
+msgstr "Zmeňte čas ukončenia nahrávania"
 
 msgid "Please choose an extension..."
 msgstr "Prosím, zvoľte rozšírenie..."
@@ -6761,7 +6761,7 @@ msgid "Please note that the previously selected media could not be accessed and 
 msgstr "Nie je prístup k predtým zvolenému médiu, preto sa namiesto neho použije predvolená zložka."
 
 msgid "Please press OK to continue."
-msgstr "Pre pokračovanie stlačte tlačidlo OK."
+msgstr "Ak chcete pokračovať, stlačte tlačidlo OK."
 
 msgid "Please re-enter the new PIN code"
 msgstr "Prosím, znova zadajte nový kód PIN"
@@ -6795,9 +6795,9 @@ msgid ""
 "\n"
 "Please press OK to continue."
 msgstr ""
-"Prosím, vyberte sieťové rozhranie, ktoré chcete použiť na pripojenie k internetu.\n"
+"Vyberte sieťové rozhranie, ktoré chcete použiť na pripojenie k internetu.\n"
 "\n"
-"Prosím stlačte tlačidlo OK pre pokračovanie."
+"Pokračujte stlačením tlačidla OK."
 
 msgid ""
 "Please select the wireless network that you want to connect to.\n"
@@ -6866,7 +6866,7 @@ msgid "Please wait"
 msgstr "Prosím čakajte"
 
 msgid "Please wait (downloading channel list)"
-msgstr "Prosím čakajte (sťahujem zoznam kanálov)"
+msgstr "Čakajte, sťahuje sa zoznam staníc"
 
 msgid "Please wait (updating packages)"
 msgstr "Prosím čakajte (aktualizujú sa balíčky)"
@@ -6905,10 +6905,10 @@ msgid "Please wait... Loading list..."
 msgstr "Prosím čakajte... Načítava sa zoznam..."
 
 msgid "Plugin Browser"
-msgstr "Prehliadač modulov"
+msgstr "Prehliadač doplnkov"
 
 msgid "Plugin browser"
-msgstr "Prehliadač modulov"
+msgstr "Prehliadač doplnkov"
 
 msgid "Plugins"
 msgstr "Doplnky"
@@ -6956,7 +6956,7 @@ msgid "Position"
 msgstr "Pozícia"
 
 msgid "Position of completed timers in timerlist"
-msgstr "Umiestniť skončené časovače v zozname časovačov"
+msgstr "Umiestnenie dokončených časovačov v zozname časovačov"
 
 msgid "Position stored at index"
 msgstr "Pozícia uložená na indexe"
@@ -7016,7 +7016,7 @@ msgid "Prefer graphical DVB subtitles"
 msgstr "Preferovať grafické DVB titulky"
 
 msgid "Prefer subtitles for hearing impaired"
-msgstr "Preferovať titulky s hlasovým komentárom"
+msgstr "Preferovať titulky pre sluchovo znevýhodnených"
 
 msgid "Prefer subtitles stored by service"
 msgstr "Preferovať titulky nastavené v stanici"
@@ -7061,16 +7061,16 @@ msgid "Press '0' to toggle PiP mode"
 msgstr "Stlačením '0' prepnete režim PiP"
 
 msgid "Press 'OK' for attach function."
-msgstr "Stlačte 'OK' pre funkciu pripojenia."
+msgstr "Stlačením tlačidla OK priradíte funkciu."
 
 msgid "Press 'OK' for attach next function or 'CH+/-' for edit attached."
-msgstr "Stlačte 'OK' pre ďalšiu funkciu pripojenia alebo 'CH+/-' pre úpravu pripojených."
+msgstr "Stlačením tlačidla OK priradíte ďalšiu funkciu alebo tlačidlami CH+/- upravíte priradenú funkciu."
 
 msgid "Press 'OK' for remove item or 'CH+/-' for toggle to list of features."
-msgstr "Stlačte 'OK' pre odstránenie položky alebo 'CH+/-' pre prepnutie do zoznamu funkcií."
+msgstr "Stlačením tlačidla OK odstránite položku alebo tlačidlami CH+/- prepnete na zoznam funkcií."
 
 msgid "Press 'OK' for remove item or < > for change order or 'CH+/-' for toggle to list of features."
-msgstr "Stlačte 'OK' pre odstránenie položky alebo < > pre zmenu poradia, alebo 'CH+/-' pre prepnutie do zoznamu funkcií."
+msgstr "Stlačením tlačidla OK odstránite položku, pomocou < > zmeníte jej poradie alebo tlačidlami CH+/- prepnete na zoznam funkcií."
 
 msgid ""
 "Press Green key to enable MultiBoot!\n"
@@ -7079,11 +7079,11 @@ msgid ""
 "unless you have eMMC slots to restore.\n"
 "Restoring eMMC slots can take from 1 -> 5 minutes per slot."
 msgstr ""
-"Stlačením zeleného tlačidla aktivujete funkciu MultiBoot!\n"
+"Stlačením zeleného tlačidla aktivujete MultiBoot!\n"
 "\n"
-"Reštartuje sa do 10 sekúnd,\n"
-"pokiaľ nemáte sloty eMMC na obnovenie.\n"
-"Obnova eMMC slotov môže trvať 1 -> 5 minút na slot."
+"Prijímač sa reštartuje do 10 sekúnd,\n"
+"ak nemáte eMMC sloty na obnovenie.\n"
+"Obnovenie eMMC slotov môže trvať 1 až 5 minút na slot."
 
 msgid "Press OK on your remote control to continue."
 msgstr "Pre pokračovanie stlačte tlačidlo OK na diaľkovom ovládači."
@@ -7122,7 +7122,7 @@ msgid "Press OK to select satellites"
 msgstr "Stlačením OK zvolíte satelity"
 
 msgid "Press OK to select the save location of the log file."
-msgstr "Stlačením OK zvolíte zložku pre uloženie log výpisu."
+msgstr "Stlačením tlačidla OK vyberte umiestnenie súboru denníka."
 
 msgid "Press OK to select/deselect a CAId."
 msgstr "Stlačením OK zvoľte alebo zrušte CAId."
@@ -7137,10 +7137,10 @@ msgid "Press OK, save and exit..."
 msgstr "Stlačte OK, uložiť a ukončiť..."
 
 msgid "Press or select button and then press 'OK' for attach function."
-msgstr "Stlačte alebo zvolte tlačidlo a potom stlačte 'OK' pre funkciu pripojenia."
+msgstr "Stlačte alebo vyberte tlačidlo a potom stlačením tlačidla OK priraďte funkciu."
 
 msgid "Press or select button and then press 'OK' for attach next function or edit attached."
-msgstr "Stlačte alebo zvolte tlačidlo a potom stlačte 'OK' pre pripojenie ďalšej funkcie alebo úpravu pripojených."
+msgstr "Stlačte alebo vyberte tlačidlo a potom stlačením tlačidla OK priraďte ďalšiu funkciu alebo upravte už priradenú funkciu."
 
 msgid "Press yellow button to set CEC address again"
 msgstr "Stlačením žltého tlačidla nastavíte znovu CEC adresu"
@@ -7156,7 +7156,7 @@ msgid "Preview"
 msgstr "Náhľad"
 
 msgid "Preview menu"
-msgstr "Prezrieť menu"
+msgstr "Ukážka ponuky"
 
 msgid "Preview selected channel"
 msgstr "Náhľad zvolenej stanice"
@@ -7216,7 +7216,7 @@ msgid "Protect on EPG age"
 msgstr "Chrániť podľa veku z EPG"
 
 msgid "Protect plugin browser"
-msgstr "Chrániť prehliadač modulov"
+msgstr "Chrániť prehliadač doplnkov"
 
 msgid "Protect services"
 msgstr "Ochrániť stanice"
@@ -7345,7 +7345,7 @@ msgid "Really reboot now?"
 msgstr "Naozaj reštartovať?"
 
 msgid "Really restart in debug mode now?"
-msgstr "Naozaj teraz reštartovať do debug módu?"
+msgstr "Naozaj teraz reštartovať do režimu ladenia?"
 
 msgid "Really restart now?"
 msgstr "Naozaj reštartovať?"
@@ -7380,7 +7380,7 @@ msgstr "Nahrávanie"
 
 #, python-format
 msgid "Record time limited due to conflicting timer %s"
-msgstr "Doba nahrávania je obmedzená, lebo sa prekrývajú časovače %s"
+msgstr "Čas nahrávania je obmedzený z dôvodu konfliktu s časovačom %s"
 
 msgid "Recorded files..."
 msgstr "Nahrané súbory..."
@@ -7402,7 +7402,7 @@ msgid "Recording in progress"
 msgstr "Nahráva sa"
 
 msgid "Recording paths"
-msgstr "Záznamové cesty"
+msgstr "Cesty nahrávania"
 
 msgid "Recording time has been set."
 msgstr "Čas nahrávania bol nastavený."
@@ -7429,7 +7429,7 @@ msgid "Reenter PIN"
 msgstr "Zopakujte PIN"
 
 msgid "Reflash recommended!"
-msgstr "Odporúčame reflash!"
+msgstr "Odporúčame znova nahrať obraz systému!"
 
 msgid "Refresh"
 msgstr "Obnoviť"
@@ -7444,7 +7444,7 @@ msgid "Refusing to move to the same directory"
 msgstr "Nie je možné presunúť do rovnakej zložky"
 
 msgid "Regard deep standby as standby"
-msgstr "Považovať režim hlbokého spánku za pohotovostný režim"
+msgstr "Považovať režim vypnutia za pohotovostný režim"
 
 msgid "Region"
 msgstr "Oblasť"
@@ -7459,7 +7459,7 @@ msgid "Reload blacklists"
 msgstr "Znovu načítať blacklisty"
 
 msgid "Reload services/bouquets list"
-msgstr "Znovu načítať zoznam staníc/obľúbených"
+msgstr "Znovu načítať zoznam staníc/prehľadov"
 
 msgid "Reloading bouquets and services..."
 msgstr "Znova načítavam prehľady a stanice..."
@@ -7501,7 +7501,7 @@ msgid "Remove bookmark"
 msgstr "Odstrániť záložku"
 
 msgid "Remove bouquet from parental protection"
-msgstr "Odobrať zoznam staníc z rodičovskej kontroly"
+msgstr "Odobrať prehľad z rodičovskej ochrany"
 
 msgid "Remove cable services"
 msgstr "Odstrániť stanice káblovej TV"
@@ -7543,7 +7543,7 @@ msgid "Remove terrestrial services"
 msgstr "Odstrániť terestriálne stanice"
 
 msgid "Remove the services on scanned transponders before re-adding services?"
-msgstr "Odstrániť služby na naskenovaných transpondéroch pred opätovným pridaním služieb?"
+msgstr "Odstrániť stanice z naskenovaných transpondérov pred ich opätovným pridaním?"
 
 msgid "Remove this logfile"
 msgstr "Odstrániť tento log súbor"
@@ -7568,7 +7568,7 @@ msgid "Rename entry"
 msgstr "Premenovať položku"
 
 msgid "Rename name and description for new events"
-msgstr "Premenovať názov a popis nových udalosti"
+msgstr "Premenovať názvy a popisy nových udalostí"
 
 msgid "Repeat"
 msgstr "Opakovať"
@@ -7589,7 +7589,7 @@ msgid "Repeats"
 msgstr "Opakovania"
 
 msgid "Replace `- ` in dialogs with colored text per speaker (like teletext subtitles for the hearing impaired)"
-msgstr "Vymeniť `-` v dialógoch s farebne odlíšeným textom rečníka (podobne ako teletextové titulky pre sluchovo hendikepovaných)"
+msgstr "Nahradiť znak „- “ v dialógoch farebne odlíšenými replikami jednotlivých hovoriacich (podobne ako v teletextových titulkoch pre sluchovo znevýhodnených)"
 
 msgid "Replace newlines in EPG"
 msgstr "Nahradiť nové riadky v EPG"
@@ -7628,10 +7628,10 @@ msgid "Reset playback position"
 msgstr "Resetovať pozíciu prehrávania"
 
 msgid "Reset video enhancement settings to system defaults?"
-msgstr "Vrátiť rozšírené nastavenia obrazu na systémové predvolené hodnoty?"
+msgstr "Obnoviť nastavenia vylepšenia obrazu na predvolené systémové hodnoty?"
 
 msgid "Reset video enhancement settings to your last configuration?"
-msgstr "Vrátiť rozšírené nastavenia obrazu na poslednú konfiguráciu?"
+msgstr "Obnoviť nastavenia vylepšenia obrazu na poslednú konfiguráciu?"
 
 msgid "Resolution"
 msgstr "Rozlíšenie"
@@ -7655,7 +7655,7 @@ msgid "Restart enigma"
 msgstr "Reštartovať operačný systém"
 
 msgid "Restart enigma in debug mode"
-msgstr "Reštartovať OS v debug móde"
+msgstr "Reštartovať OS Enigma v režime ladenia (debug)"
 
 msgid "Restart enigma in standard mode"
 msgstr "Reštartovať OS v štandardnom móde"
@@ -7673,13 +7673,13 @@ msgid "Restart your network connection and interfaces.\n"
 msgstr "Reštart sieťového pripojenia a rozhrania.\n"
 
 msgid "Restore defaults"
-msgstr "Obnoviť predvolené"
+msgstr "Obnoviť predvolené nastavenia"
 
 msgid "Restore deleted images"
 msgstr "Obnoviť zmazané obrazy systému"
 
 msgid "Restore deleted user bouquets"
-msgstr "Obnoviť zmazané užívateľské zoznamy staníc"
+msgstr "Obnoviť odstránené používateľské prehľady"
 
 msgid "Restricted 18+"
 msgstr "Prístupné od 18 rokov"
@@ -7702,7 +7702,7 @@ msgid "Resuming playback"
 msgstr "Pokračujem v prehrávaní"
 
 msgid "Retrieving image list - Please wait..."
-msgstr "Načítavanie dostupného softvéru - prosím čakajte..."
+msgstr "Načítava sa zoznam obrazov systému – čakajte..."
 
 msgid "Return to movie list"
 msgstr "Návrat do zoznamu filmov"
@@ -7738,7 +7738,7 @@ msgid "Romania"
 msgstr "Rumunsko"
 
 msgid "Romanian"
-msgstr "Rumunský"
+msgstr "Rumunčina"
 
 msgid "Root"
 msgstr "Root"
@@ -7882,7 +7882,7 @@ msgid "Satellites"
 msgstr "Satelity"
 
 msgid "Satlist Shortcut Action"
-msgstr "Akcia skráteného zoznamu satelitov"
+msgstr "Akcia skratky zoznamu satelitov"
 
 msgid "Sats"
 msgstr "Sat."
@@ -7900,7 +7900,7 @@ msgid "Save"
 msgstr "Uložiť"
 
 msgid "Save / Enter text and exit"
-msgstr "Uložiť / Vložiť text a ukončiť"
+msgstr "Uložiť / zadať text a ukončiť"
 
 msgid "Save all changed settings and exit"
 msgstr "Uložiť všetky zmenené nastavenia a ukončiť"
@@ -7978,9 +7978,9 @@ msgstr "Prehľadať ďalšie SR"
 #, python-format
 msgid "Scan completed, %d channel found."
 msgid_plural "Scan completed, %d channels found."
-msgstr[0] "Vyhľadávanie dokončené, %d nájdená stanica."
-msgstr[1] "Vyhľadávanie dokončené, %d nájdené stanice."
-msgstr[2] "Vyhľadávanie dokončené, %d nájdených staníc."
+msgstr[0] "Vyhľadávanie dokončené, nájdená %d stanica."
+msgstr[1] "Vyhľadávanie dokončené, nájdené %d stanice."
+msgstr[2] "Vyhľadávanie dokončené, nájdených %d staníc."
 
 msgid "Scan failed!"
 msgstr "Vyhľadávanie zlyhalo!"
@@ -8018,9 +8018,9 @@ msgstr[2] "Prehľadávanie %d%% dokončené"
 #, python-format
 msgid "Scanning completed, %d channel found"
 msgid_plural "Scanning completed, %d channels found"
-msgstr[0] "Prehľadávanie dokončené, bol nájdený %d program"
-msgstr[1] "Prehľadávanie dokončené, boli nájdené %d programy"
-msgstr[2] "Prehľadávanie dokončené, bolo nájdených %d programov"
+msgstr[0] "Vyhľadávanie dokončené, nájdená %d stanica"
+msgstr[1] "Vyhľadávanie dokončené, nájdené %d stanice"
+msgstr[2] "Vyhľadávanie dokončené, nájdených %d staníc"
 
 msgid "Scanning..."
 msgstr "Prehľadávanie..."
@@ -8038,7 +8038,7 @@ msgid "Search"
 msgstr "Vyhľadať"
 
 msgid "Search east"
-msgstr "Hľadať východne"
+msgstr "Hľadať smerom na východ"
 
 msgid "Search in SMS mode"
 msgstr "Hľadať v režime SMS"
@@ -8050,7 +8050,7 @@ msgid "Searching"
 msgstr "Hľadanie"
 
 msgid "Searching east..."
-msgstr "Hľadanie na východ..."
+msgstr "Vyhľadáva sa smerom na východ..."
 
 msgid "Searching west..."
 msgstr "Hľadanie na západ..."
@@ -8083,22 +8083,22 @@ msgid "Select '1.0' for standard committed switches, '1.1' for uncommitted switc
 msgstr "Vyberte '1.0' pre štandardný \"committed\" prepínač, '1.1' pre \"uncommitted\" prepínač a '1.2' pre systémy využívajúce pozicionér."
 
 msgid "Select 'A' or 'B' if your aerial system requires this, otherwise select 'none'. If you are unsure select 'none'."
-msgstr "Vyberte 'A' alebo 'B' ak to váš anténny systém vyžaduje, inak zvolte 'nie je'. Ak si nie ste istý, zvolte 'nie je'."
+msgstr "Vyberte 'A' alebo 'B', ak to váš anténny systém vyžaduje; inak vyberte 'žiadne'. Ak si nie ste istí, vyberte 'žiadne'."
 
 msgid "Select 'FBC SCR' if this tuner will connect to a SCR (Unicable/JESS) device. For all other setups select 'FBC automatic'."
-msgstr "Vyberte 'FBC SCR' ak sa tento tuner pripojí na SCR (Unicable/JESS) zariadenie. Pre všetky ostatné nastavenia vyberte 'Automatický FBC'."
+msgstr "Vyberte 'FBC SCR', ak sa tento tuner pripojí k SCR zariadeniu (Unicable/JESS). Vo všetkých ostatných prípadoch vyberte 'Automatické FBC'."
 
 msgid "Select 'Yes' when you want to configure this tuner for ATSC"
-msgstr "Zvolte 'Áno' ak chcete konfigurovať tento tuner pre ATSC"
+msgstr "Vyberte 'Áno', ak chcete nakonfigurovať tento tuner pre ATSC."
 
 msgid "Select 'Yes' when you want to configure this tuner for DVB-C"
-msgstr "Zvolte 'Áno' ak chcete konfigurovať tento tuner pre DVB-C"
+msgstr "Vyberte 'Áno', ak chcete nakonfigurovať tento tuner pre DVB-C."
 
 msgid "Select 'Yes' when you want to configure this tuner for DVB-S"
-msgstr "Zvolte 'Áno' ak chcete konfigurovať tento tuner pre DVB-S"
+msgstr "Vyberte 'Áno', ak chcete nakonfigurovať tento tuner pre DVB-S."
 
 msgid "Select 'Yes' when you want to configure this tuner for DVB-T"
-msgstr "Zvolte 'Áno' ak chcete konfigurovať tento tuner pre DVB-T"
+msgstr "Vyberte 'Áno', ak chcete nakonfigurovať tento tuner pre DVB-T."
 
 msgid "Select 'band' if using a 'universal' LNB, otherwise consult your LNB spec sheet."
 msgstr "Vyberte 'Pásmo' ak sa používa 'Univerzálne LNB', v opačnom prípade si preštudujte špecifikáciu LNB."
@@ -8110,7 +8110,7 @@ msgid "Select 'polarisation' if using a 'universal' LNB, otherwise consult your 
 msgstr "Vyberte 'Polarizácia' ak používate 'Univerzálne LNB', v opačnom prípade si preštudujte špecifikáciu LNB."
 
 msgid "Select 'provider' to scan from the predefined list of cable multiplexes. Select 'bands' to only scan certain parts of the spectrum. Select 'steps' to scan in steps of a particular frequency bandwidth."
-msgstr "Vyberte 'Poskytovateľ' na prehľadávanie z preddefinovaného zoznamu káblových multiplexov. Vyberte 'pásma' ak chcete prehľadávať iba určité časti spektra. Vyberte 'kroky' ak chcete prehľadávať v krokoch konkrétneho frekvenčného pásma."
+msgstr "Vyberte 'Poskytovateľ' na vyhľadávanie podľa predvoleného zoznamu káblových multiplexov. Vyberte 'Pásma', ak chcete vyhľadávať iba vo vybraných častiach spektra. Vyberte 'Kroky', ak chcete vyhľadávať v krokoch s konkrétnou šírkou frekvenčného pásma."
 
 msgid "Select 'yes' if this tuner is connected to the SCR device through another tuner, otherwise select 'no'."
 msgstr "Vyberte 'áno' ak je tento tuner pripojený na SCR zariadenie cez ďalší tuner, inak vyberte 'nie'."
@@ -8183,7 +8183,7 @@ msgid "Select all"
 msgstr "Vybrať všetko"
 
 msgid "Select an image brand"
-msgstr "Výber značky obrazu"
+msgstr "Vybrať značku obrazu systému"
 
 msgid "Select audio track"
 msgstr "Vyberte zvukovú stopu"
@@ -8195,7 +8195,7 @@ msgid "Select channel to record from"
 msgstr "Vyberte stanicu, z ktorej chcete nahrávať"
 
 msgid "Select char for replacing newlines in EPG."
-msgstr "Vybrať znak pre nahradenie nových riadkov v EPG."
+msgstr "Vybrať znak, ktorým sa nahradia nové riadky v EPG"
 
 msgid "Select copy destination for:"
 msgstr "Vyberte umiestnenie pre kópiu:"
@@ -8222,10 +8222,10 @@ msgid "Select how the descrambled data stream is processed. 'Automatic' uses asy
 msgstr "Vyberte spôsob spracovania dekódovaného dátového toku. 'Automaticky' používa asynchrónny zápis (nižšie zaťaženie CPU) s automatickým prepnutím na synchrónny režim, ak jadro nepodporuje AIO. 'Synchrónny' vynúti blokujúci zápis (stabilné a najviac kompatibilné)."
 
 msgid "Select how the satellite dish is set up. i.e. fixed dish, single LNB, DiSEqC switch, positioner, etc."
-msgstr "Vyberte ako je nastavená parabola, t.j. pevná parabola, jednoduché LNB, DiSEqC prepínač, pozicionér, atď."
+msgstr "Vyberte typ satelitného systému, napríklad pevnú parabolu, jeden LNB, prepínač DiSEqC alebo pozicionér."
 
 msgid "Select how you want your receiver to keep the correct time, either from the DVB transponder, or from the internet using NTP. Or use Auto, which will favour using NTP, but will fall back to transponder time when no internet connection is available."
-msgstr "Vyberte možnosť, ako má prijímač udržiavať správny čas. Buď z DVB transpondéru, alebo z internetu použitím NTP protokolu. Prípadne použite režim Automaticky, ktorý uprednostní použitie z NTP, no prepne na transpondér v prípade, že nebude dostupné internetové pripojenie."
+msgstr "Vyberte, ako má prijímač získavať presný čas: z DVB transpondéra alebo z internetu pomocou NTP. Môžete tiež zvoliť režim Automaticky, ktorý uprednostní NTP a pri nedostupnom internetovom pripojení použije čas z transpondéra."
 
 msgid "Select image"
 msgstr "Vybrať verziu systému"
@@ -8270,7 +8270,7 @@ msgid "Select service to add..."
 msgstr "Zvoľte stanicu, ktorú chcete pridať..."
 
 msgid "Select service type"
-msgstr "Výber typu služby"
+msgstr "Výber typu stanice"
 
 msgid "Select slot"
 msgstr "Zvoľte slot"
@@ -8327,22 +8327,22 @@ msgid "Select the protocol used by your SCR device. Choices are 'SCR Unicable' (
 msgstr "Vyberte protokol vášho SCR zariadenia. Voľby sú 'SCR Unicable' (Unicable), alebo 'SCR JESS' (JESS je tiež známe ako Unicable II)."
 
 msgid "Select the satellite which is connected to Port-A of your switch. If you are unsure select 'automatic' and the receiver will attempt to determine this for you. If nothing is connected to this port, select 'nothing connected'."
-msgstr "Vyberte satelit, ktorý je pripojený na Port-A vášho prepínača. Ak si nie ste istý, vyberte 'Automatické', prijímač sa to pokúsi zistiť za vás. Ak nie je k tomuto portu nič pripojené, vyberte 'nepripojené'."
+msgstr "Vyberte satelit pripojený k portu A prepínača. Ak si nie ste istí, vyberte 'Automaticky' a prijímač sa pokúsi satelit zistiť. Ak k portu nie je nič pripojené, vyberte 'Nič nie je pripojené'."
 
 msgid "Select the satellite which is connected to Port-B of your switch. If you are unsure select 'automatic' and the receiver will attempt to determine this for you. If nothing is connected to this port, select 'nothing connected'."
-msgstr "Vyberte satelit, ktorý je pripojený na Port-B vášho prepínača. Ak si nie ste istý, vyberte 'Automatické', prijímač sa to pokúsi zistiť za vás. Ak nie je k tomuto portu nič pripojené, vyberte 'nepripojené'."
+msgstr "Vyberte satelit pripojený k portu B prepínača. Ak si nie ste istí, vyberte 'Automaticky' a prijímač sa pokúsi satelit zistiť. Ak k portu nie je nič pripojené, vyberte 'Nič nie je pripojené'."
 
 msgid "Select the satellite which is connected to Port-C of your switch. If you are unsure select 'automatic' and the receiver will attempt to determine this for you. If nothing is connected to this port, select 'nothing connected'."
-msgstr "Vyberte satelit, ktorý je pripojený na Port-C vášho prepínača. Ak si nie ste istý, vyberte 'Automatické', prijímač sa to pokúsi zistiť za vás. Ak nie je k tomuto portu nič pripojené, vyberte 'nepripojené'."
+msgstr "Vyberte satelit pripojený k portu C prepínača. Ak si nie ste istí, vyberte 'Automaticky' a prijímač sa pokúsi satelit zistiť. Ak k portu nie je nič pripojené, vyberte 'Nič nie je pripojené'."
 
 msgid "Select the satellite which is connected to Port-D of your switch. If you are unsure select 'automatic' and the receiver will attempt to determine this for you. If nothing is connected to this port, select 'nothing connected'."
-msgstr "Vyberte satelit, ktorý je pripojený na Port-D vášho prepínača. Ak si nie ste istý, vyberte 'Automatické', prijímač sa to pokúsi zistiť za vás. Ak nie je k tomuto portu nič pripojené, vyberte 'nepripojené'."
+msgstr "Vyberte satelit pripojený k portu D prepínača. Ak si nie ste istí, vyberte 'Automaticky' a prijímač sa pokúsi satelit zistiť. Ak k portu nie je nič pripojené, vyberte 'Nič nie je pripojené'."
 
 msgid "Select the satellite you want to configure. Once that satellite is configured you can select and configure other satellites that will be accessed using this same tuner."
-msgstr "Vyberte satelit, ktorý chcete nastaviť. Po tom, čo bude tento satelit nastavený, budete môcť vybrať a nastaviť ďalšie satelity, ktoré budú môcť pristupovať k tomuto tuneru."
+msgstr "Vyberte satelit, ktorý chcete nastaviť. Po jeho nastavení môžete vybrať a nastaviť ďalšie satelity dostupné cez ten istý tuner."
 
 msgid "Select the satellite your dish receives from. If you are unsure select 'automatic' and the receiver will attempt to determine this for you."
-msgstr "Vyberte satelit, ktorý sa prijíma z vašej paraboly. Ak si nie ste istý, vyberte voľbu 'automaticky', prijímač sa to pokúsi zistiť za vás."
+msgstr "Vyberte satelit, ktorý prijíma vaša parabola. Ak si nie ste istí, vyberte 'Automaticky' a prijímač sa ho pokúsi zistiť."
 
 msgid "Select the shifted character set"
 msgstr "Vyberte znakovú sadu klávesnice po stlačení klávesy Shift"
@@ -8369,7 +8369,7 @@ msgid "Select the tuner to which the signal cable of the SCR device is connected
 msgstr "Vyberte tuner, na ktorý je pripojený signálny kábel z SCR zariadenia."
 
 msgid "Select the type of LNB/device being used (normally 'Universal'). If your LNB type is not available select 'user defined'."
-msgstr "Vyberte typ LNB/zariadenia ktoré sa používa (štandardne to je 'Univerzálne'). Ak typ LNB nie je dostupný, vyberte 'Užívateľsky definované'."
+msgstr "Vyberte typ používaného LNB/zariadenia (zvyčajne 'Univerzálne'). Ak typ vášho LNB nie je v zozname, vyberte 'Používateľom definované'."
 
 msgid "Select the type of Single Cable Reception device you are using."
 msgstr "Vyberte typ SCR (Single Cable Reception) zariadenia, ktoré používate."
@@ -8405,7 +8405,7 @@ msgid "Select your provider and region. If not present in this list you will nee
 msgstr "Vyberte vášho poskytovateľa a región. Ak sa v tomto zozname nenachádza, budete musieť nejaký vybrať z voľby 'Typ vyhľadávania staníc'."
 
 msgid "Select your region. If not available change 'Country' to 'all' and select one of the default alternatives."
-msgstr "Vyberte váš región. Ak nie je dostupný, zmeňte krajinu na 'všetky' a zvolte jeden z predvolených alternatív."
+msgstr "Vyberte svoj región. Ak nie je dostupný, zmeňte 'Krajinu' na 'Všetky' a vyberte jednu z predvolených možností."
 
 msgid "Select your time zone area or region."
 msgstr "Vyberte vašu časovú zónu lokality alebo regiónu."
@@ -8423,10 +8423,10 @@ msgid "Selecting this option allows you to configure a group of satellites in on
 msgstr "Touto voľbou vám bude umožnené nastaviť skupinu satelitov v jednom bloku."
 
 msgid "Selects the mode how live tv should be shown on the LCD."
-msgstr "Zvoliť režim ako by mala byť zobrazená Live TV na LCD."
+msgstr "Zvoľte režim, v ktorom sa má živý televízny obraz zobrazovať na LCD displeji."
 
 msgid "Selects video source displayed on the LCD."
-msgstr "Zvoliť zdroj video signálu zobrazený na displeji LCD."
+msgstr "Vyberá zdroj videosignálu zobrazovaného na LCD displeji."
 
 msgid "Send 'sourceactive' before zap timers"
 msgstr "Odoslať 'sourceactive' pred zapnutím časovačov"
@@ -8441,7 +8441,7 @@ msgid "Senegal"
 msgstr "Senegal"
 
 msgid "Separate titles with a main menu"
-msgstr "Samostatné tituly s hlavným menu"
+msgstr "Oddeliť tituly hlavným menu"
 
 msgid "Sequence repeat"
 msgstr "Opakovanie sekvencie"
@@ -8550,7 +8550,7 @@ msgid "Set %s as default?"
 msgstr "Nastaviť %s ako predvolené?"
 
 msgid "Set CI assignment for detection of available services."
-msgstr "Nastaviť priradenie CI kvôli detekcii dostupných kanálov."
+msgstr "Nastaviť priradenie CI na zisťovanie dostupných staníc."
 
 msgid "Set PIN"
 msgstr "Nastaviť PIN"
@@ -8577,7 +8577,7 @@ msgid "Set blocktimes by weekday"
 msgstr "Nastaviť časy blokovania podľa dňa v týždni"
 
 msgid "Set cursor on service from channel history"
-msgstr "Nastaviť kurzor na stanicu z histórie kanálov"
+msgstr "Umiestniť kurzor na stanicu z histórie staníc"
 
 msgid "Set default"
 msgstr "Nastaviť predvolené"
@@ -8589,7 +8589,7 @@ msgid "Set fixed"
 msgstr "Použiť pevné"
 
 msgid "Set fps for external subtitles"
-msgstr "Zmena FPS pre externé titulky"
+msgstr "Nastaviť FPS externých titulkov"
 
 msgid "Set if You want see status icons, progress bars or nothing."
 msgstr "Nastavte, či chcete vidieť stavové ikony, indikátory priebehu alebo nič."
@@ -8613,13 +8613,13 @@ msgid "Set startup service"
 msgstr "Nastaviť stanicu po spustení"
 
 msgid "Set the User ID of the OpenWebif from your fallback receiver"
-msgstr "Nastavte používateľské meno OpenWebif záložného prijímača"
+msgstr "Zadajte používateľské ID OpenWebif zo záložného prijímača"
 
 msgid "Set the password of the OpenWebif from your fallback receiver"
-msgstr "Nastavte OpenWebif heslo záložného prijímača"
+msgstr "Zadajte heslo OpenWebif zo záložného prijímača"
 
 msgid "Set the port of the OpenWebif from your fallback receiver"
-msgstr "Nastavte OpenWebif port záložného prijímača"
+msgstr "Zadajte port OpenWebif zo záložného prijímača"
 
 msgid "Set the type of the progress indication in the channel selection screen (right alignment only available in single line mode)."
 msgstr "Nastavenie typu indikácie priebehu v zozname staníc (zarovnanie doprava je k dispozícii len v režime jedného riadku)."
@@ -8649,7 +8649,7 @@ msgid "Settings"
 msgstr "Nastavenie"
 
 msgid "Settings can be different for each directory separately (for non removeable devices only)."
-msgstr "Nastavenie sa môže líšiť pre každú zložku samostatne (iba pre odpojiteľné disky)."
+msgstr "Nastavenia môžu byť pre jednotlivé zložky odlišné (iba pre neodpojiteľné zariadenia)."
 
 msgid "Setup"
 msgstr "Nastavenie"
@@ -8664,7 +8664,7 @@ msgid "Setup menu"
 msgstr "Menu nastavenia"
 
 msgid "Setup mode"
-msgstr "Nastavovací režim"
+msgstr "Režim nastavenia"
 
 msgid "Setup your positioner"
 msgstr "Nastavte si pozicionér"
@@ -8715,7 +8715,7 @@ msgid "Show Favorites"
 msgstr "Zobraziť obľúbené"
 
 msgid "Show InfoBar"
-msgstr "Zobraziť informačný panel"
+msgstr "Zobraziť informačnú lištu"
 
 msgid "Show PiP"
 msgstr "Zobraziť PiP"
@@ -8787,7 +8787,7 @@ msgid "Show event-progress in channel selection"
 msgstr "Zobraziť priebeh udalosti v zozname staníc"
 
 msgid "Show eventinfo plugins"
-msgstr "Zobraziť eventinfo doplnky"
+msgstr "Zobraziť doplnky s informáciami o udalosti"
 
 msgid "Show extended description"
 msgstr "Zobraziť rozšírený opis"
@@ -8847,7 +8847,7 @@ msgid "Show movies"
 msgstr "Zobraziť filmy"
 
 msgid "Show multi channel EPG"
-msgstr "Zobraziť viackanálový EPG"
+msgstr "Zobraziť EPG viacerých staníc"
 
 msgid "Show notification when import channels and/or EPG from remote receiver URL did not complete"
 msgstr "Zobraziť notifikáciu v prípade, ak nebol import staníc a/alebo EPG z URL adresy vzdialeného prijímača úspešne dokončený"
@@ -8862,7 +8862,7 @@ msgid "Show notification when import channels was successful"
 msgstr "Zobraziť notifikáciu v prípade, ak bol import staníc úspešne dokončený"
 
 msgid "Show packages to be updated"
-msgstr "Zobraziť balíčky dostupnej aktualizácie"
+msgstr "Zobraziť balíky určené na aktualizáciu"
 
 msgid "Show picons in channel selection list"
 msgstr "Zobraziť picony v zozname staníc"
@@ -8886,7 +8886,7 @@ msgid "Show satellites list"
 msgstr "Zobraziť zoznam satelitov"
 
 msgid "Show screen path"
-msgstr "Zobraziť cestu"
+msgstr "Zobraziť cestu k obrazovke"
 
 msgid "Show screensaver"
 msgstr "Zobraziť šetrič obrazovky"
@@ -8979,7 +8979,7 @@ msgid "Shows the state of your wireless LAN connection.\n"
 msgstr "Zobrazuje stav pripojenia bezdrôtovej siete WLAN.\n"
 
 msgid "Shuffle playlist"
-msgstr "Náhodný zoznam skladieb"
+msgstr "Prehrávať zoznam skladieb v náhodnom poradí"
 
 msgid "Shutdown"
 msgstr "Vypnúť"
@@ -9033,7 +9033,7 @@ msgid "Single"
 msgstr "Jeden"
 
 msgid "Single EPG"
-msgstr "Jeden EPG"
+msgstr "EPG jednej stanice"
 
 msgid "Single satellite"
 msgstr "Jeden satelit"
@@ -9058,10 +9058,10 @@ msgid "Skin Selection"
 msgstr "Výber vzhľadu"
 
 msgid "Skin Selection Actions"
-msgstr "Akcia voľby vzhľadu"
+msgstr "Akcie výberu vzhľadu"
 
 msgid "SkinSelector: Restart GUI"
-msgstr "Voľič vzhľadu: Reštart GUI"
+msgstr "Výber vzhľadu: reštartovať GUI"
 
 msgid "Skip empty services"
 msgstr "Preskakovať prázdne stanice"
@@ -9088,7 +9088,7 @@ msgid "Sleeptimer edit"
 msgstr "Úprava časovača spánku"
 
 msgid "Slide picture in loop"
-msgstr "Prehrávať obrázky v slučke"
+msgstr "Opakovať prezentáciu obrázkov"
 
 msgid "Slide show interval (sec.)"
 msgstr "Interval prezentácie (sek.)"
@@ -9163,7 +9163,7 @@ msgid "Some plugins are not available:\n"
 msgstr "Niektoré doplnky nie sú dostupné:\n"
 
 msgid "Sorry, deleting directories can (for now) only be done through the trash can."
-msgstr "Je nám ľúto, vymazanie zložky možno (zatiaľ) iba prostredníctvom koša."
+msgstr "Zložky možno (zatiaľ) odstrániť iba cez kôš."
 
 msgid "Sorry, this tuner is in use."
 msgstr "Je nám ľúto, tento tuner sa práve používa."
@@ -9193,7 +9193,7 @@ msgid "Sort order for setup entries"
 msgstr "Zoradenie položiek nastavenia"
 
 msgid "Sort plugins list to default?"
-msgstr "Vykonať predvolené zoradenie zoznamu modulov?"
+msgstr "Zoradiť zoznam doplnkov podľa predvoleného poradia?"
 
 msgid "Sort rating"
 msgstr "Triediť podľa hodnotenia"
@@ -9202,7 +9202,7 @@ msgid "Sort time"
 msgstr "Triediť podľa času"
 
 msgid "Sorting of playlists"
-msgstr "Usporiadanie playlistov"
+msgstr "Usporiadanie zoznamov skladieb"
 
 msgid "Sound"
 msgstr "Zvuk"
@@ -9214,7 +9214,7 @@ msgid "Source request"
 msgstr "Požiadavka zdroja"
 
 msgid "South"
-msgstr "Južne"
+msgstr "Juh"
 
 msgid "South Africa"
 msgstr "Južná Afrika"
@@ -9522,10 +9522,10 @@ msgid "Subtitle Quickmenu"
 msgstr "Rýchle nastavenie titulkov"
 
 msgid "Subtitle alignment"
-msgstr "Zarovnanie"
+msgstr "Zarovnanie titulkov"
 
 msgid "Subtitle border width"
-msgstr "Šírka okraja"
+msgstr "Šírka okraja titulkov"
 
 msgid "Subtitle delay when timing is bad"
 msgstr "Oneskorenie titulkov pri zlom časovaní"
@@ -9606,8 +9606,8 @@ msgid ""
 "Sundtek - hardware blind scan in progress.\n"
 "Please wait(3-20 min) for the scan to finish."
 msgstr ""
-"Prebieha Sundtek - hardvérové slepé vyhľadávanie.\n"
-"Prosím počkajte (3-20 min) na dokončenie vyhľadávania."
+"Prebieha hardvérové slepé vyhľadávanie Sundtek.\n"
+"Počkajte na dokončenie vyhľadávania (3 až 20 minút)."
 
 msgid "Suriname"
 msgstr "Surinam"
@@ -9643,16 +9643,16 @@ msgid "Switch all other connected HDMI-CEC enabled receivers (not TV or audio sy
 msgstr "Prepnúť všetky ostatné pripojené prijímače s podporou HDMI-CEC (nie TV ani audio systémy) do pohotovostného režimu, keď sa tento prijímač prebudí."
 
 msgid "Switch between filelist/playlist"
-msgstr "Prepnúť medzi zoznamom súborov/playlistom"
+msgstr "Prepnúť medzi zoznamom súborov a zoznamom skladieb"
 
 msgid "Switch between normal mode and list mode"
-msgstr "Prepnúť medzi normálnym a skráteným zobrazením"
+msgstr "Prepnúť medzi normálnym režimom a režimom zoznamu"
 
 msgid "Switch channel down"
-msgstr "Prepnúť kanál dozadu"
+msgstr "Prepnúť na nižšiu stanicu"
 
 msgid "Switch channel up"
-msgstr "Prepnúť kanál dopredu"
+msgstr "Prepnúť na vyššiu stanicu"
 
 msgid "Switch on the display during Standby Mode"
 msgstr "Zapnúť displej v pohotovostnom režime"
@@ -9667,7 +9667,7 @@ msgid "Switch to Android"
 msgstr "Prepnúť na Android"
 
 msgid "Switch to TV mode"
-msgstr "Prepnúť na mód TV"
+msgstr "Prepnúť do režimu TV"
 
 msgid "Switch to bookmarks"
 msgstr "Prepnúť na záložky"
@@ -9676,7 +9676,7 @@ msgid "Switch to filelist"
 msgstr "Prepnúť na zoznam súborov"
 
 msgid "Switch to next bouquet"
-msgstr "Prepnúť na nasledujúci zoznam staníc"
+msgstr "Prepnúť na nasledujúci prehľad"
 
 msgid "Switch to next channel"
 msgstr "Prepnúť na nasledujúcu stanicu"
@@ -9691,7 +9691,7 @@ msgid "Switch to playlist"
 msgstr "Prepnúť na zoznam prehrávok"
 
 msgid "Switch to previous bouquet"
-msgstr "Prepnúť na predchádzajúci zoznam staníc"
+msgstr "Prepnúť na predchádzajúci prehľad"
 
 msgid "Switch to previous channel"
 msgstr "Prepnúť na predchádzajúcu stanicu"
@@ -9712,13 +9712,13 @@ msgid "Symbol rate"
 msgstr "Symbolová rýchlosť (SR)"
 
 msgid "Symbol rate & FEC"
-msgstr "Prenosová rýchlosť a FEC"
+msgstr "Symbolová rýchlosť a FEC"
 
 msgid "Symbol rate:"
-msgstr "Prenosová rýchlosť:"
+msgstr "Symbolová rýchlosť:"
 
 msgid "Sync failure moving back to origin !"
-msgstr "Chyba synchronizácie presúvam na pôvodné !"
+msgstr "Synchronizácia zlyhala, vraciam sa na pôvodnú pozíciu!"
 
 msgid "Sync mode"
 msgstr "Režim synchronizácie"
@@ -9727,7 +9727,7 @@ msgid "Synchronous"
 msgstr "Synchrónny"
 
 msgid "Syrian Arab Republic"
-msgstr "Sýrska Arabská republika"
+msgstr "Sýrska arabská republika"
 
 msgid "System"
 msgstr "Systém"
@@ -9788,7 +9788,7 @@ msgid "TXT PID"
 msgstr "PID teletextu"
 
 msgid "TXT Subtitles page & lang"
-msgstr "TXT titulky a jazyk"
+msgstr "Strana teletextových titulkov a jazyk"
 
 msgid "Table of contents for collection"
 msgstr "Obsah kompilácie"
@@ -9812,7 +9812,7 @@ msgid "Teletext subtitle color"
 msgstr "Farba teletextových titulkov"
 
 msgid "Temperature and fan control"
-msgstr "Teplota a nastavenie ventilátora"
+msgstr "Ovládanie teploty a ventilátora"
 
 msgid "Terrestrial"
 msgstr "Pozemné"
@@ -9875,7 +9875,7 @@ msgid "The DVD standard doesn't support H.264 (HDTV) video streams. Do you want 
 msgstr "Štandard DVD nepodporuje H.264 (HDTV) video streamy. Chcete vytvoriť špeciálny formát dátového disku DVD (ktorý sa nebude dať prehrať v klasických DVD prehrávačoch)?"
 
 msgid "The IP address from the streamrelay server that is used to descramble services that can only be encrypted via streamrelay"
-msgstr "IP adresa zo servera streamrelay, ktorá sa používa na dekódovanie služieb, ktoré možno šifrovať len prostredníctvom streamrelay"
+msgstr "IP adresa servera Streamrelay používaného na dekódovanie staníc, ktoré možno dekódovať iba cez Streamrelay"
 
 msgid "The PIN code has been changed successfully."
 msgstr "PIN kód bol úspešne zmenený."
@@ -9890,7 +9890,7 @@ msgid "The PIN codes you entered are different."
 msgstr "PIN kódy, ktoré ste zadali, sú odlišné."
 
 msgid "The command to wake from standby will be sent multiple times."
-msgstr "Príkaz na prebudenie z pohotovostného režimu bude poslaný viac krát."
+msgstr "Príkaz na prebudenie z pohotovostného režimu sa odošle viackrát."
 
 #, python-format
 msgid ""
@@ -9912,8 +9912,8 @@ msgid ""
 "The enigma.info file for the boxinformation is not available or the content is invalid.\n"
 "Press any key to continue?"
 msgstr ""
-"Súbor enigma.info pre informácie o prijímači nie je k dispozícii alebo je jeho obsah neplatný.\n"
-"Pre pokračovanie stlačte ľubovoľné tlačidlo..."
+"Súbor enigma.info s informáciami o prijímači nie je dostupný alebo je jeho obsah neplatný.\n"
+"Pokračujte stlačením ľubovoľného tlačidla."
 
 msgid "The following files were found..."
 msgstr "Boli nájdené tieto súbory..."
@@ -9925,14 +9925,14 @@ msgid ""
 "The network wizard extension is not installed!\n"
 "Please install it."
 msgstr ""
-"Rozšírenie sprievodca sieťou nie je nainštalované.\n"
-"Nainštalujte si ho."
+"Doplnok sprievodcu sieťou nie je nainštalovaný!\n"
+"Nainštalujte ho."
 
 msgid "The number of steps to change the volume on the device the keys are forwarded to."
 msgstr "Počet krokov na zmenu hlasitosti na zariadení, na ktoré sú tlačidlá presmerované."
 
 msgid "The order and grouping of the help information list can be controlled using MENU>Setup>User Interface>Settings>Sort order for help screen or pressing long help"
-msgstr "Poradie a zoskupenie zoznamu pomocných informácií je možné ovládať pomocou MENU>Nastavenie>Používateľské rozhranie>Nastavenia>Poradie pomocnej obrazovky alebo stlačením dlhého tlačidla Pomoc."
+msgstr "Poradie a zoskupenie položiek v zozname pomocníka možno nastaviť v ponuke MENU > Nastavenie > Používateľské rozhranie > Nastavenia > Poradie položiek na obrazovke pomocníka alebo dlhým stlačením tlačidla Pomoc."
 
 msgid ""
 "The overscan wizard has been completed.\n"
@@ -9979,7 +9979,7 @@ msgid "The path %s already exists."
 msgstr "Cesta %s už existuje."
 
 msgid "The port from the streamrelay server that is used to descramble services that can only be encrypted via streamrelay"
-msgstr "Port zo servera streamrelay, ktorý sa používa na dekódovanie služieb, ktoré možno šifrovať len prostredníctvom streamrelay"
+msgstr "Port servera Streamrelay používaného na dekódovanie staníc, ktoré možno dekódovať iba cez Streamrelay"
 
 #, python-format
 msgid "The results have been written to %s"
@@ -10006,16 +10006,16 @@ msgstr ""
 
 #, python-format
 msgid "The status of the current image could not be checked because %s can not be reached."
-msgstr "Stav aktuálneho softvéru nie je možné skontrolovať, pretože %s je nedosiahnuteľný."
+msgstr "Stav aktuálneho obrazu systému nemožno skontrolovať, pretože server %s nie je dostupný."
 
 msgid "The timer file (timers.xml) is corrupt and could not be loaded."
-msgstr "Súbor časovača (timers.xml) je porušený a nedá sa otvoriť."
+msgstr "Súbor časovačov (timers.xml) je poškodený a nemožno ho načítať."
 
 msgid "The user interface of the receiver will now restart to select the selected skin"
-msgstr "Užívateľské rozhranie prijímača sa kvôli výberu vzhľadu teraz reštartuje"
+msgstr "Používateľské rozhranie prijímača sa teraz reštartuje, aby sa použil zvolený vzhľad."
 
 msgid "The user interface of your receiver is restarting"
-msgstr "Prebieha reštart operačného systému..."
+msgstr "Používateľské rozhranie prijímača sa reštartuje."
 
 msgid "The user interface of your receiver is restarting in debug mode"
 msgstr "Používateľské rozhranie prijímača sa reštartuje v režime ladenia…"
@@ -10035,13 +10035,13 @@ msgstr ""
 "Prosím, nainštalujte ho."
 
 msgid "There are no saved playlists to delete!"
-msgstr "Na vymazanie nie sú uložené žiadne playlisty!"
+msgstr "Nie sú uložené žiadne zoznamy skladieb na odstránenie!"
 
 msgid "There are no saved playlists to load!"
 msgstr "Na načítanie nie sú uložené žiadne playlisty!"
 
 msgid "There is no signal to lock on !"
-msgstr "Nie je signál pre uzamknutie!"
+msgstr "Nie je k dispozícii signál, na ktorý by sa dalo uzamknúť!"
 
 msgid ""
 "There might not be enough Space on the selected Partition.\n"
@@ -10054,13 +10054,13 @@ msgid "This DVD RW medium is already formatted - reformatting will erase all con
 msgstr "Toto médium DVD RW je už naformátované - opätovným formátovaním sa vymaže celý obsah disku."
 
 msgid "This allows you to change the font size relative to skin size, so 1 increases by 1 point size, and -1 decreases by 1 point size"
-msgstr "Toto umožňuje zmeniť veľkosť písma vzhľadom na veľkosť vzhľadu, takže 1 zväčší veľkosť o 1 bod a -1 zmenší veľkosť o 1 bod."
+msgstr "Táto možnosť umožňuje meniť veľkosť písma vzhľadom na veľkosť vzhľadu: hodnota 1 zväčší písmo o 1 bod a hodnota -1 ho zmenší o 1 bod."
 
 msgid "This bouquet is protected by a parental control PIN"
-msgstr "Tento zoznam je chránený PIN kódom rodičovskej kontroly"
+msgstr "Tento prehľad je chránený PIN kódom rodičovskej kontroly."
 
 msgid "This can be useful when using the CI(+) module. After the end of the recording, the service will be automatically stopped."
-msgstr "Toto môže byť vhodné pri použití CI(+) modulu. Po skončení nahrávania bude služba automaticky zastavená."
+msgstr "Táto možnosť sa môže hodiť pri používaní CI(+) modulu. Po skončení nahrávania sa stanica automaticky zastaví."
 
 #, python-format
 msgid "This field allows you to search an additional symbol rate up to %s."
@@ -10076,25 +10076,25 @@ msgstr ""
 "Neprepadajte panike prosím ak sa Vám zdá, že zobrazované hodnoty vyzerajú podozrivo!"
 
 msgid "This is a multitype tuner. Available options depend on the hardware."
-msgstr "Toto je viactypový tuner. Dostupné možnosti závisia na hardvéri."
+msgstr "Toto je viacnásobný tuner. Dostupné možnosti závisia od hardvéru."
 
 msgid "This is the order in which DiSEqC commands are sent to the aerial system. The order must correspond exactly with the order the physical devices are arranged along the signal cable (starting from the receiver end)."
-msgstr "Toto je poradie, v ktorom sú DiSEqC príkazy posielané do anténneho systému. Poradie musí presne korešpondovať s poradím, v akom sú fyzické zariadenia zoskupené so signálnym káblom (začínajúc od konca prijímača)."
+msgstr "Toto určuje poradie, v akom sa DiSEqC príkazy odosielajú do anténneho systému. Musí presne zodpovedať poradiu fyzických zariadení na signálovom kábli, počnúc od prijímača."
 
 msgid "This not valid ONID/TSID"
-msgstr "Toto nie je platné ONID/TSID"
+msgstr "Toto ONID/TSID nie je platné"
 
 msgid "This option allows to reduce the block-noise in the picture. Obviously this is at the cost of the picture's sharpness."
 msgstr "Táto voľba umožňuje znížiť blokový šum v obraze za cenu zníženej ostrosti obrazu."
 
 msgid "This option allows to set the level of dynamic contrast of the picture."
-msgstr "Táto možnosť umožňuje nastaviť dynamicky úroveň kontrastu obrazu."
+msgstr "Táto možnosť umožňuje nastaviť dynamickú úroveň kontrastu obrazu."
 
 msgid "This option allows you can to set the auto volume level."
 msgstr "Táto voľba umožňuje nastaviť úroveň hlasitosti zvuku."
 
 msgid "This option allows you enable smoothing filter to control the dithering process."
-msgstr "Táto voľba umožňuje zapnúť vyhladzovací filter na ovládanie procesu chvenia."
+msgstr "Táto možnosť umožňuje zapnúť vyhladzovací filter na riadenie ditheringu."
 
 msgid "This option allows you enable the vertical scaler dejagging."
 msgstr "Táto voľba umožňuje zapnúť redukciu vertikálneho rozostrenia."
@@ -10136,10 +10136,10 @@ msgid "This option allows you to enable 3D surround sound."
 msgstr "Táto voľba umožňuje zapnúť 3D priestorový zvuk."
 
 msgid "This option allows you to enable or disable the 10 bit color mode"
-msgstr "Táto voľba umožňuje povoliť alebo zakázať 10 bitový farebný režim"
+msgstr "Táto možnosť umožňuje zapnúť alebo vypnúť 10-bitový farebný režim."
 
 msgid "This option allows you to enable or disable the 12 bit color mode"
-msgstr "Táto voľba umožňuje povoliť alebo zakázať 12 bitový farebný režim"
+msgstr "Táto možnosť umožňuje zapnúť alebo vypnúť 12-bitový farebný režim."
 
 msgid "This option allows you to force the HDR10 modes for UHD"
 msgstr "Táto voľba umožňuje vynútenie režimov HDR10 pre UltraHD"
@@ -10148,7 +10148,7 @@ msgid "This option allows you to force the HLG modes for UHD"
 msgstr "Táto voľba umožňuje vynútiť režimy HLG pre UltraHD"
 
 msgid "This option allows you to hide and sort menu entries. When selecting user you can change order and hide menu items via the blue button. With the user defined hidden the blue button is not shown in the menus"
-msgstr "Táto možnosť vám umožňuje skryť a usporiadať položky ponuky. Pri výbere používateľa môžete zmeniť poradie a skryť položky ponuky pomocou modrého tlačidla. Keď je definovaný používateľ skrytý, modré tlačidlo sa v ponukách nezobrazí"
+msgstr "Táto možnosť umožňuje skryť a zoradiť položky ponuky. Po výbere používateľského režimu môžete modrým tlačidlom meniť poradie položiek a skrývať ich. Ak sú skryté používateľom definované položky, modré tlačidlo sa v ponukách nezobrazí."
 
 msgid "This option allows you to power off the display."
 msgstr "Táto voľba umožňuje vypnutie obrazovky."
@@ -10193,17 +10193,17 @@ msgid "This option sets the picture saturation."
 msgstr "Táto možnosť nastavuje sýtosť obrazu."
 
 msgid "This option sets the scaler sharpness, used when stretching picture from 4:3 to 16:9."
-msgstr "Táto voľba nastavuje ostrosť obrazu pri použití roztiahnutia obrazu zo 4:3 na 16:9."
+msgstr "Táto možnosť nastavuje ostrosť pri roztiahnutí obrazu z pomeru strán 4:3 na 16:9."
 
 msgid "This option sets the surpression of false digital contours, that are the result of a limited number of discrete values."
 msgstr "Táto voľba nastavuje potlačenie chybných digitálnych obrysov, ktoré sú výsledkom limitovaného počtu diskrétnych hodnôt."
 
 msgid "This option sets up the picture sharpness, used when the picture is being upscaled."
-msgstr "Táto voľba nastaví ostrosť obrazu počas používania zväčšenia obrazu."
+msgstr "Táto možnosť nastavuje ostrosť pri zväčšovaní obrazu na vyššie rozlíšenie."
 
 #, python-format
 msgid "This receiver cannot decode %s streams!"
-msgstr "Tento prijímač nemôže dekódovať %s stremov!"
+msgstr "Tento prijímač nedokáže dekódovať streamy %s!"
 
 msgid "This service is protected by a parental control PIN"
 msgstr "Táto stanica je chránená rodičovskou kontrolou"
@@ -10212,13 +10212,13 @@ msgid "This setting allows the tuner configuration to be a duplication of how an
 msgstr "Táto voľba umožňuje vytvoriť duplicitnú konfiguráciu z iného tunera, ktorý je už nakonfigurovaný."
 
 msgid "This setting allows you to increase or decrease the number of key repeats required to trigger a long press on the remote control or keyboard."
-msgstr "Toto nastavenie umožňuje zvýšiť alebo znížiť počet opakovaní kláves potrebných na vyvolanie dlhého stlačenia na diaľkovom ovládači alebo klávesnici."
+msgstr "Toto nastavenie umožňuje upraviť počet opakovaní stlačenia tlačidla potrebných na vyvolanie dlhého stlačenia na diaľkovom ovládači alebo klávesnici."
 
 msgid "This setting depends on your cable provider and location. If you don't know the correct setting refer to the menu in the official cable receiver, or get it from your cable provider, or seek help via internet forum."
-msgstr "Táto voľba závisí na vašom káblovom poskytovateľovi a lokalite. Ak neviete správne hodnoty, zistite si ich z menu originálneho káblového prijímača, prípadne ich získajte od vášho káblového poskytovateľa, alebo ich vyhľadajte na internetovom fóre."
+msgstr "Toto nastavenie závisí od vášho káblového operátora a lokality. Ak nepoznáte správnu hodnotu, pozrite si ponuku oficiálneho káblového prijímača, obráťte sa na operátora alebo vyhľadajte pomoc na internetovom fóre."
 
 msgid "This setting is for special setups only. It gives this LNB higher priority over other LNBs with lower values. The free LNB with the highest priority will be the first LNB selected for tuning services."
-msgstr "Toto nastavenie je určené iba pre špeciálne nastavenia. Umožňuje prideliť tomuto LNB vyššiu prioritu ako ostatným LNB s nižšou prioritou. Voľný LNB s najvyššou prioritou bude prvé zvolené LNB ktoré sa použije na ladenie staníc."
+msgstr "Toto nastavenie je určené iba pre špeciálne prípady. Zariadeniu LNB pridelí vyššiu prioritu než zariadeniam s nižšou hodnotou. Voľný LNB s najvyššou prioritou sa vyberie ako prvý na ladenie staníc."
 
 msgid ""
 "This test checks for configured nameservers.\n"
@@ -10237,10 +10237,10 @@ msgid ""
 "- verify that a network cable is attached\n"
 "- verify that the cable is not broken"
 msgstr ""
-"Tento test overuje, či je sieťový kábel pripojený k sieťovej karte.\n"
-"Ak dostanete hlásenie „odpojené“:\n"
+"Tento test overuje, či je sieťový kábel pripojený k LAN adaptéru.\n"
+"Ak sa zobrazí hlásenie „odpojené“:\n"
 "- skontrolujte, či je pripojený sieťový kábel\n"
-"- skontrolujte, či kábel nie je prerušený"
+"- skontrolujte, či kábel nie je poškodený"
 
 msgid ""
 "This test checks whether a valid IP address is found for your LAN adapter.\n"
@@ -10248,10 +10248,10 @@ msgid ""
 "- no valid IP address was found\n"
 "- please check your DHCP, cabling and adapter setup"
 msgstr ""
-"Tento test overuje, či je platná IP adresa sieťovej karty.\n"
-"Ak dostanete hlásenie „nepotvrdené“:\n"
-"- nebola nájdená platná IP adresa\n"
-"- skontrolujte DHCP, kabeláž a nastavenie karty"
+"Tento test overuje, či má váš LAN adaptér platnú IP adresu.\n"
+"Ak sa zobrazí hlásenie „nepotvrdené“:\n"
+"- nenašla sa platná IP adresa\n"
+"- skontrolujte DHCP, kabeláž a nastavenie adaptéra"
 
 msgid ""
 "This test checks whether your LAN adapter is set up for automatic IP address configuration with DHCP.\n"
@@ -10261,12 +10261,12 @@ msgid ""
 "If you get an \"enabeld\" message:\n"
 "- verify that you have a configured and working DHCP server in your network."
 msgstr ""
-"Tento test overuje, či máte sieťovú kartu nastavenú na automatické nastavenie IP adresy z DHCP.\n"
-"Ak dostanete hlásenie „vypnuté“:\n"
-"- sieťovú kartu máte nakonfigurovanú na ručné nastavenie IP adresy\n"
-"- skontrolujte, či ste zadali správne informácie o IP adrese v nastavovacom dialógu adaptéra.\n"
-"Ak dostanete hlásenie „zapnuté“:\n"
-"- skontrolujte, či máte v sieti nakonfigurovaný a fungujúci server DHCP."
+"Tento test overuje, či je LAN adaptér nastavený na automatické získanie IP adresy cez DHCP.\n"
+"Ak sa zobrazí hlásenie „vypnuté“:\n"
+"- LAN adaptér je nastavený na ručné zadanie IP adresy\n"
+"- skontrolujte, či ste v nastavení adaptéra zadali správne IP údaje\n"
+"Ak sa zobrazí hlásenie „zapnuté“:\n"
+"- skontrolujte, či je v sieti nakonfigurovaný a funkčný DHCP server."
 
 msgid "This test detects your configured LAN adapter."
 msgstr "Tento test detekuje nakonfigurovanú sieťovú kartu."
@@ -10309,7 +10309,7 @@ msgid "Time zone"
 msgstr "Časová zóna"
 
 msgid "Time zone area"
-msgstr "Poloha časovej zóny"
+msgstr "Oblasť časového pásma"
 
 msgid "Timer"
 msgstr "Časovač"
@@ -10367,7 +10367,7 @@ msgid "Timeshift Live"
 msgstr "Časový posun naživo"
 
 msgid "Timeshift is running. Select an action.\n"
-msgstr "Timeshift beží. Vyberte akciu.\n"
+msgstr "Prebieha časový posun. Vyberte akciu.\n"
 
 msgid "Timeshift location"
 msgstr "Umiestnenie časového posunu"
@@ -10379,7 +10379,7 @@ msgid "Timezone"
 msgstr "Časové pásmo"
 
 msgid "Timor-Leste"
-msgstr "Timor - Východný"
+msgstr "Východný Timor"
 
 msgid "Title"
 msgstr "Titul"
@@ -10392,14 +10392,14 @@ msgstr "Režim sady titulov"
 
 #, python-format
 msgid "To apply the selected '%s' skin the GUI needs to restart. Would you like to restart the GUI now?"
-msgstr "Pre aplikáciu zvoleného vzhľadu '%s' sa musí reštartovať uživateľské rozhranie (GUI). Chcete teraz reštartovať GUI?"
+msgstr "Ak chcete použiť vzhľad '%s', treba reštartovať používateľské rozhranie (GUI). Chcete ho reštartovať teraz?"
 
 msgid "To audio selection"
 msgstr "Výber zvuku"
 
 #, python-format
 msgid "To save and apply the selected '%s' skin the GUI needs to restart. Would you like to save the selection and restart the GUI now?"
-msgstr "Pre uloženie a aplikáciu zvoleného vzhľadu '%s' sa musí reštartovať uživateľské rozhranie (GUI). Chcete uložiť vzhľad a teraz reštartovať GUI?"
+msgstr "Ak chcete uložiť a použiť vzhľad '%s', treba reštartovať používateľské rozhranie (GUI). Chcete výber uložiť a reštartovať GUI teraz?"
 
 msgid "To subtitle selection"
 msgstr "Výber titulkov"
@@ -10606,13 +10606,13 @@ msgid "Turn on the power LED."
 msgstr "Zapnúť LED napájania."
 
 msgid "Turning step size"
-msgstr "Zmeniť veľkosť kroku pri ladení"
+msgstr "Veľkosť kroku otáčania"
 
 msgid "Tuvalu"
 msgstr "Tuvalu"
 
 msgid "Tv Radio Actions"
-msgstr "Akcie TV rádia"
+msgstr "Akcie režimu TV a rádia"
 
 msgid "Two"
 msgstr "Dva"
@@ -10648,10 +10648,10 @@ msgid "URL of fallback remote receiver"
 msgstr "URL adresa záložného vzdialeného prijímača"
 
 msgid "URL of remote receiver for imports"
-msgstr "URL záložného vzdialeného prijímača"
+msgstr "URL vzdialeného prijímača na import"
 
 msgid "USALS automatically moves a motorised dish to the correct satellite based on the coordinates entered by the user. Without USALS each satellite will need to be setup and saved individually."
-msgstr "USALS automaticky presúva motorizovanú parabolu na správny satelit založený na koordinátoch vložených užívateľom. Bez USALS musí byť každý satelit nastavený a uložený individuálne."
+msgstr "USALS automaticky nasmeruje motorizovanú parabolu na správny satelit podľa súradníc zadaných používateľom. Bez USALS treba každý satelit nastaviť a uložiť samostatne."
 
 msgid "USALS calibration"
 msgstr "USALS kalibrácia"
@@ -10681,7 +10681,7 @@ msgid "Unable to complete - Kexec Multiboot files missing!"
 msgstr "Nedá sa dokončiť – chýbajú súbory Kexec Multiboot!"
 
 msgid "Unable to create the required directories on the media (e.g. USB stick or Harddisk) - Please verify media and try again!"
-msgstr "Nebolo možné vytvoriť požadované zložky na disku (napr. USB kľúč alebo pevný disk) - skontrolujte prosím médium a skúste to znovu!"
+msgstr "Požadované zložky sa na médiu (napr. USB kľúči alebo pevnom disku) nepodarilo vytvoriť. Skontrolujte médium a skúste to znova!"
 
 msgid ""
 "Unattended update in progress\n"
@@ -10705,7 +10705,7 @@ msgid "Unexpected error while retrieving fallback tuner's timer information"
 msgstr "Neočakávaná chyba počas načítavania informácie časovača záložného tunera"
 
 msgid "UnhandledKey"
-msgstr "Neošetrené tlačidlo"
+msgstr "Nespracované tlačidlo"
 
 msgid "Unhide parental control services"
 msgstr "Odkryť stanice rodičovskej kontroly"
@@ -10720,7 +10720,7 @@ msgid "Unicable delay after last diseqc command"
 msgstr "Oneskorenie Unicable po poslednom príkaze DiSEqC"
 
 msgid "United Arab Emirates"
-msgstr "Spojené Arabské Emiráty"
+msgstr "Spojené arabské emiráty"
 
 msgid "United Kingdom"
 msgstr "Spojené Kráľovstvo (UK)"
@@ -10741,10 +10741,10 @@ msgid "Unknown"
 msgstr "Neznáme"
 
 msgid "Unknown image"
-msgstr "Neznámy softvér"
+msgstr "Neznámy obraz systému"
 
 msgid "Unmark service as dedicated 3D service"
-msgstr "Odznačiť stanicu ako 3D stanicu"
+msgstr "Zrušiť označenie stanice ako 3D stanice"
 
 msgid "Unmount"
 msgstr "Odpojiť"
@@ -10756,7 +10756,7 @@ msgid "Unsupported"
 msgstr "Nepodporované"
 
 msgid "Unzipping Image"
-msgstr "Rozbaľuje sa softvér"
+msgstr "Rozbaľuje sa obraz systému"
 
 msgid "Update"
 msgstr "Aktualizovať"
@@ -10774,14 +10774,14 @@ msgid "Update bookmarks"
 msgstr "Aktualizovať záložky"
 
 msgid "Update channel list only"
-msgstr "Aktualizovať iba zoznam kanálov"
+msgstr "Aktualizovať iba zoznam staníc"
 
 #, python-format
 msgid "Update completed, %d package was installed."
 msgid_plural "Update completed, %d packages were installed."
-msgstr[0] "Aktualizácia dokončená, %d balíček bol nainštalovaný."
-msgstr[1] "Aktualizácia dokončená, %d balíčky boli nainštalované."
-msgstr[2] "Aktualizácia dokončená, %d balíčkov bolo nainštalovaných."
+msgstr[0] "Aktualizácia dokončená, nainštaloval sa %d balík."
+msgstr[1] "Aktualizácia dokončená, nainštalovali sa %d balíky."
+msgstr[2] "Aktualizácia dokončená, nainštalovalo sa %d balíkov."
 
 msgid "Update completed. Do you want to reboot your receiver?"
 msgstr "Aktualizácia dokončená. Chcete reštartovať prijímač?"
@@ -10812,28 +10812,28 @@ msgid "Use"
 msgstr "Použiť"
 
 msgid "Use 12 characters display mode"
-msgstr "Použiť 12 znakový režim displeja"
+msgstr "Použiť 12-znakový režim displeja"
 
 msgid "Use DHCP"
 msgstr "Používať DHCP"
 
 msgid "Use EIT EPG information when it is available."
-msgstr "Ak sú dostupné, použiť EIT EPG informácie."
+msgstr "Použiť EPG informácie z EIT, ak sú dostupné."
 
 msgid "Use FreeSat EPG information when it is available."
-msgstr "Ak sú dostupné, použiť FreeSat EPG informácie."
+msgstr "Použiť EPG informácie z FreeSat, ak sú dostupné."
 
 msgid "Use HDMI pre-emphasis"
 msgstr "Použiť HDMI pre-emphasis"
 
 msgid "Use MHW EPG information when it is available."
-msgstr "Ak sú dostupné, použiť MHW EPG informácie."
+msgstr "Použiť EPG informácie z MHW, ak sú dostupné."
 
 msgid "Use Netmed EPG information when it is available."
-msgstr "Ak sú dostupné, použiť Netmed EPG informácie."
+msgstr "Použiť EPG informácie z Netmed, ak sú dostupné."
 
 msgid "Use OpenTV EPG information when it is available."
-msgstr "Ak je dostupné, použiť OpenTV EPG informácie."
+msgstr "Použiť EPG informácie z OpenTV, ak sú dostupné."
 
 msgid "Use TV remote control"
 msgstr "Používať diaľkový ovládač TV"
@@ -10842,10 +10842,10 @@ msgid "Use USALS for this sat"
 msgstr "Použiť USALS pre tento satelit"
 
 msgid "Use ViaSat EPG information when it is available."
-msgstr "Ak sú dostupné, použiť ViaSat EPG informácie."
+msgstr "Použiť EPG informácie z ViaSat, ak sú dostupné."
 
 msgid "Use Virgin EPG information when it is available."
-msgstr "Ak sú dostupné, použiť Virgin EPG informácie."
+msgstr "Použiť EPG informácie z Virgin, ak sú dostupné."
 
 msgid "Use a gateway"
 msgstr "Použiť bránu"
@@ -10854,7 +10854,7 @@ msgid "Use alternative skin"
 msgstr "Použiť alternatívny vzhľad"
 
 msgid "Use as PiP if possible"
-msgstr "Použiť ako PiP ak je to možné"
+msgstr "Použiť ako PiP, ak je to možné"
 
 msgid "Use circular LNB"
 msgstr "Použiť kruhový LNB"
@@ -10878,7 +10878,7 @@ msgid "Use interface"
 msgstr "Používať sieťové rozhranie"
 
 msgid "Use official channel numbering"
-msgstr "Použiť oficiálne číslovanie kanálov"
+msgstr "Použiť oficiálne číslovanie staníc"
 
 msgid "Use original DVB subtitle position"
 msgstr "Použiť pôvodnú pozíciu DVB titulkov"
@@ -10893,16 +10893,16 @@ msgid "Use skin default"
 msgstr "Použiť predvolený vzhľad"
 
 msgid "Use streamrelay whitelist file"
-msgstr "Použiť súbor povolených (whitelist) pre streamrelay"
+msgstr "Použiť súbor povolených serverov Streamrelay"
 
 msgid "Use the HD channel list provided by FastScan."
-msgstr "Použiť zoznam HD kanálov poskytovaný službou FastScan."
+msgstr "Použiť zoznam HD staníc poskytovaný službou FastScan."
 
 msgid "Use the alternative screen"
 msgstr "Použiť alternatívnu obrazovku"
 
 msgid "Use the channel numbering provided by FastScan, including gaps. When disabled, channels are numbered consecutively without gaps."
-msgstr "Použiť číslovanie kanálov poskytované službou FastScan vrátane medzier. Ak je táto možnosť vypnutá, kanály sú číslované za sebou bez medzier."
+msgstr "Použiť číslovanie staníc služby FastScan vrátane vynechaných čísel. Ak je táto možnosť vypnutá, stanice sa očíslujú za sebou bez medzier."
 
 msgid "Use the network wizard to configure selected network adapter"
 msgstr "Použiť Sprievodcu nastavením siete na nastavenie zvoleného sieťového adaptéra"
@@ -10920,7 +10920,7 @@ msgid "Use these input device settings?"
 msgstr "Použiť tieto nastavenia vstupného zariadenia?"
 
 msgid "Use this video enhancement settings?"
-msgstr "Použiť toto rozšírené nastavenie obrazu?"
+msgstr "Použiť tieto nastavenia vylepšenia obrazu?"
 
 msgid "Use trash can in movielist"
 msgstr "Používanie koša v zozname filmov"
@@ -10949,10 +10949,10 @@ msgid "User defined"
 msgstr "Užívateľsky definované"
 
 msgid "User defined transponder"
-msgstr "Užívateľom definovaný transpondér"
+msgstr "Používateľom definovaný transpondér"
 
 msgid "User interface"
-msgstr "Užívateľské rozhranie"
+msgstr "Používateľské rozhranie"
 
 #, python-format
 msgid "Using LNB %d"
@@ -10969,7 +10969,7 @@ msgid "Using tuner %s"
 msgstr "Používa sa tuner %s"
 
 msgid "Usually when the subtitle language is the same as the audio language, the subtitles will not be used. Enable this option to allow these subtitles to be used."
-msgstr "Zvyčajne, ak je jazyk titulkov rovnaký ako jazyk zvuku, nebudú použité titulky. Povoľte toto nastavenie, aby sa tieto titulky použili."
+msgstr "Ak je jazyk titulkov rovnaký ako jazyk zvukovej stopy, titulky sa zvyčajne nepoužijú. Povoľte túto možnosť, ak ich chcete používať."
 
 msgid "Uzbekistan"
 msgstr "Uzbekistan"
@@ -11041,11 +11041,11 @@ msgid ""
 "\n"
 "The next input port will be automatically probed in 20 seconds."
 msgstr ""
-"Voľba video vstupu\n"
+"Výber videosignálu\n"
 "\n"
-"Prosím, stlačte OK, ak vidíte túto stranu na svojom televízore (alebo vyberte iný vstupný port).\n"
+"Ak sa táto stránka zobrazuje na televízore, stlačte OK (alebo vyberte iný vstup).\n"
 "\n"
-"Ďalší vstupný port sa automaticky otestuje za 20 sekúnd."
+"O ďalší vstup sa automaticky pokúsi o 20 sekúnd."
 
 msgid "Video mode selection."
 msgstr "Voľba režimu obrazu."
@@ -11054,13 +11054,13 @@ msgid "Video output"
 msgstr "Video výstup"
 
 msgid "Video settings"
-msgstr "Video nastavenia"
+msgstr "Nastavenia videa"
 
 msgid "Video setup"
 msgstr "Nastavenie videa"
 
 msgid "Video wizard"
-msgstr "Video sprievodca"
+msgstr "Sprievodca videom"
 
 #, python-format
 msgid "Video: %s fps"
@@ -11160,13 +11160,13 @@ msgid "Wake On LAN"
 msgstr "Prebudiť prijímač z LAN"
 
 msgid "Wake the receiver from standby when selected wake command is sent from the TV."
-msgstr "Ak je zvolené, sat.prijímač sa prebudí z pohotovostného režimu signálom prijatým z TV."
+msgstr "Ak je táto možnosť vybratá, prijímač sa prebudí z pohotovostného režimu po prijatí zvoleného príkazu z televízora."
 
 msgid "Wakeup"
 msgstr "Prebudiť"
 
 msgid "Wakeup A/V receiver from standby too."
-msgstr "Prebudenie A/V prijímača aj z pohotovostného režimu."
+msgstr "Prebudiť aj A/V prijímač z pohotovostného režimu."
 
 msgid "Wakeup TV from standby"
 msgstr "Prebudiť TV z pohotovostného režimu"
@@ -11175,7 +11175,7 @@ msgid "Wakeup command for TV"
 msgstr "Signál na prebudenie TV"
 
 msgid "Wakeup receiver for start timer"
-msgstr "Prebudiť prijímač začiatkom časovača"
+msgstr "Prebudiť prijímač pri spustení časovača"
 
 msgid "Wakeup receiver from standby"
 msgstr "Prebudiť prijímač z pohotovostného režimu"
@@ -11238,11 +11238,11 @@ msgid ""
 "\n"
 "Then seek to the end, press OK, select 'end cut'. That's it."
 msgstr ""
-"Vitajte v strihovom editore.\n"
+"Vitajte v editore strihov.\n"
 "\n"
-"Nájdite začiatok materiálu, ktorý chcete vystrihnúť. Stlačte OK, zvoľte „začiatok strihu“\n"
+"Vyhľadajte začiatok úseku, ktorý chcete odstrániť. Stlačte OK a vyberte 'Začiatok strihu'.\n"
 "\n"
-"Potom nájdite koniec, stlačte OK, zvoľte „koniec strihu“ To je všetko."
+"Potom vyhľadajte koniec úseku, stlačte OK a vyberte 'Koniec strihu'. Hotovo."
 
 msgid ""
 "Welcome.\n"
@@ -11253,9 +11253,9 @@ msgid ""
 msgstr ""
 "Vitajte.\n"
 "\n"
-"Ak chcete pripojiť Váš prijímač k internetu, tento sprievodca vás povedie základnými nastaveniami siete.\n"
+"Ak chcete pripojiť prijímač k internetu, tento sprievodca vás prevedie základným nastavením siete.\n"
 "\n"
-"Stlačením tlačidla OK spustite konfiguráciu siete"
+"Stlačením tlačidla OK začnite nastavovať sieť."
 
 msgid ""
 "Welcome.\n"
@@ -11272,7 +11272,7 @@ msgid "Welcome..."
 msgstr "Vitajte..."
 
 msgid "West"
-msgstr "Západne"
+msgstr "Západ"
 
 msgid "West limit set"
 msgstr "Západný limit nastavený"
@@ -11281,7 +11281,7 @@ msgid "Western Sahara"
 msgstr "Západná Sahara"
 
 msgid "What type of service scan do you want?"
-msgstr "Aký typ staníc chcete prehľadať?"
+msgstr "Aký typ vyhľadávania staníc chcete spustiť?"
 
 msgid "When enabled a simplified version from the second infobar is shown. This can also be toggled instantly by holding the OK button when the second infobar is visible. When we have on the OK button the channellist that it will be long exit. The infobar will shortly disappear and then shown in the other mode."
 msgstr "Ak je táto možnosť zapnutá, zobrazí sa zjednodušená verzia z druhej informačnej lišty. Túto možnosť možno tiež okamžite prepnúť podržaním tlačidla OK, keď je viditeľná druhá informačná lišta. Infolišta nakrátko zmizne a potom sa zobrazí v druhom režime."
@@ -11296,10 +11296,10 @@ msgid "When enabled the Picture in Picture window can be closed with 'exit' butt
 msgstr "Ak je povolené, PiP môže byť ukončený tlačidlom EXIT."
 
 msgid "When enabled the arrow buttons around the OK button will follow the 'neutrino' style zap controls instead of the enigma2 style."
-msgstr "Ak je povolené, tlačidlá so šípkami okolo tlačidla OK budú mať funkcie prepínania ako v systéme \"neutríno\" namiesto funkcií v Enigma2 štýle."
+msgstr "Ak je táto možnosť povolená, šípky okolo tlačidla OK budú prepínať stanice v štýle Neutrino namiesto štýlu Enigma2."
 
 msgid "When enabled the left, right, CH+/-, B+/-, P+/- buttons will follow the 'neutrino' style zap controls instead of the enigma2 style."
-msgstr "Ak je povolené, funkcie tlačidiel doľava, doprava, CH +/-, B+ /-, P+ /- budú fungovať v \"neutríno\" štýle ovládania namiesto štýlu Enigma2."
+msgstr "Ak je táto možnosť povolená, tlačidlá doľava/doprava, CH+/-, B+/- a P+/- budú prepínať stanice v štýle Neutrino namiesto štýlu Enigma2."
 
 msgid "When enabled the receiver will automatically return to standby when the TV is turned off."
 msgstr "Ak je povolené, prijímač sa automaticky vráti do pohotovostného režimu pri vypnutí TV."
@@ -11311,7 +11311,7 @@ msgid "When enabled the set top box is able to wakeup on LAN"
 msgstr "Ak je povolené, prijímač je schopný prebudenia v sieti LAN"
 
 msgid "When enabled the timer from the fallback receiver is imported"
-msgstr "Ak je povolené, bude importovaný časovač zo záložného tunera"
+msgstr "Ak je táto možnosť povolená, časovač sa importuje zo záložného prijímača."
 
 msgid "When enabled then when you select a new channel in the channel selection the channel selection will not close. It will only close when you select the current playing service. This is a kind of preview mode"
 msgstr "Ak je táto možnosť povolená, pri výbere nového kanála sa zoznam kanálov nezatvorí. Zatvorí sa až po výbere práve prehrávanej stanice. Ide o režim náhľadu."
@@ -11320,10 +11320,10 @@ msgid "When enabled timers are created on the fallback received by default"
 msgstr "Ak je povolené, časovače sa predvolene vytvárajú na záložnom prijímači"
 
 msgid "When enabled you can control the volume with the arrow buttons instead of getting the channel selection list"
-msgstr "Ak je povolené môžete ovládať hlasitosť pomocou tlačidiel so šípkami namiesto získania zoznamu výberu stanice"
+msgstr "Ak je táto možnosť povolená, tlačidlami so šípkami môžete ovládať hlasitosť namiesto zobrazenia zoznamu staníc."
 
 msgid "When enabled you can customize the OpenWebIf settings for the fallback receiver"
-msgstr "Ak je povolené, môžete upravovať OpenWebIf nastavenia záložného tunera"
+msgstr "Ak je táto možnosť povolená, môžete upraviť nastavenia OpenWebif pre záložný prijímač."
 
 msgid "When enabled you can instantly toggle with long OK or when the channellist appears with long OK it will be long exit list via the OK button, the infobar toggle is then transfered to exit button between two different second infobars and two different standard infobars when the skin does support this feature"
 msgstr "Ak je táto možnosť povolená, môžete dlhým stlačením OK (alebo dlhým stlačením Exit, ak tlačidlo OK otvára zoznam staníc) okamžite prepínať medzi dvoma rôznymi druhými informačnými lištami a dvoma rôznymi štandardnými informačnými lištami, pokiaľ túto funkciu podporuje vzhľad"
@@ -11332,16 +11332,16 @@ msgid "When enabled you can specify a timeframe to ignore the shutdown timer whe
 msgstr "Ak je povolené, môžete určiť časový rámec ignorovania časovača vypnutia, keď je prijímač v pohotovostnom režime"
 
 msgid "When enabled you can specify a timeframe when the inactivity sleeptimer is ignored. Not the detection is disabled during this timeframe but the inactivity timeout is disabled"
-msgstr "Ak je táto funkcia zapnutá, môžete určiť časový rámec, v ktorom sa bude časovač spánku pri nečinnosti ignorovať. Počas tohto časového rámca nie je detekcia vypnutá, ale je vypnutá funkcia nečinnosti časovača spánku"
+msgstr "Ak je táto možnosť povolená, môžete určiť obdobie, počas ktorého sa ignoruje časový limit nečinnosti časovača spánku. Detekcia nečinnosti zostáva zapnutá."
 
 msgid "When enabled you can specify an extra timeframe when the inactivity sleeptimer is ignored. Not the detection is disabled during this timeframe but the inactivity timeout is disabled"
-msgstr "Ak je táto funkcia zapnutá, môžete určiť ďalší časový rámec, kedy sa bude časovač spánku pri nečinnosti ignorovať. Počas tohto časového rámca nie je detekcia vypnutá, ale je vypnutá funkcia nečinnosti časovača spánku"
+msgstr "Ak je táto možnosť povolená, môžete určiť ďalšie obdobie, počas ktorého sa ignoruje časový limit nečinnosti časovača spánku. Detekcia nečinnosti zostáva zapnutá."
 
 msgid "When enabled you can zap channels with the CH+/-, B+/-, P+/- buttons instead of opening the channel selection list."
-msgstr "Ak je povolené, môžete prepínať kanály tlačidlami CH +/-,B+/-, P+/- namiesto otvorenia zoznamu staníc."
+msgstr "Ak je táto možnosť povolená, môžete tlačidlami CH+/-, B+/- a P+/- prepínať stanice namiesto otvárania zoznamu staníc."
 
 msgid "When enabled you get the channel selection list via the OK button, the infobar toggle is then transfered to exit button"
-msgstr "Keď je táto možnosť povolená, zobrazí sa zoznam výberu kanálov tlačidlom OK, prepínač v informačnom paneli sa potom prepne na tlačidlo ukončenia"
+msgstr "Ak je táto možnosť povolená, tlačidlom OK otvoríte zoznam staníc a ovládanie informačnej lišty sa presunie na tlačidlo EXIT."
 
 msgid "When enabled, AIT data will be included in http streams. This allows a client receiver to use HbbTV."
 msgstr "Ak je povolené, budú dáta AIT zahrnuté do http streamov. To umožní klientskemu prijímaču používať HbbTV."
@@ -11356,7 +11356,7 @@ msgid "When enabled, HDMI-CEC is enabled with standard configuration"
 msgstr "Ak je povolené, HDMI-CEC sa aktivuje so štandardnou konfiguráciou"
 
 msgid "When enabled, a popup message will be shown when a movie has finished and the next one will start."
-msgstr "Ak je povolené, zobrazí sa správa keď skončil film a nasledujúci začne."
+msgstr "Ak je táto možnosť povolená, po skončení filmu a pri spustení ďalšieho sa zobrazí kontextové hlásenie."
 
 msgid "When enabled, a popup message will be shown when a recording starts."
 msgstr "Ak je povolené, pri začatí nahrávania sa zobrazí správa vo vyskakovacom okne."
@@ -11365,13 +11365,13 @@ msgid "When enabled, a radio background image will be visible while listening to
 msgstr "Ak je povolené, pri počúvaní rozhlasových staníc sa zobrazí obrázok pozadia."
 
 msgid "When enabled, a recording is allowed to interrupt live tv, when there are no free tuners."
-msgstr "Ak je povolené, nahrávke je dovolené prerušiť živé televízne vysielanie, ak nie sú k dispozícii žiadne voľné tunery."
+msgstr "Ak je táto možnosť povolená, nahrávanie môže prerušiť živé vysielanie, keď nie je k dispozícii voľný tuner."
 
 msgid "When enabled, a warning will be displayed and the user will get an option to stop or to continue the timeshift."
 msgstr "Ak je povolené, zobrazí sa varovanie a užívateľ dostane možnosť zastaviť alebo pokračovať v časovom posune."
 
 msgid "When enabled, always descramble receiving http streams. This takes up more resources (descrambling demuxers), only enable if necessary. Individual streams are always descrambled if 0x100 is added to the service type, regardless of this setting. Default off."
-msgstr "Ak je povolené, vždy dekódovať prijímané http streamy. Zaberie viac systémových prostriedkov (dekódovanie demuxery), Aktivujte, iba ak to bude nevyhnutné. Jednotlivé streamy sú vždy dekódované, ak je pridané 0x100 v type služby, bez ohľadu na toto nastavenie. Predvolene: vypnuté."
+msgstr "Ak je táto možnosť povolená, prijímané HTTP streamy sa vždy dekódujú. Vyžaduje to viac systémových prostriedkov (demultiplexorov na dekódovanie), preto ju povoľte iba v prípade potreby. Jednotlivé streamy sa dekódujú vždy, ak je k typu stanice pridaná hodnota 0x100, bez ohľadu na toto nastavenie. Predvolene je vypnutá."
 
 msgid "When enabled, authentication is required to watch http streams."
 msgstr "Ak je povolené, pre sledovanie http streamov sa bude vyžadovať prihlásenie."
@@ -11380,7 +11380,7 @@ msgid "When enabled, channel numbering will start at '1' for each bouquet."
 msgstr "Ak je povolené, číslovanie staníc bude začínať od \"1\" vo všetkých prehľadoch."
 
 msgid "When enabled, content with an aspect ratio of 4:3 will be stretched to fit the screen."
-msgstr "Ak je povolené, obsah s pomerom strán 4:3, sa zväčší na celú obrazovku."
+msgstr "Ak je táto možnosť povolená, obraz s pomerom strán 4:3 sa roztiahne na celú obrazovku."
 
 msgid "When enabled, continue to the next bouquet when the last channel of the current bouquet is reached while changing channels."
 msgstr "Ak je povolené, pokračovať na ďalší prehľad, keď sa dosiahne posledná stanica aktuálneho prehľadu pri zmene kanálov."
@@ -11392,7 +11392,7 @@ msgid "When enabled, display the EIT now/next eventdata in infobar. When disable
 msgstr "Ak je táto funkcia zapnutá, zobrazujú sa údaje o aktuálnej/nasledujúcej udalosti EIT (EPG) v informačnej lište. Ak je táto funkcia vypnutá, zobrazujú sa namiesto toho údaje o aktuálnej/nasledujúcej udalosti z vyrovnávacej pamäte EPG."
 
 msgid "When enabled, encryption info will be shown in the infobar (when supported by the skin)."
-msgstr "Ak je povolené, na informačnom paneli sa zobrazí informácia o kódovaní (ak je podporované zvoleným vzhľadom)."
+msgstr "Ak je táto možnosť povolená, na informačnej lište sa zobrazia informácie o kódovaní (ak ich vzhľad podporuje)."
 
 msgid "When enabled, error messages related to zapping will not be shown."
 msgstr "Ak je povolené, chybové hlásenia súvisiace s prepínaním staníc sa nezobrazia."
@@ -11431,13 +11431,13 @@ msgid "When enabled, services may be grouped in multiple bouquets."
 msgstr "Ak je táto možnosť povolená, stanice možno rozdeliť do viacerých prehľadov."
 
 msgid "When enabled, show channel numbers in the channel selection screen."
-msgstr "Ak je povolené, v zozname staníc sa zobrazia ich poradové čísla."
+msgstr "Ak je táto možnosť povolená, v zozname staníc sa zobrazia ich čísla."
 
 msgid "When enabled, subtitles for the hearing impaired can be used."
-msgstr "Ak je povolené, môžu byť použité titulky pre sluchovo hendikepovaných."
+msgstr "Ak je táto možnosť povolená, možno používať titulky pre sluchovo znevýhodnených."
 
 msgid "When enabled, subtitles for the hearing impaired will be preferred over normal subtitles, when both types are available."
-msgstr "Ak je povolené, titulky pre sluchovo hendikepovaných budú uprednostnené pred štandardnými titulkami (ak sú oba typy k dispozícii)."
+msgstr "Ak je táto možnosť povolená, titulky pre sluchovo znevýhodnených sa uprednostnia pred bežnými titulkami, ak sú dostupné oba typy."
 
 msgid "When enabled, teletext pages will be cached, allowing faster access."
 msgstr "Ak je povolené, strany teletextu sa budú ukladať do vyrovnávacej pamäte, čo umožní rýchlejší prístup k nim."
@@ -11452,13 +11452,13 @@ msgid "When enabled, the channel selection list will be hidden while listening t
 msgstr "Keď je táto možnosť povolená, pri počúvaní rozhlasovej stanice bude zoznam staníc skrytý. Keď je vypnutá, je k dispozícii možnosť 'Automaticky prehrať poslednú stanicu v režime rádia'."
 
 msgid "When enabled, the infobar will be displayed when a new event starts."
-msgstr "Ak je táto funkcia zapnutá, pri začatí novej udalosti sa zobrazí informačný panel."
+msgstr "Ak je táto možnosť povolená, pri začiatku novej udalosti sa zobrazí informačná lišta."
 
 msgid "When enabled, the infobar will be displayed when changing channels."
-msgstr "Ak je povolené, pri prepínaní staníc sa zobrazí informačný panel."
+msgstr "Ak je táto možnosť povolená, pri prepnutí stanice sa zobrazí informačná lišta."
 
 msgid "When enabled, the infobar will be displayed when skipping forwards/backwards during media playback."
-msgstr "Ak je povolené, počas skoku vpred/vzad pri prehrávaní médií sa zobrazí informačný panel."
+msgstr "Ak je táto možnosť povolená, pri preskakovaní dopredu alebo dozadu počas prehrávania médií sa zobrazí informačná lišta."
 
 msgid "When enabled, the lenght of each recording will be shown in the movielist (this might cause some additional loading time)."
 msgstr "Ak je povolené, zobrazí sa dĺžka každej nahrávky v zozname filmov (môže to spôsobiť predĺženie načítavania)."
@@ -11470,7 +11470,7 @@ msgid "When enabled, the receiver will automatically use the subtitles which you
 msgstr "Ak je povolené, prijímač automaticky použije titulky, ktoré ste predtým vybrali."
 
 msgid "When enabled, the receiver will no longer monitor the tuned transponder for possible changes. Do not use this option unless you know what you are doing."
-msgstr "Ak je povolené, prijímač prestane sledovať zmeny na naladenom transpondéri. Túto možnosť nepoužívajte, ak neviete čo to môže spôsobiť."
+msgstr "Ak je táto možnosť povolená, prijímač prestane sledovať možné zmeny na naladenom transpondéri. Nepoužívajte ju, ak neviete, čo tým spôsobíte."
 
 msgid "When enabled, the receiver will select an AC3 track (when available)."
 msgstr "Ak je povolené, prijímač zvolí AC3 stopu (ak je dostupná)."
@@ -11479,7 +11479,7 @@ msgid "When enabled, the receiver will select an AC3+ track (when available)."
 msgstr "Ak je povolené, prijímač zvolí AC3+ stopu (ak je dostupná)."
 
 msgid "When enabled, then when changing bouquets, set the cursor on the service from the channel history in the channel selection list."
-msgstr "Keď je táto možnosť povolená, pri zmene prehľadu staníc nastavte kurzor na službu z histórie kanálov v zozname na výber kanálov."
+msgstr "Ak je táto možnosť povolená, pri zmene prehľadu sa v zozname staníc kurzor presunie na stanicu z histórie."
 
 msgid "When enabled, this setting has more weight than 'Preferred tuner for recordings'."
 msgstr "Ak je povolené, toto nastavenie má väčšiu váhu ako \"Preferovaný tuner pre nahrávky\"."
@@ -11497,13 +11497,13 @@ msgid "When enabled, your receiver will detect activity on the VCR SCART input."
 msgstr "Ak je povolené, bude Váš prijímač sledovať aktivitu na vstupe VCR SCART."
 
 msgid "When nonzero, a recording will start earlier than the starting time indicated by the EPG."
-msgstr "Ak nenulové, nahrávanie začne skôr než v čase z EPG."
+msgstr "Ak je hodnota nenulová, nahrávanie sa začne skôr, než uvádza čas začiatku v EPG."
 
 msgid "When nonzero, a recording will stop later than the ending time indicated by the EPG."
-msgstr "Ak nenulové, nahrávanie sa zastaví neskôr než koncový čas indikovaný EPG."
+msgstr "Ak je hodnota nenulová, nahrávanie sa skončí neskôr, než uvádza čas ukončenia v EPG."
 
 msgid "When receiver wakes from standby, it will command the TV to switch to the HDMI input the receiver is connected to."
-msgstr "Keď sa prijímač prebudí z pohotovostného režimu, vyšle do TV povel na správne prepnutie HDMI vstupu."
+msgstr "Keď sa prijímač prebudí z pohotovostného režimu, prikáže televízoru prepnúť na HDMI vstup, ku ktorému je prijímač pripojený."
 
 msgid "When selected this allows video modes to be selected even if they are not reported as supported."
 msgstr "Ak je vybraté, umožní sa zvoliť video režim i napriek tomu, že nie je uvedený medzi podporovanými."
@@ -11515,16 +11515,16 @@ msgid "When switching the filter, the selected EPG sorting is preserved."
 msgstr "Pri prepínaní filtra sa zachová vybrané triedenie EPG."
 
 msgid "When the content has an aspect ratio of 16:9, choose whether to scale/stretch the picture."
-msgstr "Ak má obsah pomer strán 16: 9, vyberte, či chcete veľkosť obrazu prispôsobiť alebo obraz roztiahnuť. Odporúčaná hodnota: Letterbox."
+msgstr "Ak má obsah pomer strán 16:9, vyberte, či sa má obraz prispôsobiť alebo roztiahnuť. Odporúčaná hodnota: Letterbox."
 
 msgid "When the content has an aspect ratio of 4:3, choose whether to scale/stretch the picture."
-msgstr "Ak má obsah pomer strán 4:3, vyberte, či chcete veľkosť obrazu prispôsobiť alebo obraz roztiahnuť. Odporúčaná hodnota: Pillarbox."
+msgstr "Ak má obsah pomer strán 4:3, vyberte, či sa má obraz prispôsobiť alebo roztiahnuť. Odporúčaná hodnota: Pillarbox."
 
 msgid "When the receiver wakes from standby or deep standby, it will send a command to the TV to bring it out of standby too."
-msgstr "Keď sa prijímač prebudí z pohotovostného režímu alebo z vypnutého stavu, vyšle do TV povel na jeho zapnutie."
+msgstr "Keď sa prijímač prebudí z pohotovostného režimu alebo z vypnutého stavu, odošle televízoru príkaz, aby sa prebudil aj on."
 
 msgid "Where to save temporary timeshift recordings?"
-msgstr "Kam uložiť dočasné záznamy s posunom času?"
+msgstr "Kam ukladať dočasné nahrávky časového posunu?"
 
 msgid "Whitelist"
 msgstr "Zoznam povolených (Whitelist)"
@@ -11563,7 +11563,7 @@ msgid "With this option you can switch on the display during operation."
 msgstr "Táto voľba umožňuje zapnutie displeja počas prevádzky."
 
 msgid "With this option you can switch on the display in Deep Standby Mode."
-msgstr "Táto voľba umožňuje zapnúť displej v režime hlbokého spánku."
+msgstr "Táto voľba umožňuje zapnúť displej v režime vypnutia."
 
 msgid "With this option you can switch on the display in Standby Mode."
 msgstr "Táto voľba umožňuje zapnúť displej v pohotovostnom režime."
@@ -11642,10 +11642,10 @@ msgid "Yes, and delete this movie"
 msgstr "Áno, a zmazať tento film"
 
 msgid "Yes, delete this movie and return to movie list"
-msgstr "Áno, zmazať tento film a návrat do zoznamu filmov"
+msgstr "Áno, odstrániť tento film a vrátiť sa do zoznamu filmov"
 
 msgid "Yes, only from deep standby"
-msgstr "Áno, iba z hlbokého spánku"
+msgstr "Áno, iba z režimu vypnutia"
 
 msgid "Yes, only from standby"
 msgstr "Áno, iba z pohotovostného režimu"
@@ -11679,7 +11679,7 @@ msgid "You can continue watching TV etc. while this is running."
 msgstr "Počas tohto procesu môžete naďalej sledovať TV..."
 
 msgid "You can enable if will be displayed extended EPG description for item."
-msgstr "Môže byť povolené ak bude zobrazený rozšírený popis EPG."
+msgstr "Môžete zapnúť zobrazovanie rozšíreného popisu EPG pri položke."
 
 msgid "You can only burn receiver recordings!"
 msgstr "Môžete napáliť iba nahrávky z prijímača!"
@@ -11688,11 +11688,11 @@ msgid "You can set selected directory as 'root' directory for movie player."
 msgstr "Môžete nastaviť zvolenú zložku ako 'Koreňovú zložku' pre prehrávač filmov."
 
 msgid "You can set sorting type for items in movielist."
-msgstr "Môžete nastaviť zoradenie typu položiek v zozname filmov."
+msgstr "Môžete nastaviť spôsob triedenia položiek v zozname filmov."
 
 #, python-format
 msgid "You can't update the software because %s can not be reached."
-msgstr "Softvér nemožno aktualizovať, pretože nie je pripojenie k %s."
+msgstr "Softvér nemožno aktualizovať, pretože server %s nie je dostupný."
 
 msgid "You cannot delete this!"
 msgstr "Toto nemôžete zmazať!"
@@ -11761,9 +11761,9 @@ msgid ""
 "Please wait until your receiver reboots\n"
 "This may take a few minutes"
 msgstr ""
-"Frontprocesor bude aktualizovaný\n"
-"Čakajte, kým sa váš prijímač nereštartuje\n"
-"To môže trvať niekoľko minút"
+"Aktualizuje sa frontprocesor.\n"
+"Počkajte, kým sa prijímač reštartuje.\n"
+"Môže to trvať niekoľko minút."
 
 msgid ""
 "Your internet connection is not working!\n"
@@ -11794,9 +11794,9 @@ msgid ""
 "Your internet connection is working.\n"
 "\n"
 msgstr ""
-"Váš prijímač je teraz pripravený na používanie.\n"
+"Prijímač je pripravený na používanie.\n"
 "\n"
-"Pripojenie k internetu pracuje správne.\n"
+"Pripojenie k internetu funguje.\n"
 "\n"
 
 msgid ""
@@ -11806,11 +11806,11 @@ msgid ""
 "\n"
 "Please press OK to continue."
 msgstr ""
-"Váš prijímač je teraz pripravený na používanie.\n"
+"Prijímač je pripravený na používanie.\n"
 "\n"
-"Pripojenie k internetu pracuje správne.\n"
+"Pripojenie k internetu funguje.\n"
 "\n"
-"Prosím, stlačte OK pre pokračovanie."
+"Pokračujte stlačením tlačidla OK."
 
 msgid "Your receiver is rebooting"
 msgstr "Prijímač sa reštartuje…"
@@ -11819,7 +11819,7 @@ msgid "Your receiver is shutting down"
 msgstr "Prijímač sa vypína…"
 
 msgid "Your receiver might be unusable now. Please consult the manual for further assistance before rebooting your receiver."
-msgstr "Váš prijímač môže byť teraz nepoužiteľný. Pred reštartom prijímača nájdite v manuáli ďalšiu pomoc."
+msgstr "Prijímač teraz nemusí byť použiteľný. Pred jeho reštartovaním si v návode prečítajte ďalšie pokyny."
 
 msgid "Your receiver will got to stand by due to the sleeptimer."
 msgstr "Prijímač prejde do pohotovostného režimu kvôli časovaču spánku."
@@ -11836,10 +11836,10 @@ msgid ""
 "\n"
 "Please choose what you want to do next."
 msgstr ""
-"Internetové pripojenie bezdrôtovou LAN sa nedá spustiť!\n"
-"Pripojili ste kľúč USB WLAN?\n"
+"Bezdrôtové pripojenie k internetu cez LAN sa nepodarilo spustiť!\n"
+"Je pripojený WLAN USB adaptér?\n"
 "\n"
-"Zvoľte, čo chcete robiť ďalej."
+"Vyberte, ako chcete pokračovať."
 
 msgid "ZOOM"
 msgstr "ZOOM"
@@ -11851,7 +11851,7 @@ msgid "Zap"
 msgstr "Prepnúť"
 
 msgid "Zap Up/Down"
-msgstr "Zapnúť Nahor/Nadol"
+msgstr "Prepínať nahor/nadol"
 
 msgid "Zap back to previously tuned service?"
 msgstr "Prepnúť späť na predtým naladenú stanicu?"
@@ -11878,7 +11878,7 @@ msgid "Zap to"
 msgstr "Prepnúť na"
 
 msgid "Zap to channel number"
-msgstr "Prepnúť na číslo kanála"
+msgstr "Prepnúť na číslo stanice"
 
 msgid "Zap to selected channel"
 msgstr "Prepnúť na vybranú stanicu"
@@ -11937,7 +11937,7 @@ msgid "actual time only"
 msgstr "iba aktuálny čas"
 
 msgid "additional cable of rotor"
-msgstr "dodatočný kábel alebo rotor"
+msgstr "ďalší kábel k rotoru"
 
 msgid "adult movie"
 msgstr "pre dospelých"
@@ -11976,16 +11976,16 @@ msgid "always"
 msgstr "vždy"
 
 msgid "and never ask in this session again"
-msgstr "a v tomto kroku sa už viac krát nepýtať"
+msgstr "a v tejto relácii sa už znova nepýtať"
 
 msgid "and never ask this again"
 msgstr "a viac sa na to nepýtať"
 
 msgid "and select next channel"
-msgstr "a vybrať nasledujúci kanál"
+msgstr "a vybrať nasledujúcu stanicu"
 
 msgid "and select previous channel"
-msgstr "a vybrať predchádzajúci kanál"
+msgstr "a vybrať predchádzajúcu stanicu"
 
 msgid "are you sure to cancel all changes"
 msgstr "naozaj chcete zrušiť všetky zmeny"
@@ -12047,7 +12047,7 @@ msgid "by date"
 msgstr "podľa dátumu"
 
 msgid "cartoon/puppets"
-msgstr "karikatúra/bábky"
+msgstr "kreslený film/bábky"
 
 msgid "center"
 msgstr "stred"
@@ -12062,7 +12062,7 @@ msgid "chapters"
 msgstr "kapitoly"
 
 msgid "childrens's youth program (general)"
-msgstr "detský mládežnícky program (všeobecný)"
+msgstr "detský a mládežnícky program (všeobecne)"
 
 msgid "circular left"
 msgstr "kruhová ľavá"
@@ -12071,7 +12071,7 @@ msgid "circular right"
 msgstr "kruhová pravá"
 
 msgid "clip overscan / letterbox borders"
-msgstr "orezávanie / rámčeky letterboxu"
+msgstr "orezanie obrazu/okraje Letterbox"
 
 msgid "comedy"
 msgstr "komédia"
@@ -12110,7 +12110,7 @@ msgid "delete cut"
 msgstr "zmazať strih"
 
 msgid "descramble and record ecm"
-msgstr "dekódovať a zaznamenávať ecm"
+msgstr "dekódovať a zaznamenávať ECM"
 
 msgid "detective/thriller"
 msgstr "detektívka/triler"
@@ -12137,13 +12137,13 @@ msgid "documentary"
 msgstr "dokumentárny"
 
 msgid "don't descramble, record ecm"
-msgstr "nedekódovať, zaznamenávať ecm"
+msgstr "nedekódovať, zaznamenávať ECM"
 
 msgid "done!"
 msgstr "Hotovo!"
 
 msgid "east"
-msgstr "východne"
+msgstr "východ"
 
 msgid "economics/social advisory"
 msgstr "ekonomika/sociálne poradenstvo"
@@ -12152,7 +12152,7 @@ msgid "educational/science/factual topics (general)"
 msgstr "vzdelávacie/vedecké/faktické témy (všeobecné)"
 
 msgid "embedded"
-msgstr "vsadený"
+msgstr "vložené"
 
 msgid "empty"
 msgstr "prázdne"
@@ -12185,22 +12185,22 @@ msgid "error while scanning"
 msgstr "chyba počas vyhľadávania"
 
 msgid "execute cuts (requires MovieCut plugin)"
-msgstr "aplikovať strihy (vyžaduje MovieCut plugin)"
+msgstr "vykonať strihy (vyžaduje doplnok MovieCut)"
 
 msgid "exit DVD player or return to file browser"
 msgstr "zatvoriť prehrávač DVD alebo sa vrátiť do správcu súborov"
 
 msgid "exit networkadapter setup menu"
-msgstr "zatvoriť menu nastavení sieťových rozhraní"
+msgstr "zatvoriť ponuku nastavenia sieťového adaptéra"
 
 msgid "experimental film/video"
 msgstr "experimentálny film/video"
 
 msgid "extra high"
-msgstr "extra vysoké"
+msgstr "veľmi vysoký"
 
 msgid "extra wide"
-msgstr "extra široký"
+msgstr "veľmi široký"
 
 msgid "failed"
 msgstr "zlyhalo"
@@ -12239,10 +12239,10 @@ msgid "football/soccer"
 msgstr "futbal"
 
 msgid "force disabled"
-msgstr "vynútiť zakázanie"
+msgstr "vynútene vypnuté"
 
 msgid "force enabled"
-msgstr "vynútiť povolenie"
+msgstr "vynútene zapnuté"
 
 msgid "foreign countries/expeditions"
 msgstr "zahraničné krajiny/expedície"
@@ -12263,7 +12263,7 @@ msgid "game show/quiz/contest"
 msgstr "herná šou/kvíz/súťaž"
 
 msgid "go to deep standby"
-msgstr "prejsť do vypnutia"
+msgstr "prejsť na úplné vypnutie"
 
 msgid "go to standby"
 msgstr "prejsť do pohotovostného režimu"
@@ -12275,7 +12275,7 @@ msgid "green"
 msgstr "zelená"
 
 msgid "half an hour"
-msgstr "pol hodina"
+msgstr "pol hodiny"
 
 msgid "handicraft"
 msgstr "ručné práce"
@@ -12476,22 +12476,22 @@ msgid "no CAId selected"
 msgstr "nie je zvolený CAId"
 
 msgid "no CI slots found"
-msgstr "nenájdené otvory CI"
+msgstr "nenašli sa žiadne CI sloty"
 
 msgid "no channel list"
-msgstr "žiadny zoznam kanálov"
+msgstr "žiadny zoznam staníc"
 
 msgid "no module found"
 msgstr "modul nenájdený"
 
 msgid "no resource manager"
-msgstr "nie je manažér prostriedkov"
+msgstr "žiadny správca prostriedkov"
 
 msgid "no storage devices found"
 msgstr "nenájdené žiadne zariadenie pre ukladanie dát"
 
 msgid "none"
-msgstr "nie je"
+msgstr "žiadne"
 
 msgid "normal"
 msgstr "normálny"
@@ -12515,7 +12515,7 @@ msgid "not tested"
 msgstr "netestované"
 
 msgid "not valid frontend"
-msgstr "neplatný frontend"
+msgstr "neplatný tunerový frontend"
 
 msgid "not_tested"
 msgstr "netestované"
@@ -12527,10 +12527,10 @@ msgid "nothing connected"
 msgstr "nepripojené"
 
 msgid "of a DUAL layer medium used."
-msgstr "dvojvrstvového média využitých."
+msgstr "využitých z dvojvrstvového média"
 
 msgid "of a SINGLE layer medium used."
-msgstr "jednovrstvového média využitých."
+msgstr "využitých z jednovrstvového média"
 
 msgid "off"
 msgstr "vyp."
@@ -12548,13 +12548,13 @@ msgid "on"
 msgstr "zap."
 
 msgid "on READ ONLY medium."
-msgstr "na nezapisovateľné médium."
+msgstr "na médiu iba na čítanie"
 
 msgid "once"
 msgstr "raz"
 
 msgid "only from deep standby"
-msgstr "iba z hlbokého spánku"
+msgstr "iba z režimu vypnutia"
 
 msgid "only from standby"
 msgstr "iba z pohotovostného režimu"
@@ -12680,13 +12680,13 @@ msgid "show DVD main menu"
 msgstr "zobraziť hlavné menu DVD"
 
 msgid "show all tags"
-msgstr "zobraziť všetky popisy"
+msgstr "zobraziť všetky štítky"
 
 msgid "show event details"
 msgstr "zobraziť detaily o programe"
 
 msgid "show/game show (general)"
-msgstr "šou/herné šou (všeobecne)"
+msgstr "relácia/súťažná relácia (všeobecne)"
 
 msgid "shuffle"
 msgstr "premiešať"
@@ -12709,15 +12709,15 @@ msgstr "slot%s - %s"
 
 #, python-format
 msgid "slot%s - %s (current image)"
-msgstr "slot%s - %s (aktuálny softvér)"
+msgstr "slot%s - %s (aktuálny obraz systému)"
 
 #, python-format
 msgid "slot%s - %s (current image) with, backup"
-msgstr "slot%s - %s (aktuálny softvér) so zálohovaním"
+msgstr "slot%s - %s (aktuálny obraz systému), so zálohou"
 
 #, python-format
 msgid "slot%s - %s (current image), without backup"
-msgstr "slot%s - %s (aktuálny softvér) bez zálohovania"
+msgstr "slot%s - %s (aktuálny obraz systému), bez zálohy"
 
 #, python-format
 msgid "slot%s - %s mode 1"
@@ -12725,7 +12725,7 @@ msgstr "slot%s - %s mód 1"
 
 #, python-format
 msgid "slot%s - %s mode 1 (current image)"
-msgstr "slot%s - %s mód 1 (aktuálny softvér)"
+msgstr "slot%s - %s režim 1 (aktuálny obraz systému)"
 
 #, python-format
 msgid "slot%s - %s mode 12"
@@ -12733,7 +12733,7 @@ msgstr "slot%s - %s mód 12"
 
 #, python-format
 msgid "slot%s - %s mode 12 (current image)"
-msgstr "slot%s - %s mód 12 (aktuálny softvér)"
+msgstr "slot%s - %s režim 12 (aktuálny obraz systému)"
 
 #, python-format
 msgid "slot%s - %s, with backup"
@@ -12744,7 +12744,7 @@ msgid "slot%s - %s, without backup"
 msgstr "slot%s - %s, bez zálohy"
 
 msgid "soap/melodrama/folkloric"
-msgstr "melodráma/folklór"
+msgstr "soap opera/melodráma/folklórny program"
 
 msgid "social/political issues/economics (general)"
 msgstr "sociálne/politické problémy/ekonómia (všeobecne)"
@@ -12780,7 +12780,7 @@ msgid "starts in a few seconds"
 msgstr "začne o pár sekúnd"
 
 msgid "stepsize"
-msgstr "krok"
+msgstr "veľkosť kroku"
 
 msgid "stereo"
 msgstr "stereo"
@@ -12813,20 +12813,20 @@ msgid "tennis/squash"
 msgstr "tenis/squash"
 
 msgid "testing"
-msgstr "pracujem"
+msgstr "testovanie"
 
 msgid "this recording"
 msgstr "táto nahrávka"
 
 msgid "toggle time, chapter, audio, subtitle info"
-msgstr "prepnúť informácie medzi časom, kapitolou, zvukovou stopou a titulkami"
+msgstr "prepínať informácie o čase, kapitole, zvukovej stope a titulkoch"
 
 msgid "top"
 msgstr "hore"
 
 #, python-format
 msgid "total conflict (%d)"
-msgstr "celkový konflikt (%d)"
+msgstr "celkový počet konfliktov (%d)"
 
 msgid "tourism/travel"
 msgstr "turistika/cestovanie"
@@ -12856,16 +12856,16 @@ msgid "unknown service"
 msgstr "neznáma stanica"
 
 msgid "untestable"
-msgstr "neskúšateľné"
+msgstr "nemožno otestovať"
 
 msgid "until standby/restart"
-msgstr "do vypnutia alebo reštartu"
+msgstr "do pohotovostného režimu/reštartu"
 
 msgid "use HDMI cacenter"
 msgstr "použiť HDMI cacenter"
 
 msgid "use best / controlled by HDMI"
-msgstr "použite najlepšie / ovládané cez HDMI"
+msgstr "najlepšie / riadené cez HDMI"
 
 msgid "user defined"
 msgstr "Používateľom definované"
@@ -12886,10 +12886,10 @@ msgid "violet"
 msgstr "fialová"
 
 msgid "wait for ci..."
-msgstr "čakať na ci..."
+msgstr "čaká sa na CI..."
 
 msgid "wait for mmi..."
-msgstr "čakať na mmi..."
+msgstr "čaká sa na MMI..."
 
 msgid "waiting"
 msgstr "čakám"
@@ -12904,10 +12904,10 @@ msgid "west"
 msgstr "západ"
 
 msgid "when PiPzap enabled zap channel down..."
-msgstr "ak je povolené prepínanie PiP, prepni kanál nadol..."
+msgstr "ak je zapnuté prepínanie PiP, prepnúť na nižšiu stanicu..."
 
 msgid "when PiPzap enabled zap channel up..."
-msgstr "ak je povolené prepínanie PiP, prepni kanál nahor..."
+msgstr "ak je zapnuté prepínanie PiP, prepnúť na vyššiu stanicu..."
 
 msgid "white"
 msgstr "biela"
@@ -12953,7 +12953,7 @@ msgid "yes (keep feeds)"
 msgstr "áno (zachovať feedy)"
 
 msgid "yes, but not in multi selections"
-msgstr "áno, ale nie vo viacnásobnom výbere"
+msgstr "áno, ale nie pri viacnásobnom výbere"
 
 msgid "zap"
 msgstr "prepnúť"
