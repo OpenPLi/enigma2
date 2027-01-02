@@ -1434,6 +1434,8 @@ int ePicLoad::getData(ePtr<gPixmap> &result)
 					int b = 0;
 					int sq = 0;
 					irow = irowy + ixfac * (int)xind;
+					// irow is moved behind this block below, so get the alpha value first
+					const unsigned char alpha = m_filepara->bits < 32 ? 0xFF : irow[3];
 					// average over all pixels in x by y block
 					for (int l = 0; l <= yr; l++) {
 						for (int k = 0; k <= xr; k++) {
@@ -1449,14 +1451,7 @@ int ePicLoad::getData(ePtr<gPixmap> &result)
 					srow[2] = r / sq;
 					srow[1] = g / sq;
 					srow[0] = b / sq;
-					if (m_filepara->bits < 32)
-					{
-						srow[3] = 0xFF; // alpha opaque
-					}
-					else
-					{
-						srow[3] = irow[3]; // alpha
-					}
+					srow[3] = alpha;
 					srow += 4;
 					xind += xscale;
 				}
